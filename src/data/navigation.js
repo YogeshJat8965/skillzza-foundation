@@ -33,9 +33,10 @@ import {
   PiUsersFourDuotone,
   PiUsersThreeDuotone,
 } from 'react-icons/pi';
+import { aboutHref } from './about/pages';
 
-// Menu text is verbatim from the navigation screenshots. `href` points at the landing-page
-// section that covers the link (`focus` tells that section what to highlight); '#' = not live yet.
+// Menu text is verbatim from the navigation screenshots. `href` is an inner page once it is
+// built (see data/about/pages.js), otherwise the landing-page section that covers the link (`focus` tells that section what to highlight); '#' = not live yet.
 // `spy` lists the sections that mark the item active while scrolling.
 export const navigation = [
   {
@@ -45,25 +46,25 @@ export const navigation = [
     width: 860,
     title: 'About Us',
     description: 'Who we are, why we exist and the people behind the mission.',
-    cta: { label: 'Read our story →', href: '#why-we-exist' },
+    cta: { label: 'Read our story →', href: aboutHref('our-story') },
     image: 'community',
     spy: ['mission-2030', 'why-we-exist', 'why-different', 'partners'],
     groups: [
       {
         label: 'WHO WE ARE',
         links: [
-          { label: 'Our Story', icon: PiBookOpenTextDuotone, href: '#why-we-exist' },
-          { label: 'Vision, Mission & Values', icon: PiCompassDuotone, href: '#why-we-exist' },
-          { label: 'Mission 2030', icon: PiTargetDuotone, href: '#mission-2030' },
+          { label: 'Our Story', icon: PiBookOpenTextDuotone, href: aboutHref('our-story') },
+          { label: 'Vision, Mission & Values', icon: PiCompassDuotone, href: aboutHref('vision') },
+          { label: 'Mission 2030', icon: PiTargetDuotone, href: aboutHref('mission-2030') },
         ],
       },
       {
         label: 'OUR PEOPLE',
         links: [
-          { label: 'Leadership & Board', icon: PiUsersThreeDuotone, href: '#' },
-          { label: 'Our Partners', icon: PiHandshakeDuotone, href: '#partners' },
-          { label: 'Careers', icon: PiBriefcaseDuotone, href: '#' },
-        ],
+          { label: 'Leadership & Board', icon: PiUsersThreeDuotone, href: aboutHref('leadership') },
+          { label: 'Our Partners', icon: PiHandshakeDuotone, href: aboutHref('partners') },
+          { label: 'Careers', icon: PiBriefcaseDuotone, href: aboutHref('careers') },
+        ].filter((link) => link.href), // unbuilt pages with nowhere to go stay hidden
       },
     ],
   },

@@ -33,6 +33,8 @@ test.use({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
 test.beforeEach(async ({ page }) => {
   await page.addInitScript(() => sessionStorage.setItem('skz-intro-seen', '1'));
   await page.goto('/', { waitUntil: 'networkidle' });
+  // Everything below the hero loads as its own chunk; wait until it has rendered (down to the footer).
+  await page.locator('footer').waitFor();
   // Compare the words as written: uppercase eyebrows are a CSS style, not a change to the copy.
   await page.addStyleTag({ content: '* { text-transform: none !important; }' });
 });
@@ -52,7 +54,12 @@ test('every navigation menu shows its screenshot text verbatim', async ({ page }
     const panel = page.locator(`#mega-${item.id}`);
     await expect(panel).toBeVisible();
     const text = normalise(await panel.innerText());
-    const expected = [item.title, item.description, item.cta.label, ...item.groups.flatMap((g) => [g.label, ...g.links.map((l) => l.label)])];
+    const expected = [
+      item.title,
+      item.description,
+      item.cta.label,
+      ...item.groups.flatMap((g) => [g.label, ...g.links.map((l) => l.label)]),
+    ];
     const missing = expected.filter((s) => !text.includes(s));
     expect(missing, `${item.label} menu is missing:\n${missing.join('\n')}`).toEqual([]);
     await page.keyboard.press('Escape');

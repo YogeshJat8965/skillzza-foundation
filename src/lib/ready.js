@@ -38,3 +38,8 @@ export function onSectionsReady(fn) {
   sectionListeners.add(fn);
   return () => sectionListeners.delete(fn);
 }
+
+// Leaving the home page unmounts those sections; the next visit must wait for them again.
+export function resetSectionsReady() {
+  sectionsReady = false;
+}

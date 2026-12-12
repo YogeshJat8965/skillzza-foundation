@@ -1,0 +1,392 @@
+/* ===========================================================================
+   Mission 2030 page. Builds on about.css and the home tokens.
+   =========================================================================== */
+
+/* ---------- Dark page hero (shared option of PageHero) ---------- */
+.page-hero-dark {
+  background: var(--color-navy-950);
+  color: #fff;
+}
+.page-hero-dark .page-hero-bg {
+  background:
+    radial-gradient(50% 60% at 85% 20%, rgb(255 176 0 / 0.16), transparent 70%),
+    radial-gradient(45% 55% at 0% 100%, rgb(10 143 240 / 0.2), transparent 70%);
+}
+.page-hero-dark .page-hero-bg::after {
+  background-image: radial-gradient(rgb(255 255 255 / 0.09) 1px, transparent 1px);
+}
+.page-hero-dark .page-hero-petals {
+  opacity: 0.06;
+}
+.page-hero-dark .crumbs {
+  color: #afc0e0;
+}
+.page-hero-dark .crumbs [aria-current] {
+  color: #fff;
+}
+.page-hero-dark .page-hero-title {
+  color: #fff;
+}
+.page-hero-dark .page-hero-intro {
+  color: var(--color-navy-200);
+}
+
+/* The navbar's dark text needs its light glass bar while it sits over a dark hero. */
+body:has(.page-hero-dark) .site-header:not([data-mobile-open]) .nav-shell {
+  background: rgb(255 255 255 / 0.9);
+  -webkit-backdrop-filter: saturate(1.8) blur(18px);
+  backdrop-filter: saturate(1.8) blur(18px);
+  box-shadow: 0 14px 34px -14px rgb(0 0 0 / 0.35);
+}
+
+/* Hero visual: the assembly photo standing inside an outlined "2030". */
+.m30h-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  padding-block: 4%;
+}
+.m30h-year {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(6.5rem, 4rem + 13vw, 16rem);
+  line-height: 1;
+  letter-spacing: -0.05em;
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgb(255 255 255 / 0.2);
+  white-space: nowrap;
+  opacity: 0;
+  scale: 0.92;
+  transition:
+    opacity 1s ease 0.2s,
+    scale 1.6s var(--ease-out-expo) 0.2s;
+}
+.page-hero.is-in .m30h-year {
+  opacity: 1;
+  scale: 1;
+}
+.m30h-photo {
+  position: relative;
+  margin: 0;
+  width: min(100%, 380px);
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 36px 36px 36px 8px;
+  box-shadow: 0 30px 80px -24px rgb(0 0 0 / 0.65);
+  clip-path: inset(100% 0 0 0 round 36px 36px 36px 8px);
+  transition: clip-path 1.2s var(--ease-in-out-quart) 0.45s;
+}
+.m30h-photo img {
+  transform: scale(1.18);
+  transition: transform 1.9s var(--ease-out-expo) 0.45s;
+}
+.page-hero.is-in .m30h-photo {
+  clip-path: inset(0 0 0 0 round 36px 36px 36px 8px);
+}
+.page-hero.is-in .m30h-photo img {
+  transform: scale(1);
+}
+.m30h-star {
+  position: absolute;
+  top: 0;
+  right: max(4%, calc(50% - 250px));
+  width: clamp(48px, 6vw, 76px);
+  opacity: 0;
+  scale: 0.4;
+  transition:
+    opacity 0.5s ease 1.4s,
+    scale 0.8s var(--ease-out-expo) 1.4s;
+}
+.m30h-star-svg {
+  display: block;
+  width: 100%;
+  animation: twinkle 3.2s ease-in-out infinite;
+}
+.page-hero.is-in .m30h-star {
+  opacity: 1;
+  scale: 1;
+}
+@media (max-width: 1023px) {
+  .m30h-photo {
+    width: min(78%, 340px);
+  }
+}
+
+/* ---------- Targets: shared text pieces ---------- */
+.m30-info-title {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.m30-info-value {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(3rem, 2rem + 4vw, 6rem);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  color: #fff;
+}
+.m30-info-unit {
+  margin-left: 0.22em;
+}
+.m30-info-label {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.2rem, 1rem + 0.9vw, 1.75rem);
+  line-height: 1.25;
+  color: #fff;
+}
+.m30-areas {
+  margin-top: 22px;
+}
+.m30-areas-label {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgb(255 255 255 / 0.8);
+}
+.m30-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.m30-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px 8px 10px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--accent-ink);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.9rem;
+  line-height: 1.2;
+}
+.m30-chip svg {
+  width: 1.3em;
+  height: 1.3em;
+  color: var(--accent);
+}
+
+/* ---------- Targets, desktop: number as a window ---------- */
+/* --p is scroll progress through the panel; --q opens the photo, --r brings in the caption. */
+.m30-panel {
+  --p: 0;
+  --q: clamp(0, (var(--p) - 0.08) / 0.45, 1);
+  --r: clamp(0, (var(--p) - 0.6) / 0.18, 1);
+  position: relative;
+  height: 260vh;
+}
+.m30-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: var(--color-mist);
+}
+.m30-full {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(calc((1 - var(--q)) * 50%) calc((1 - var(--q)) * 50%) round calc((1 - var(--q)) * 56px));
+}
+.m30-full img {
+  transform: scale(calc(1.25 - var(--q) * 0.25));
+}
+.m30-shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to top, rgb(6 22 56 / 0.88), rgb(6 22 56 / 0.25) 55%, transparent 80%),
+    linear-gradient(to right, rgb(6 22 56 / 0.55), transparent 60%);
+  opacity: var(--r);
+}
+.m30-mask {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background-size: cover;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: min(19vw, 36vh);
+  line-height: 1;
+  letter-spacing: -0.05em;
+  white-space: nowrap;
+  transform: scale(calc(1 + var(--q) * var(--q) * 9));
+  opacity: calc(1 - var(--q) * 2.6);
+  will-change: transform;
+}
+.m30-count,
+.m30-lead {
+  position: absolute;
+  inset-inline: 0;
+  text-align: center;
+  opacity: calc(1 - var(--q) * 3);
+}
+.m30-count {
+  top: 19%;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.85rem;
+  letter-spacing: 0.22em;
+  color: var(--accent-ink);
+}
+.m30-lead {
+  bottom: 15%;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.25rem, 1rem + 1vw, 1.875rem);
+  color: var(--color-navy);
+}
+.m30-info {
+  position: absolute;
+  inset: auto 0 0;
+  padding-bottom: clamp(40px, 7vh, 80px);
+  opacity: var(--r);
+  transform: translateY(calc((1 - var(--r)) * 32px));
+}
+.m30-info-card {
+  max-width: 620px;
+}
+.m30-info-card::before {
+  content: '';
+  display: block;
+  width: 56px;
+  height: 5px;
+  margin-bottom: 20px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+/* ---------- Targets, phones and tablets: photo cards ---------- */
+.m30-targets:not(.is-cinematic) {
+  display: grid;
+  gap: 20px;
+}
+@media (min-width: 640px) {
+  .m30-targets:not(.is-cinematic) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.m30-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 28px 28px 28px 6px;
+  background: var(--color-navy-950);
+  box-shadow: var(--shadow-lift);
+}
+/* Photo on top, clear of text; its lower edge melts into the navy body below. */
+.m30-card-photo {
+  position: relative;
+  aspect-ratio: 4 / 3;
+}
+.m30-card-photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--color-navy-950), rgb(6 22 56 / 0.4) 28%, transparent 50%);
+}
+.m30-card-body {
+  position: relative;
+  flex: 1;
+  margin-top: -44px;
+  padding: 0 22px 26px;
+}
+.m30-card-body::before {
+  content: '';
+  display: block;
+  width: 44px;
+  height: 4px;
+  margin-bottom: 14px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+.m30-card .m30-info-value {
+  font-size: clamp(2.75rem, 2rem + 3vw, 3.75rem);
+}
+
+/* ---------- How we'll keep track ---------- */
+.m30-track-grid {
+  display: grid;
+  gap: 40px;
+  align-items: center;
+}
+@media (min-width: 1024px) {
+  .m30-track-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(48px, 6vw, 96px);
+  }
+}
+.m30-track-title {
+  margin-top: 18px;
+  max-width: 18ch;
+  font-size: clamp(1.9rem, 1.3rem + 2.2vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+}
+.m30-track-text {
+  margin-top: 18px;
+  max-width: 44ch;
+  font-size: var(--text-lead);
+  line-height: 1.65;
+}
+.m30-track-photo {
+  margin: 0;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  border-radius: 36px 36px 36px 8px;
+  box-shadow: var(--shadow-lift);
+}
+
+/* ---------- In step with India's goals ---------- */
+.m30-align {
+  padding-bottom: clamp(24px, 4vw, 48px);
+  text-align: center;
+}
+.m30-align-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+.m30-align-badge {
+  padding: 12px 20px;
+  border-radius: 999px;
+  border: 1px solid var(--color-line);
+  background: #fff;
+  box-shadow: var(--shadow-soft);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--color-navy);
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .m30h-star-svg {
+    animation: none;
+  }
+  .m30h-year,
+  .m30h-photo,
+  .m30h-photo img,
+  .m30h-star {
+    transition: none;
+  }
+}

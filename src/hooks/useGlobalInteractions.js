@@ -1,10 +1,12 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { finePointer, prefersReducedMotion } from '../lib/motion';
 import { scrollToId } from '../lib/scroll';
 import { starBurst } from '../lib/burst';
+import { transitionTo } from '../lib/transition';
 
-// Page-wide behaviour wired once: replaying reveal-on-scroll, in-page links, button feedback, magnetic CTAs.
-export function useGlobalInteractions() {
+// Page-wide behaviour wired once: replaying reveal-on-scroll, in-page and page-to-page links,
+// button feedback, magnetic CTAs.
+export function useGlobalInteractions(navigate) {
   useEffect(() => {
     // Reveals replay: an element animates in each time it enters, and resets once it has fully left.
     const show = new IntersectionObserver(
@@ -34,7 +36,13 @@ export function useGlobalInteractions() {
     };
   }, []);
 
+  const navigateRef = useRef(navigate);
   useEffect(() => {
+    navigateRef.current = navigate;
+  }, [navigate]);
+
+  useEffect(() => {
+    const go = (to, state) => transitionTo(() => navigateRef.current(to, { state }));
     const onClick = (e) => {
       const burst = e.target.closest('[data-burst]');
       if (burst && !prefersReducedMotion()) {
@@ -42,11 +50,32 @@ export function useGlobalInteractions() {
         const fromKeyboard = e.detail === 0;
         starBurst(fromKeyboard ? r.left + r.width / 2 : e.clientX, fromKeyboard ? r.top + r.height / 2 : e.clientY);
       }
-      const link = e.target.closest('a[href^="#"]');
-      if (!link) return;
-      e.preventDefault();
-      const id = link.getAttribute('href').slice(1);
-      if (id) scrollToId(id, { focus: link.dataset.focus });
+      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const link = e.target.closest('a[href]');
+      if (!link || link.target === '_blank' || link.hasAttribute('download')) return;
+      const href = link.getAttribute('href');
+      const focus = link.dataset.focus;
+
+      // "#section": scroll to it here, or - from an inner page - open the home page at it.
+      if (href.startsWith('#')) {
+        e.preventDefault();
+        const id = href.slice(1);
+        if (!id) return;
+        if (document.getElementById(id)) scrollToId(id, { focus });
+        else if (window.location.pathname !== '/') go(`/${href}`, { focus });
+        return;
+      }
+
+      // Internal page links go through the router (with the page wipe) instead of a full reload.
+      if (href.startsWith('/') && !href.startsWith('//')) {
+        e.preventDefault();
+        const url = new URL(href, window.location.origin);
+        if (url.pathname === window.location.pathname) {
+          scrollToId(url.hash ? url.hash.slice(1) : 'top', { focus });
+          return;
+        }
+        go(url.pathname + url.hash, { focus });
+      }
     };
     document.addEventListener('click', onClick);
     return () => document.removeEventListener('click', onClick);

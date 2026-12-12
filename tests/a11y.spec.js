@@ -1,19 +1,38 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
-for (const viewport of [
+const PAGES = [
+  '/',
+  '/about/our-story',
+  '/about/vision-mission-values',
+  '/about/mission-2030',
+  '/about/partners',
+  '/about/careers',
+  '/about/leadership',
+];
+const VIEWPORTS = [
   { name: 'desktop', width: 1440, height: 900 },
   { name: 'mobile', width: 390, height: 844 },
-]) {
-  test(`no WCAG 2.2 AA violations (${viewport.name})`, async ({ page }) => {
-    await page.setViewportSize(viewport);
-    await page.emulateMedia({ reducedMotion: 'reduce' });
-    await page.addInitScript(() => sessionStorage.setItem('skz-intro-seen', '1'));
-    await page.goto('/', { waitUntil: 'networkidle' });
-    const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze();
-    const summary = results.violations.map(
-      (v) => `${v.id} (${v.impact}): ${v.help}\n  ${v.nodes.slice(0, 4).map((n) => n.target.join(' ')).join('\n  ')}`,
-    );
-    expect(summary, summary.join('\n\n')).toEqual([]);
-  });
-}
+];
+
+for (const path of PAGES)
+  for (const viewport of VIEWPORTS) {
+    test(`no WCAG 2.2 AA violations on ${path} (${viewport.name})`, async ({ page }) => {
+      await page.setViewportSize(viewport);
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      await page.addInitScript(() => sessionStorage.setItem('skz-intro-seen', '1'));
+      await page.goto(path, { waitUntil: 'networkidle' });
+      await page.locator('footer').waitFor();
+      const results = await new AxeBuilder({ page })
+        .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
+        .analyze();
+      const summary = results.violations.map(
+        (v) =>
+          `${v.id} (${v.impact}): ${v.help}\n  ${v.nodes
+            .slice(0, 4)
+            .map((n) => n.target.join(' '))
+            .join('\n  ')}`,
+      );
+      expect(summary, summary.join('\n\n')).toEqual([]);
+    });
+  }

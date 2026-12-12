@@ -44,10 +44,19 @@ export function scrollToId(id, { focus } = {}) {
   };
   window.dispatchEvent(new CustomEvent('skz:focus', { detail: { section: id, focus, arrived: false } }));
   if (lenis) {
+    // The page may have grown since Lenis last measured it (a new route, lazy sections).
+    lenis.resize();
     lenis.scrollTo(id === 'top' ? 0 : el, { offset, duration: 1.4, onComplete: done });
   } else {
     const top = id === 'top' ? 0 : el.getBoundingClientRect().top + window.scrollY + offset;
     window.scrollTo({ top, behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
     setTimeout(done, prefersReducedMotion() ? 0 : 700);
   }
+}
+
+// Jump straight to the top (used when a new page replaces the old one).
+export function resetScroll() {
+  lenis?.resize();
+  if (lenis) lenis.scrollTo(0, { immediate: true, force: true });
+  window.scrollTo(0, 0);
 }

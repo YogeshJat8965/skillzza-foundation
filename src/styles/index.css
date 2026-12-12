@@ -701,3 +701,62 @@
     animation-iteration-count: infinite !important;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Page wipe between routes: four navy bands, each led by one of the logo's petal colours.
+   --------------------------------------------------------------------------- */
+.page-wipe {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  pointer-events: none;
+  visibility: hidden;
+}
+.page-wipe span {
+  position: relative;
+  margin-inline: -1px;
+  background: var(--color-navy-950);
+  transform: translateY(102%);
+}
+.page-wipe span::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 6px;
+  background: var(--band);
+}
+.page-wipe span:nth-child(1) {
+  --n: 0;
+  --band: var(--color-blue);
+}
+.page-wipe span:nth-child(2) {
+  --n: 1;
+  --band: var(--color-orange);
+}
+.page-wipe span:nth-child(3) {
+  --n: 2;
+  --band: var(--color-red);
+}
+.page-wipe span:nth-child(4) {
+  --n: 3;
+  --band: var(--color-violet);
+}
+.page-wipe[data-state] {
+  visibility: visible;
+  pointer-events: auto;
+}
+.page-wipe[data-state='cover'] span {
+  transform: translateY(0);
+  transition: transform 0.42s var(--ease-in-out-quart);
+  transition-delay: calc(var(--n) * 45ms);
+}
+.page-wipe[data-state='reveal'] span {
+  transform: translateY(-102%);
+  transition: transform 0.56s var(--ease-in-out-quart);
+  transition-delay: calc(var(--n) * 45ms);
+}
+.page-wipe[data-state='reveal'] span::before {
+  inset: auto 0 0;
+}

@@ -128,7 +128,16 @@
   font-weight: 600;
   font-size: 0.9375rem;
   color: var(--color-navy);
+  white-space: nowrap;
   transition: color 0.25s;
+}
+/* Small laptops: tighten the menu so every label stays on one line. */
+@media (min-width: 1024px) and (max-width: 1180px) {
+  .nav-trigger {
+    gap: 4px;
+    padding: 0 8px;
+    font-size: 0.875rem;
+  }
 }
 .nav-trigger:hover,
 .nav-trigger[aria-expanded='true'] {

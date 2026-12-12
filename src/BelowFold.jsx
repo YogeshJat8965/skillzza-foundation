@@ -15,13 +15,14 @@ import Stories from './components/sections/Stories';
 import WhyDifferent from './components/sections/WhyDifferent';
 import WhyWeExist from './components/sections/WhyWeExist';
 import { ScrollTrigger } from './lib/motion';
-import { markSectionsReady } from './lib/ready';
+import { markSectionsReady, resetSectionsReady } from './lib/ready';
 
 // Everything after the hero ships as its own chunk and renders right after first paint.
 export default function BelowFold() {
   useEffect(() => {
     ScrollTrigger.refresh();
     markSectionsReady();
+    return resetSectionsReady;
   }, []);
 
   return (

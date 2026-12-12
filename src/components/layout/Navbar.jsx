@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { PiCaretDownBold } from 'react-icons/pi';
+import { useLocation } from 'react-router';
 import { logoFull, logoFullDark } from '../brand/logos';
 import { contactCta, navigation } from '../../data/navigation';
 import { onSectionsReady } from '../../lib/ready';
@@ -11,12 +12,20 @@ import './navbar.css';
 const SPY = new Map([['top', null]]);
 navigation.forEach((item, i) => item.spy.forEach((id) => SPY.set(id, i)));
 
+// On inner pages the menu item that owns the route stays lit (e.g. /about/... → About Us).
+const routeItem = (pathname) => {
+  const section = pathname.split('/')[1];
+  const i = navigation.findIndex((item) => item.id === section);
+  return i === -1 ? null : i;
+};
+
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [hidden, setHidden] = useState(false);
   const [open, setOpen] = useState(null);
   const [hover, setHover] = useState(null);
-  const [active, setActive] = useState(null);
+  const { pathname } = useLocation();
+  const [active, setActive] = useState(() => routeItem(pathname));
   const [mobileOpen, setMobileOpen] = useState(false);
   const [pill, setPill] = useState({ x: 0, w: 0 });
 
@@ -176,7 +185,7 @@ export default function Navbar() {
       >
         <div className="nav-shell">
           <nav className="nav-bar" aria-label="Main">
-            <a href="#top" className="nav-logo">
+            <a href="/" className="nav-logo">
               <img id="nav-logo" className="logo-light" {...logoFull} sizes="170px" alt="Skillzza Foundation" fetchPriority="high" />
               <img className="logo-dark" {...logoFullDark} sizes="170px" alt="" />
             </a>
