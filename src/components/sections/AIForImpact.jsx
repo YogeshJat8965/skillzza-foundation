@@ -1,6 +1,7 @@
 import { useRef } from 'react';
 import { PiBrainDuotone, PiGlobeHemisphereEastDuotone, PiHeartbeatDuotone, PiPlantDuotone } from 'react-icons/pi';
 import { aiForImpact } from '../../data/content';
+import { programmePages } from '../../data/programmes';
 import { useExpandOnScroll } from '../../hooks/useExpandOnScroll';
 import { useSectionFocus } from '../../hooks/useSectionFocus';
 import Photo from '../ui/Photo';
@@ -9,6 +10,12 @@ import './ai.css';
 
 const ICONS = [PiPlantDuotone, PiHeartbeatDuotone, PiBrainDuotone, PiGlobeHemisphereEastDuotone];
 const ACCENTS = ['blue', 'red', 'violet', 'gold'];
+
+// Each card opens its programme page once that page exists (matched by the home card's id).
+const cardHref = (id) => {
+  const page = programmePages.find((p) => p.fallback.focus === id);
+  return page?.ready ? page.path : '#ai-for-impact';
+};
 
 // Soft light that follows the pointer across a card.
 const trackPointer = (e) => {
@@ -59,7 +66,11 @@ export default function AIForImpact() {
                   onPointerMove={trackPointer}
                 >
                   {item.image && (
-                    <Photo id={item.image} className="ai-card-photo" sizes={i === 0 ? '(min-width: 1024px) 46vw, 92vw' : '(min-width: 1024px) 30vw, 92vw'} />
+                    <Photo
+                      id={item.image}
+                      className="ai-card-photo"
+                      sizes={i === 0 ? '(min-width: 1024px) 46vw, 92vw' : '(min-width: 1024px) 30vw, 92vw'}
+                    />
                   )}
                   <div className="ai-card-body">
                     <span className="ai-icon">
@@ -67,7 +78,7 @@ export default function AIForImpact() {
                     </span>
                     <h3 className="ai-card-title">{item.title}</h3>
                     <p className="ai-card-text">{item.body}</p>
-                    <a href="#" className="link-arrow ai-link">
+                    <a href={cardHref(item.id)} className="link-arrow ai-link">
                       <ArrowText>{item.cta}</ArrowText>
                     </a>
                   </div>

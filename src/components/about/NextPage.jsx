@@ -4,9 +4,8 @@ import Petals from '../brand/Petals';
 import Photo from '../ui/Photo';
 
 // End-of-page card that leads to the next About page, with that page's own hero photo.
-// Hidden until there is another built page to go to.
-export default function NextPage({ current }) {
-  const next = nextAboutPage(current);
+// Hidden until there is another built page to go to. Programme pages pass their own `next`.
+export default function NextPage({ current, next = nextAboutPage(current) }) {
   if (!next) return null;
   return (
     <section className="container-x next-wrap" aria-label="Next page">

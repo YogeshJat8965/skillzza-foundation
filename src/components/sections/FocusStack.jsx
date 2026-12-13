@@ -13,6 +13,7 @@ import {
   PiUsersThreeDuotone,
 } from 'react-icons/pi';
 import { careerToCampus, girlsWomen, youngFounders } from '../../data/content';
+import { programmeLink } from '../../data/programmes';
 import { useMediaQuery, useReducedMotion } from '../../hooks/useMediaQuery';
 import { gsap } from '../../lib/motion';
 import Photo from '../ui/Photo';
@@ -46,7 +47,12 @@ function FocusCard({ id, accent, image, flip, index, labelledBy, children }) {
   return (
     <>
       <span id={id} className="scroll-anchor" aria-hidden="true" />
-      <article className={`focus-card accent-${accent}`} data-flip={flip || undefined} style={{ '--k': index }} aria-labelledby={labelledBy}>
+      <article
+        className={`focus-card accent-${accent}`}
+        data-flip={flip || undefined}
+        style={{ '--k': index }}
+        aria-labelledby={labelledBy}
+      >
         <div className="focus-card-inner">
           <div className="focus-photo img-reveal" data-reveal="fade">
             <Photo id={image} sizes="(min-width: 1024px) 44vw, 92vw" />
@@ -157,7 +163,7 @@ export default function FocusStack() {
         </h2>
         <p className="focus-text">{youngFounders.body}</p>
         <FeatureChips items={youngFounders.items} icons={FOUNDER_ICONS} />
-        <ArrowLink href="#" className="focus-link">
+        <ArrowLink href={programmeLink('young-founders').href} className="focus-link">
           {youngFounders.cta}
         </ArrowLink>
       </FocusCard>

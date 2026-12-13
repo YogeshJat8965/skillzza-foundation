@@ -1,6 +1,7 @@
 import { PiClockDuotone, PiEnvelopeSimpleDuotone, PiMapPinDuotone } from 'react-icons/pi';
 import { logoFullDark } from '../brand/logos';
 import { footer, newsletter } from '../../data/content';
+import { resolveProgrammeLink } from '../../data/programmes';
 import { ArrowText } from '../ui/primitives';
 import './footer.css';
 
@@ -21,7 +22,14 @@ export default function Footer() {
               {newsletter.label}
             </label>
             <div className="footer-field">
-              <input id="newsletter-email" type="email" name="email" placeholder={newsletter.placeholder} autoComplete="email" required />
+              <input
+                id="newsletter-email"
+                type="email"
+                name="email"
+                placeholder={newsletter.placeholder}
+                autoComplete="email"
+                required
+              />
               <button type="submit" className="btn btn-primary btn-sm" data-burst>
                 {newsletter.cta}
               </button>
@@ -48,7 +56,8 @@ export default function Footer() {
             <p>
               <PiEnvelopeSimpleDuotone aria-hidden="true" />
               <span>
-                <span className="footer-nowrap">{footer.email}</span> · <span className="footer-nowrap">{footer.phone}</span>
+                <span className="footer-nowrap">{footer.email}</span> ·{' '}
+                <span className="footer-nowrap">{footer.phone}</span>
               </span>
             </p>
             <p>
@@ -63,7 +72,7 @@ export default function Footer() {
                 {column.title}
               </p>
               <ul>
-                {column.links.map((link) => (
+                {column.links.map(resolveProgrammeLink).map((link) => (
                   <li key={link.label}>
                     <a href={link.href} data-focus={link.focus} className="footer-link">
                       <ArrowText>{link.label}</ArrowText>

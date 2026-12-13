@@ -843,5 +843,785 @@
     "alt": "Children sitting in a circle reading picture books outdoors",
     "focus": "50% 45%",
     "lqip": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JaACdMoMsd0g5a4/ZinL6Uox57QAAzEc9O7VxrivI37j614vYuCRwrXweB6Ewt7Yst9QMvUVatUssLDmve2LXyCiN58Kd6Uuf9z7UHjRU17Agm+WVzUdkAzS0mlHEfPOPps5B5xP/ew/QKEcZwR8xFV3C9G/U6HeMRU4eVUCRFXv2z6w0IDYd8w4LpzIvioSuYu3sLPYBbT2qkv7YdC0G3SxRqjBTMZ04b8Cy0AA="
+  },
+  "ss-hero": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Children in a rural classroom proudly holding up their drawings for their teacher",
+    "focus": "50% 45%",
+    "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdMoAlyQtYK3hwkAv7+4AAzcv5K1+KG0/GhS6Xe+Ec/8/mxSIuM9TwtSH+TDq7WEq9Upf5OOjN8ohiFl14b7oZGl3TyYk6UOWnkHtvuATb4BbgpMijgatI39PVWGBV8+htZXX4N6U6np0mOQ4zXRlbw6vaEThzWvxzxcw5Uuc492KeLA7UtSMULRrBJJ0MnU5KGZGFxYBIprGR0PJoXm26ogAA"
+  },
+  "ss-slates": {
+    "width": 2400,
+    "height": 1800,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Young children writing on slates on the floor of a village classroom",
+    "focus": "50% 40%",
+    "lqip": "data:image/webp;base64,UklGRgoBAABXRUJQVlA4IP4AAAAQBgCdASoYABIAPu1ur1KppiQiqAgBMB2JQBYj8prQBy3hvLPv8y2v08XJNVsHBQpMK+rKZ5IqoQAA/NPLAcyb8FaCtK4/Et4/h2SUvCywFgv3StS4TZUPG/SN3tsFofc3CDI7jMXGBlX1Stiy0oEBj5FpmUKm8zGXWCymTteeTZi5N33X7miUetN3+vR/8VASinij49CMLx9/09cjNmLVx17ZhTn40WNOZpWPMzko6hzk0FM3pVq+0FS6ZtTDedHReumqrX0B0u+gQ80aZMcXhTguQw9cNwgVix6TnSSaOVkegSjIRfgUch/T5S7mn1m1eZd2adUG2b9mN8BgAA=="
+  },
+  "ss-smiles": {
+    "width": 2400,
+    "height": 3600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A crowd of schoolboys in khaki uniforms grinning at the camera",
+    "focus": "50% 40%",
+    "lqip": "data:image/webp;base64,UklGRpgBAABXRUJQVlA4IIwBAADQCACdASoYACQAPu1mrE+ppSQiKqoBMB2JZACpJ2ljDSNTES0FMmVo925QzPrMefW06O5PQF5ZRDE/+0VtSkpaCb0GOi+d6YHU5tKnEgxAAP2+WdCsb073X1tYXkYrOGqIClw03DKVl7nEcJpti31mHP5v9XYuy8bY8lM2kS9Tp0zG1W4LytF8dnUZ+eGfsu6oqjts+F7lPp5OIxqFVOH+Xk1ydkRer+VI4ijll2sLobaNdqD2Ahxazb3YDmDViepba7om/qt9lbsZzYk6F0tgr8QeOgonOlUKGTNurUbmeF7gAHdmtnwCezBKAOTyYu1eVZ5XCmspHh/7aQsXGDVwXpDNIwy67IPt/1gOAwyj/XnQhFblfW2KhX/aQCQ7tfRovbPIXj2QbZbZ2eNbq8P8+z/SjT9XFNSOQT7mdTyGOd+TlN7BUiFSwLuO0oqXWG9EabLLpZEHLlhh686aWmb+Sz59x5Ad9GPWk1c/mYm7YrHXi3rwgwZ/25eaGIlQgzMulcBUxBWomwQAAAA="
+  },
+  "ss-students": {
+    "width": 2400,
+    "height": 3600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Schoolboys in uniform working together at a computer in their school lab",
+    "focus": "50% 40%",
+    "lqip": "data:image/webp;base64,UklGRkABAABXRUJQVlA4IDQBAADwBgCdASoYACQAPu1eqE2ppKOiMBqqqTAdiWgAnTMpeiZoxbKhc4/qYnPaVO+Ruv/ppsQbr/GDhC0rzadoJJIAAP0g9gvYFtDGSancoZUl8dXRTr+lekSEheNeAwUsR9Q8kOw5dP9B2nWQks7YZZlG3G00pXGHyE8zxmtD5I9gsMUY/uuI/u7B920ovNteFIpIW3jWGLxOWR1Tk/ThHWUorMzbtprJPGSiDtDehaPbQF3+88Ilayoa/0XDf/K0ny2mxAaLlhawg2YcKtfHyfToKj+s3qvjr0Sb4d4slsps9/WJ+7sWUGyuCrCs7APFCS8gcPZb9MqfnRvuUKFwyJBG+IGRRKEben2sWYy8LWO6YaYre0fJ1nSYXEFHPQul5x7IqdeSCvC7sOb4Ae4VSJYBYZ4gAA=="
+  },
+  "ss-teachers": {
+    "width": 2400,
+    "height": 3595,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A teacher explaining a lesson at the whiteboard",
+    "focus": "50% 40%",
+    "lqip": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAABwBgCdASoYACQAPuFapk2opSOiNVgMARAcCWMAwZBFbWy469YNc1IpnzDvnIIiZ6NZwWPRuy5kkDcUduAA/vT5b1E/mKMaqw9ujCV3GioKZqHSnfm7NoynC0JUYtvHVUU5CdIj5Vl3OwGz6Cc1X6NzOAwkSTc/Cgni8s7t1uXX2BkR3QiEESh3qu4nUiAO+FC/d+7kvNquWRdzn5eZ2C8Dr+7s+xgUG7XzfEsv7CIiWGT5UBHMaOhzjEAGaE0xtiAsW3oGebcGc/i/UlXjWVeoKcu/KOGwQ0Iv+188VJAFJAAA"
+  },
+  "ss-labs": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Students at work in a school computer lab painted with tech illustrations",
+    "focus": "50% 55%",
+    "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwC/OYxEzWPY1ILY8AYjGgAA/lWEPUS0hVykufPVxDfRmozu96R0umIM0VGthwadi2HfkjkWOmffXGl5wttcQLySSugRAB96KYSsezMKTob1IqZ+8AE2JN3eTvLSI3B9fAcD2tIun5677dUL9JN0VrZ4ti63A0gAAA=="
+  },
+  "ss-free": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Students in uniform holding up their own posters in a school corridor",
+    "focus": "50% 45%",
+    "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYgCdEf/i2IPpIfmWBMn3gA1uQQAA/tmDsXWPGU004tPa7LnbZhqj7s6Q/0TbvEvGE6dpyq+fbyMvDSb1NJ9M71SpTUN/KEE4k3N4+2+jXtCcn6LWlz88Ce7mBZ0UdtyAVe1m1hwFkrwJTYWGCG3ON1FTL92jahhIZsJ/J3OUX4ZhdROLqKYmvPhtF46CYsTWqAdP/dAnWmOJzXsfj5Gn4eFF0u5c7aNcAA=="
+  },
+  "pa-hero": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A schoolgirl in glasses reading a book outdoors, her backpack beside her",
+    "focus": "45% 40%",
+    "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAACwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZgC0+f/gPKwTzCuLTuYFR7dFoH/AAP1Ob4ykIgx9f9dZmx5NSPiKf9jHxfbBZ+7CDblAadLKcKXbRk1R7WfAd69GN4yE1zJQFsXKuD0h9O1A6QyMWFnTXDTpRkhjaEqGqj460KqX8bVLVpIrmHffDxahs76HcYePBA6zwGjSVF7FrP6qe4lu8GUAAA=="
+  },
+  "pa-school": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Three schoolgirls in uniform smiling and making peace signs",
+    "focus": "50% 40%",
+    "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdMoR4GBxFDKDU2TGA49fKAADN5XPN9reJOz5nhnZ7ssP18kBOdGoSRQxwOThzhQOVPw3JEl047CFKu2G7Q2aJWBWLmhnmR0r4jfMgxHYeWoSkGUx/fcpYAvimbRWU5pqA93cQchDN0/28UinXPkyzl26X9weX0K1Btoc4EwWSRZ8CNSLPM2aULt6jMSmMO6mtSAAAAA=="
+  },
+  "pa-college": {
+    "width": 2400,
+    "height": 3600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A young woman smiling as she studies at her desk",
+    "focus": "50% 35%",
+    "lqip": "data:image/webp;base64,UklGRgIBAABXRUJQVlA4IPYAAABwBgCdASoYACQAPu1wsVKppiSipWmZMB2JYgC2+3KOAbQe1DTsQBR7bMHIdimNmhONwK8euGtnW2dSVgAA/vNwzgd/eDKMp5jtnGUd8vOxmBH02a3j/NkUcTU1TN0FBtcxkDI2gI2ySFeZdvO6hsAJBSrBEudkPYx4Tl2Eh810jt1zFKZoFHaBTneeasJTSjn2MqEeCwe1AcRE+nlwVn3w0oU+i0gmXgyn58RQWDsZMJfF+sQPAWnFFxo8cp5YF4AT4C2zIyrBOVe2RhMyLgpB9SyQuvuq/K9ggFubmBUzowb5eveuXUAlCQ6vPJmAu+xHG8iQAAA="
+  },
+  "pa-career": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A young woman working on her laptop on a park bench",
+    "focus": "50% 45%",
+    "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JaACdAB5/eQKOldSCTVgAAP4ZNb8TCNtsvxx8Y/HFpBfXN3DxTfoIMBvFaCwuAir8dn1MCCnP/e/d2TZQvPwksIJ7pogBvQK1J20bLuEdWQrZ56GQCcWhY4XeE/WG11fJrPQpQPQ9YPQHcWQ0AA=="
+  },
+  "pa-graduate": {
+    "width": 2400,
+    "height": 4265,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A young woman in her graduation gown holding her certificate",
+    "focus": "50% 30%",
+    "lqip": "data:image/webp;base64,UklGRpQBAABXRUJQVlA4IIgBAADwBwCdASoYACsAPu1mqE8ppaOiKqwBMB2JbACdMwzwFJesThsqJwEXczVe3sWLWWVucskGJexGteYu86J7Qh7mZcz9eWnh5HwA/uWk0cLTD5RrWVHzW90X0RcEuqAwVkWwCW1K1p+30MXLsZB3s7xoxCvyi6aS8uH7SCHkGaQ+w53LNd7Bmxy+0RzsXqe2Q7dEoL3wv791BTwqnJ2yug2NgIiqc3u+S9qIfOPvbY1nqYphkrQA/bHFgxqAWtBeczB2x8o+ls5V91JZfdCBCzcjJur7Rq9tfDZEAXsLRC6tdk4zk+6DwTXwIlG+ZHNexK84AP25+C00+gH5jIwdrBDyqMa2xQUqdOdjaDHyYnTj32n8Gg/BAdvMVx34pKz/taifmIWPCtZjJZ/+DvQuXpXK75etybryYu/9BFL2q0J0d6F9xjWnuw5FaUpM9sUHZ36172qj1t0UtCRQKZCfhj92MBxA7vRzubU1B+qFp8blwVCx/UtRB+PfvupGHbRnnhBqXKAuFRcAAA=="
+  },
+  "su-college": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A college student smiling as he works on his laptop on a bench",
+    "focus": "45% 40%",
+    "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYgCw7BeZzKRBtVz6gXO7bTtAAP7tXXC0qjN/HOiXICL6Eb25ccpS5DjBNvrH0yBS6qVvVaag0+N06WcdpmUHTgc4BsuZbrPOZv3hecfHP6wIIIQt6PLNubO/YQfFPG6zAQZXC1jm/3Bt63MAAA=="
+  },
+  "su-iti": {
+    "width": 2400,
+    "height": 3600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Two trainees soldering a circuit board in a hands-on workshop",
+    "focus": "45% 40%",
+    "lqip": "data:image/webp;base64,UklGRqwBAABXRUJQVlA4IKABAACQCACdASoYACQAPu1mqE8ppSOiKqwBMB2JbACdMoSHyB8opYAHS5FfM7uisTxs3VN3HSUAREnh9jwIAddoELw7FGxqXyDzLlzeG88YAAD+3vnw6xdsm5cVH22xhn7x48cW/MlWfF9tu3l/gMeX0GYUr1Jypw68Cg2JpusBDzOdHhESetdomJeYR7Bzx9migtluwwDr8Pd+lZ605/shkLCzOzyfspgO9wvrRlOuKYQnZzvNiRiIg7AABmX0gSTfRJ5C8qhOaS8Qc1aWSYBgSKpx8ndyWYvrUJEg4+I92pJy+TrgBfnFnd6TAXohRLR218Ck16fhvZ2gKQD8D3bYIMu8pYZ9ky/dJ9q/MYAVzo7OqkqrEJMU+Rrepf4NnNf7cNxOZbrhapS0wpfhgsXP+j6YMuk/TAsgEGPMMfiQFu6IU1DI6y6a/peg903+eRf6ChvY5r93VAeyFtRB1pZRT1E/ep5QftU3mo4+nrIb2DmiPYN0SnzYWnRVD/6mD5/5NDN1oF2l8r0L3hZ4sKV7XNOZe2XXn3TrcG0s9zh4YalgAA=="
+  },
+  "su-youth": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A young woman typing on her laptop at home",
+    "focus": "55% 45%",
+    "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAACwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdMoAlxBXKNhWhOn7N/uWp1DoAAP39IamsZbnCGbqawGKxDETcyv2daeR0TVm/U65PVWTS45BPaZNtupwlr/ED/xhbDhQQR23E4nW8ywVVTtIHuvl3P17qPfeyWr/K/+pFnuq00r865VbWdVvP+PdoNGYxVpd5EGgwybQVOpv1RGyfzq8xSeeDvNlmaGX1Mg/1abYt4BtE5pqRrokvfKB2GQASnVkk6fUCQBaAAA=="
+  },
+  "su-ai": {
+    "width": 2400,
+    "height": 1601,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Code on a pair of monitors and a laptop, seen from above a desk",
+    "focus": "50% 40%",
+    "lqip": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZACdAYvg5cB63GiSO7cgAm3uwsAA/myrTCoGCvOIMX6gl0+BbTnSdN48D+/MgN+zpqrVSMWZIWtCW3+sGCfXNh7rGo8kWAN+HdgNJHrxsIWUK2LBb7gH776ov7cHnwNG4rkSPOvVPx44MhGoW/h4qUWV4T9S5MMA4ez5q0Se7WAXeb58wQG0U1nceGdKa/0AAA=="
+  },
+  "su-digital": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A trainee repairing electronics at a repair-course workbench",
+    "focus": "55% 45%",
+    "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABQBACdASoYABAAPu1iqk2ppaQiMAgBMB2JbACdMoAlwBfReERoEv6EbpdkAP4ILnGix5QAAtRsBPqlF3UxO4JgkowKwRoMHO3/qxQWE2nJCPe7XDgmZLsjrJtxdFNbYBATfGZN3M8lY2+30cA7ymUj1su9zUCmOd+4ksHXr7vVqpNlacY4Dqmx4bMM1YOjWeMKofiC1zDuqdCOpHFmclLnzQk7U/WVp17sGVF6+CUVSynAcn/r1HTFKgdCXqI7brBluAAA"
+  },
+  "su-creative": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A young photographer smiling with his camera",
+    "focus": "50% 35%",
+    "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYgCdMoAC2NvRT++vGvLe/wAA/pOVae3R6R6GZz/W4HXNf8wrSEp4outTev2+FDCckCmDQd+FwqzeZBw0sG3eChOV7Ih5ix0OvAV0EgnmZ37LVMsI5g68s3bToQ32XQkDJLZVSzqvJOqVcHDAc/zlRwny58OaQGjY1oQpIAA="
+  },
+  "su-life": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "College students talking through their notes together on campus",
+    "focus": "50% 40%",
+    "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZgCsAYukoZa9NhgL7ak0TeSogAD83p1mGIFpz9SnYlxaBYZk3/MBrRPzTnekIJGI4JRgJ7keguFFu6gu+hlK+l41cdIrr8DVLBOHCiEPncZF9mFfMB7YGiMIu8Dy2LABhO3jeee21sq+8OAeQw/TW3jXta3nciZQ6H0w//VMS1vzTHreV8XexiEPPk+MicPC6wcnUput4bDcGVy2GTKMsTFoOVjwXL64a/PeI49NXQAA"
+  },
+  "c2c-hero": {
+    "width": 2400,
+    "height": 1597,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A speaker from industry talking to a hall full of young people",
+    "focus": "50% 40%",
+    "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZQC7ACIe+B1k0fi4eQ6QnxAA/sxRszbL7kYTspVpoXWwEVR62rSm+x6DGXdFxOBJhwYdMOCTQ0q4dDw255S68W+/96FK+s3J0JFwEjxhT+k1FZoqFlEf6dLEwKFWdOH5h5ZvRD8/ZwAA"
+  },
+  "c2c-masterclass": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A student listening closely during a classroom session",
+    "focus": "45% 45%",
+    "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACw8AgOVielpL/9R4VWghiw+iAA+D3Kffa+PQKGyHYh+xC9kAFnwLP3rOz333fAhGxIt/z/VZ/K229LXtbCmfj3HHV5B5bWSvPZsmnNUzZIAdMZYLu1PGqHOOQc3Llz1U58cOB0NCKt+H24TljC0WT1+dxurOan9ELiPaQW/F6E3L+D6up8SSokrgASfL/6+xB/BsDsdQ9LWF84ifOINHvLb2AQxfAAAA=="
+  },
+  "c2c-simulation": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Two young colleagues working through a task together on a laptop",
+    "focus": "50% 40%",
+    "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAADQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYgCdMoAlwxgC8EBFjt+Uqix7Yx+fAAD10c1QNfR+06YQVcmx9BQ1cZydRpw51rTwTFtBo5jRKlqCxK2EJz6qOBJ+mjIrDQNP9o7+Zleq5i21qF5qxPVWpwAWpAh7/3+ZjEs7kjqPfN45D2fuQKTF8e+k396pY8UXtG//KBJgVgLYiRuBNX782A8cHg4D4cIc9fbYEE+OAUI8a4p6in3uhzRPjRS/YTnWUppMRq04AA=="
+  },
+  "c2c-internship": {
+    "width": 2400,
+    "height": 1542,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A young man smiling as he works on his laptop",
+    "focus": "55% 40%",
+    "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoYAA8APu1iqU2ppaOiMAgBMB2JYwAAV8c4Ha79Fn1F7sIgAADxIefbTpnO5vak3dNP+3tn8aTFxg6TCudOS05zDK50gXE/xnPkO2tX7Vr5fYcTXFSEh3GOwE1kuG2Ldw42SQskjQOVF73XSUFd/2jQnODtQAAA"
+  },
+  "c2c-hiring": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Two men shaking hands across a meeting table",
+    "focus": "55% 45%",
+    "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JagCdIEzRASu4t5LeRDPRxS5QQFowAP7cvFa75hKeS8uakhUC9sEo0ktKbsu5HaHz417RGh1QP/Muc8mAh7rtmRLNUC2SHMeLcNyUi77grUSMpVz/eAKsgkRgyQiWTmmMlvDmtHseOjN8MYf7WERrDY95YCNS6wdI+pPko1GsRp47XmhCuiVZvwPL30ucSlBT6DOHgy1F/9YoJjjwBkAA"
+  },
+  "c2c-college": {
+    "width": 2400,
+    "height": 1357,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A college building and its lawns on a sunny day",
+    "focus": "50% 55%",
+    "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABQBACdASoYAA4APu1kqk4ppaQiMAgBMB2JZACdMoKCqAsKYhIN2mm2fl6AAPhQmZPS2q8lzcoNcOtFt6ZdCo9qsDoaJT7/UG9dDLCxN6VfSQCOvv+HkSPWylyHlpedpbXPdZ4hVRsSvIuPEMbz4EHBeXiXFYtFSwi1Vp6lbyoAAA=="
+  },
+  "c2c-iti": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A trainee wiring up electrical training panels in a workshop",
+    "focus": "50% 40%",
+    "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAACwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JQAAGvXuYPa+83e2kgAD4sr/VNsFIepipmrxhlE6ZBSyhmHtLM8Ewmem0p9v1k+WFE+K9+Vwu3jh39ovpL99HlVUFMm7XmOKbEzmUE4yZ5nTlZtTx+DTMFM8GwnK47BWGAekmizF6DBX7Q9XEsC5XI6sop/hsklCWQ+p8ZtjXyFE5qJlsQRcAAAA="
+  },
+  "c2c-poly": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A trainee servicing an air conditioner in a training lab",
+    "focus": "60% 45%",
+    "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwC7AYzQyZIRDBafnIoX+W11OoiiAAD5Vr1iRZM04gADLfEYwGpVs6V2qKfh8puW/Qw4Qa/cefLrRDBFAf7eUjQwt/nD2qx5W2+kveAiITWKXQxtYzLjbw5DkhDkSuxWOUdPbVOWB8p93CH/6Tdhmc59s0zs3VUInE1Mtuvg++312j8vN9ZB4exdOmWwYMJBeu6z/mnNoI7+G3VEvmrWtHQ9JUstmkNQAA=="
+  },
+  "hr-hero": {
+    "width": 2296,
+    "height": 4067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Two women in yellow saris laughing together on a village road",
+    "focus": "50% 35%",
+    "lqip": "data:image/webp;base64,UklGRnoBAABXRUJQVlA4IG4BAADwBwCdASoYACoAPu1wrVIppiQiqrgIATAdiWwAv2rPPcfJW8tDmtJgXUSRyo+lUdov0dowb6git2562zef9b9fBO5O4yOhBAAA/vA/DfouigmCYkps4he/2cE2duXZHl8UjsnYHOKnEhLfG5EyPUWPx1qewxXxs/PlntcKrZJLqbrUf6qnZH0zS6jKh5P0zTikTcKzLe/AjUlRRNN7tmoo9js2EOjtKZ03CS0C7Fhh0mNkEFvqUKGzb5YzbGlQY8HMkZlariSboQ46aSGfxdE/5etyZWvTM5UObwDEAkKzMrKBIBKNSukUDH9ji6jXkvWkdo6XLmD2a5PAZ0t+M0VpsVlCeoTa8/51j81KePc2bh717ANV5n7o2m5BxHQqa9ym/k3ubLFvvb+FAPtZlPjODngHxoOaIA7HqaChn03dIeALhmJLWwQo4ZC3AkgMN1ur3otw2tktE45gI5DDtYdt8EGlo+8rcyz3BKPwAAA="
+  },
+  "hr-work": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A woman smiling at her desk in an office",
+    "focus": "50% 40%",
+    "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACw/f/gPJBgmhbucSaC4XX4AP7vwoGBmWTMwcgcqeJ/0awYrUeYFBnrmTnvCu+tz009qzXvl+RRQnbunHA8u8ciIOHgrLkrOLXDlMI/kw8PwSJzyJEQhA8T+nn4iOjlcz9YCO2AAA=="
+  },
+  "hr-enterprise": {
+    "width": 2400,
+    "height": 1597,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Women at work in their own clothing boutique",
+    "focus": "55% 40%",
+    "lqip": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAAAQBQCdASoYABAAPu1iqU2ppaOiMAgBMB2JZgCdMoR3AkgPfIeXZ9UDfPDxx9awqKwAAP7f7cQf6aDEbg4Dxv2vISMALQlN4mqLUhYVQA1HNKBRqH+dhDeA7eeS1ihjrk7f2KTknH13Gb1z9MxYxGFBsUMVvq959PqNFjwvIYTa5WSjz0DC7oeihWMs158qiJpTjbMkDydgFbv8OcN0eHzSdyNsDQujw5Vx418PXp28f17xn1xOus612e5iLEGAAAA="
+  },
+  "hr-lead": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A woman leading a discussion across a meeting table",
+    "focus": "60% 40%",
+    "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAACwBACdASoYABAAPu1mqk4ppaOiMAgBMB2JQBdgMYnb7ns1AfgpIlYh0W0ITcMAAP7nGRvS7mfVtcGKd/hfdk0kJDDqxF9Jjq13pEMcG5eXKlXKZYCZB1TGl9y1/ezyDHa/EJI4lWGddwV7lWVEqryKOLW9LwNkfIAxLBp7Ids803CxEa84lBNB7GAELUehLZ63uo3bc+Coc8QqshSvW2w8TkkAAA=="
+  },
+  "hr-village": {
+    "width": 2400,
+    "height": 3000,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A woman in a red dupatta talking on her phone",
+    "focus": "45% 35%",
+    "lqip": "data:image/webp;base64,UklGRlYBAABXRUJQVlA4IEoBAADwBwCdASoYAB4APu1oqU8ppiOiMBgIATAdiWwArC9J1gMKV00neXDaA0nzQZJlmoPbCuwYkteYL03yFyedwV4LzyQqbPuFZwAA/vQir/rZJh65MSlBQ048+JGYrXoWCziCpNn6QH2m0/7CmcDU5Q1jiQvMS82/u9cHZhZrVvu8gIbs8Haaq27PKTW9w5ae/oxTWNp78HH7OwSzIO4woI4jSP45E5eOxuYmgFsOktgcgLv5pbx/yj/z0ofX+uOpk2H+mtgK/WEwcfTipTCN7fQ8+7hJ69h/RvrTmyddutupbYIKHUnzo+q+uz1KauF9E4/uxoabuy6/OaL66M1XG8kixcMm/KcofxcMv5nYte9iscLY8ym7UedfKiDMyG287h7RFbeorTWU7pMM9V6vaW+2jUm0syOBwAz0U8l/vQH/lCP8m4x3d4yEAAA="
+  },
+  "hr-city": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A woman taking a call at her office desk",
+    "focus": "55% 40%",
+    "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQAB8wEHWi4O9R4CX7e0d55AA/rIw9lQf3MgwQ6R+ndhWaMK0WXWio0Fej4DvxRDLVHSmRmG9C4Wqa20RUYEbXXpOo0o2ygVwEbQ42SsdxJfGWmPw55AWPV7x+Td83DNc+3g+Wm+P398Hpv1R/eZ7L5jQngi8Y4Dl+xnfN3kltNtSU5WXLuMiRTnu4lnyNog54FuWHpicaIAA"
+  },
+  "yf-hero": {
+    "width": 2400,
+    "height": 3601,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A young woman packing orders for her own small brand",
+    "focus": "55% 40%",
+    "lqip": "data:image/webp;base64,UklGRhgBAABXRUJQVlA4IAwBAADQBgCdASoYACQAPu1wsFKppiSipWmZMB2JZACxH6IOYDUZF7nr/Pv8vVDYLFrTs+U1EbavVynWG2R9Bu0YQAAA/u/dbK/gQIdtrr/HyxWRNS/loBOMh3CXFkaGSfr4JeCaSVuxpwOuCITO6yqJf8fbsbffmMz/950q+Xiv3uTiNyzzEamrEIfyD0euJ6ZNXsQfT/5n34f0MV8AtSehPAgUMpY2xrtwdOuOMoxrGsF2p1G75Gwjxce7xzoT07gok5S2OX63igVA5QVkD14yi6WEZjsC3G4KuhHEW38a6OBuN16YAbKDjXXlWsRkJLgZt+6RFbSklq4yJSyEUw7V4g9vfOVQ3saTlpVhGKAA"
+  },
+  "yf-challenge": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Two students working through an idea on a laptop",
+    "focus": "50% 40%",
+    "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAACwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZAC26IpJ/gOcu994pMgzy8p6PZeYAP5kM5hQ8wKl3kTa5z2mqoLeLBrmszMYwx4nPthmyzrK9pfRblc0WLAYyT8UKnkmni6dn5f+WQp16vyfI5Lm1N6FafjX22lToYSVvn0FlAVoX2VmUzltDuysTxN1HMQkQbsPhD3dLSh+E1xzMLgdSgPyF4cVx8vneQ1VlVjVEHt5gL2QC+AHpnsW8NAAAA=="
+  },
+  "yf-bootcamp": {
+    "width": 2400,
+    "height": 1597,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A founder walking a teammate through a wall of sticky notes",
+    "focus": "60% 35%",
+    "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdAYyeq2jpvCixrgw4bsAA/kCTbn+iNQjSHMH2QFeFBxMeeCeF1t+Lm0YdmVJ9PmCXD9cd+2RFFYAOGCjd9l1qQCKu1+bGUY96isXN2XgEj4I0GRnH4ckl3y5uAXjrtwgS+RLNZdCS6R0aO/QNDMO/P/3TJubwFtM240b0m8Gs7Xj4AeM0tox2E9nZrwy1OoIA5/Dc3nBmlYK7/fo14AA="
+  },
+  "yf-seed": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A smiling woman at work on a traditional loom",
+    "focus": "55% 40%",
+    "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZACdMoAvXhu6XclVUcJJ7gacwAD9USI/ouOnfu5o10Ayxp9FFiZ4RZiPiKDs6h4HkD1og4KyVRc2veLE2iZri6kW8pn/LMmlKnvLNzn3kMhhw/mDDSPROv0PtFCpQP9P+G8qH6rET9wL9i7RPwtc3RzCIUtFYQdwLQCYQAA="
+  },
+  "yf-pitch": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A full auditorium of young people watching the stage",
+    "focus": "50% 45%",
+    "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQAB8ZkITAXsoTRSN0aQrl0gAAP7vUt2zbGU2X3o++Ar1H7TkW/9wqYb9xqdEmfhUpnjfbJwCOXkk4IpgtPGRqoxQCW20PYXqWIa7k7t2gedoKanlqrjp13F2tHg+3BjdWq0LqXKZI+erb3ys+PP6BDTwb4N76/sVWBzwgAeJr08BnghGpI/zGv8YAAAA"
+  },
+  "cf-hero": {
+    "width": 2400,
+    "height": 1603,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A mentor showing a schoolgirl a plant she is holding",
+    "focus": "50% 35%",
+    "lqip": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAAAQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZgC06BUhZ51Bo25Cx1SOAAD+xZYvJ23J6x880JxmpRJuxUFk+Gh4JfLlT04FmYc8O1tTS+94OtMFVVkCNJ0/DgsYU0l1DWIb/fOlAsdsphY0Q6wT2HUhwEWFDeT7MvtiB0yrh5ogqG3+trg1MEb7nLYnD36oAV5uYrpSgTYIbSSCM/mFLVpKIHIvd7PslqHkAA=="
+  },
+  "cf-learner": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A student reading at a library table",
+    "focus": "45% 45%",
+    "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdMoRwAAOsKhbFxPEAAOlDaFLnvLeg5vz+mXe9xnBWUVro2/uUaKp8XQD4BevwdZR6Uj8ta4xRsFX5UdzmiaawRlq5wOCuYH2naKzW+XCUhlH8UQfrfvSVh8fu0ggvo8gnKIwh10qY7Crx05Nkx78S//LeoKQIAA=="
+  },
+  "cf-volunteer": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Volunteers clearing litter from a park",
+    "focus": "50% 45%",
+    "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JQBadAvdFkjYapvofoAD+5dZUx485u8LJWc1Tzgs+zaukN9xk/NLn+lt2JetBEbPE7unnMlLcBE1E77GnTLxf/0HrI7nxWv2/0XcpdWrnMc3rN9J8ZqGY3xfgRUn1u2jOjIXTB0zneRdBpTTMRWCGpSGJU4XPIq88tHnYyDxuZ1kWNQAAAA=="
+  },
+  "cf-chapter": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "College students in a classroom, one with his arms folded",
+    "focus": "55% 40%",
+    "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZgAIEDikcKjttZaZEzymRFopFkYId+AA3TSqn0OVRWq4Z1UtPC3YfUREAa8Ux8W7Ococ9JmstvAuTzuzSRgphRv7WoiKEEXOXDGjt8svKq3gcGOmc4RJLt2z8CJuZ1vTa56UvhLUnxjW4Quo7fjbVob+IuZ/ti7dFXxajCPgmydChODr3tJ09dehvL7p3UhLjSmI3xgLC38RorVSUllQEJzMIN/L3MVYAA=="
+  },
+  "cf-mentor": {
+    "width": 2400,
+    "height": 3104,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Two young people talking over a laptop at a table",
+    "focus": "50% 40%",
+    "lqip": "data:image/webp;base64,UklGRiwBAABXRUJQVlA4ICABAABQBgCdASoYAB8APu1gq1AppSOisBgIATAdiWIAnTLKcyDQHLkXax42cilv/9sWZkHeOR+F5cECTQwZQAD+3t93aatfUgUoeNPPkOEyo8UeTd52wqkykl+FpC1MqXq4mNaIiliqj2BMzgcPwszh+9V0nm9MrF1xdnjXKJ5q+0BsCfGP8R7dd+j65nV9dvWMUIJa3Q/hdO/Rp/p7S8QfMidcgkREJkmS+NDvPGPtb9YfJklbcfBCmyxqd/L8RE6E2I5Nd3brljW3o3PacNhih9NS0skdDz6gUCSoqpeH4UtloGvl5wMgFVAqc6INiRL1BGVfK5b9HQ90J5nEM9CpE+rd6DO3VpG5NSncJi+GiCjuw1xB06f+vIBIomJroD7gAAA="
+  },
+  "sd-hero": {
+    "width": 2400,
+    "height": 1601,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A drone spraying a green field",
+    "focus": "45% 45%",
+    "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBYdhECawTjlplAFjB2MTDoA/tUWTf9NCDjPP1QFDeilX+jE/Y8OkW5MStvRFRJP5O2Ip7lNdOSSP3+MVf8i60ImKFZVo7OtdrlOVhy3nEB6/AEfgCyKJvwAAA=="
+  },
+  "sd-climate": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Runners on a smoggy morning near Rashtrapati Bhavan, New Delhi",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABQAwCdASoYABAAPu1kqk4ppaQiMAgBMB2JZwAAItYJUYESAABfpgZaaStzPfkkTjWuYnM5TgE5zqALroQd0uQXm4helXOe6XseK29GMet+CiAA"
+  },
+  "sd-water": {
+    "width": 2400,
+    "height": 1800,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Women carrying water pots home from a well at sunrise, Araku Valley",
+    "focus": "55% 60%",
+    "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAADwBACdASoYABIAPu1ur1IppiQiqAgBMB2JZACdMuiBxF9qS87uHEe5+SzTWECb2NAA/u0f9JeqcHXLRL+eusW5scOaKA5PnTBMeA/9vCKdoEFyxcbfrrt65dYyT7ITORjmDEpCzotJWDIcp8hW9JHJGtx90YzbSz9ud1JMQ80KhvMbmG/LFtZT6s5dBjT4nDWPOYL89jz0j7K2XmY2APrFgorigYN4X8O3HmAA"
+  },
+  "sd-farm": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A farmer working in a tall green field",
+    "focus": "50% 45%",
+    "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbAC7MoACN9R0/sBktBlhGQAA/u1hfP60obn7qL1XfvY7d82+sHtUzExPVCa4ebTJhSvPj4wibi8JhHkwr0yZVptJBDzQRYiNKs/21bgYBbPg+ib+4I4vHwIdEi0ppekoOqQ11eOQYurNJioyEYNV4JmkFIfAAAA="
+  },
+  "sd-resilience": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A cyclist and a rickshaw crossing a flooded street",
+    "focus": "50% 55%",
+    "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwAwCdASoYABAAPu1iqU2ppaQiMAgBMB2JYwCsAB5fl7c2DacMZ8jQAP7aeZzBlRRltnO6fatygQ7NjpQXK2oDX7w/LKfaoX8qSKDLz9G72AGHK8dDbBI34Hdbs0Glh2mjbjaERX2gRyB8wX2zQOv0SNpUgtouQ41w/9wTGFXjT+PFHV9z9nJ6AAA="
+  },
+  "sa-hero": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A doctor checking a young man's eyes",
+    "focus": "45% 35%",
+    "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZQAD5sIGw8UHIcPRcjcpPiAA/rUnZn7X7Ein3BHBrgkctBr+o+C2CNWiIR9e1a2uHk3+zSTwXl2vp8+CQP7oxddUeJ+WnlxG9c+h3pHqFUzO3joibk8M2h2uza0P4/qKgOPbgM9+b4NSdeWDORq3Ad9p9+vHZl/fq1+wUSgE+A6dIAA="
+  },
+  "sa-access": {
+    "width": 2400,
+    "height": 1800,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A child getting a vaccine in the arm",
+    "focus": "50% 45%",
+    "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAABQBQCdASoYABIAPu1wsFIppiSiqAgBMB2JZACdMxMCmBAY3VxA+N4h//yqgCOXZ9enxQAAyXNMne7La4Ts4te5o6Ru/zTd2oQLFYPXNGURz3M8ePbVpp22FzWyXDRIm/CBkh0asV4ASUjkIIm46cPoX5R4PauRx7BDIszRmMzQtOsNUnJW3tWGkkuFsXrm5Ro0r1ajk+Bi1jcOZoe1yYTJ2DQIY8CM9P1jAAAA"
+  },
+  "sa-awareness": {
+    "width": 2400,
+    "height": 3409,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A woman in a sari reading on her phone",
+    "focus": "45% 35%",
+    "lqip": "data:image/webp;base64,UklGRjoBAABXRUJQVlA4IC4BAADwBwCdASoYACIAPu1krFAppSQiqrgMATAdiWwAnTMRwNnKSyqOVjD7ossdeIRH5J/uMdlPNxfd0EEuPoQwDEmsEU1NNaNtFbQA/qIEtlCrfU1ZV52BjYPgOf5LMHj5l4Tp//JT/0lQkA6Kzim1GM4eYYU/nai5Ovo8re//k5NYnJmLeHkKK8thSotayqX4lZh9WUuE44q3i27dGbeDdb2wjKCFhUaBx+B0PyWYhC+DxAW2R4zG37v6LEBR72HsMNoymJXq+y3mrw+YDyebEZhcFZ5fii4Tq4b/PNyvEymS7zCIuWtkgd4XjgOrDu3hgE6uPg1cIW3Usg2bTjnaIqkSXvJ37odsC0f4InjRAYzLtna8aBRp+dFdoPYXDvNeic0SdvUjMNXjdLH2thvQAA=="
+  },
+  "sa-care": {
+    "width": 2400,
+    "height": 3600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A health worker going through a tablet with a patient",
+    "focus": "55% 40%",
+    "lqip": "data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAABQBwCdASoYACQAPu1wq1KppiOipWsxMB2JQBBeWiCdNSfwBmlUIldhfhvim63EzfjYaAsALNp8dwxUP22QrjCBvjKAAP7zf6m1AiOSn32P4ydXP4lbUtOC91u55h8jIcskhcdlIfnTigXeFTiXey5423SE2tzSwdaLt7HK8wQMt2UciepwETH2RZyI8nx4Nos35pbj23Cnom5k3D4eZAqrNpJHaY6xKOHrruokyR13HtpI1U4dhW4VZD0WAR7K1ug8IeIpqx/BRFAl12D4zhX7uFw7JW/iew0C1PE9XvTWdanMQtXVau2HPkGKzGd9mTdf50YiOKqdQpsYe0/iBiGEjwAAAA=="
+  },
+  "ag-hero": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "An engineer testing a circuit board at his lab bench",
+    "focus": "40% 40%",
+    "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAADQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZgCdEfti2DlrC/RMPQ7NJpGg3+qKAAD+YM4NB1qgA2O/VatAL67qsI9qhcSlCfszpaAVTIaRCSyjgIGLGMAkskPBN8XojnOo+XP4we71Fm8xlUGO9vAHvHFYHJgdiN8kOELJQQixE8Y4n6U9f0d+I+UW0GT+VkTfL3mhV+KOouMTfCDLV1ig3+XoLBP//0xwTvFDh/mdOZ3URFb4izN76Yx7CTiKtL4i/qGPvkOXW6IzqJGAAA=="
+  },
+  "ag-builder": {
+    "width": 2400,
+    "height": 3600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A young man writing code on his laptop",
+    "focus": "50% 35%",
+    "lqip": "data:image/webp;base64,UklGRjoBAABXRUJQVlA4IC4BAACQBwCdASoYACQAPu1qqlGppaOiqrgKATAdiWoArDMNAKkwDrvH+sITxzgHklfC4NkA0b+kfXffM/7WmWAh8ndSOcUNvvwA/o0ywFwUlm98H1iuHox9XItuIQJTIB30OMgM1ymu+dUTjDcVtiSEWOIFvAWRfThmz08idfvE4TVMhKE7HDnBUIJE0Km2h3VkCsA73kEIKPN74mEYefcSOgryJaosaPLvN50X1u8oWAkAbKoktaC8prwUzpEERj5tf1UU/6Y0Ut5D/S5iYmOxPo+bR3fwYANNoVue59KMlSpOS+CZEVTeVyBD3PBBjfjzjvi6dIvdLDtKoutCm/F8pJQtPeRYgqXJTrIj0lIZY7ROLlYNZ5buXNUCZ0tilYqSOD5ixDgHf5daGyG8EKQAAA=="
+  },
+  "sl-hero": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "School students marching with placards about saving the planet",
+    "focus": "50% 40%",
+    "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdAdwLhUPoLYhWUjDOzuNPpQRMAP6+jUBibz/JUBVgWPqw60s4XKILPpoyjgY2kY5ZkI5P6/sZkbe4f9Fqo7R4SFzOFmFM/LgESqGUTCSyV1WqMzezOt5OxbknFRSMckry+hR0wc0UusA/eJMAtpJb+fBkd8FGuSiuWVqmFaoBEC+uq8VEN7XJOe0+lUcQ/b6WAAA="
+  },
+  "sch-hero": {
+    "width": 2400,
+    "height": 1800,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "College students celebrating together, shirts signed in coloured ink",
+    "focus": "50% 35%",
+    "lqip": "data:image/webp;base64,UklGRiQBAABXRUJQVlA4IBgBAAAwBgCdASoYABIAPu1sq1EppaOiqAqpMB2JYgCdMyQOLbZg7r8bIO9ophxxfRBJdFRzi8GHokcGgOTgAPoQLCax3QvwKGOZcPwT6YzttZh/90Oce8NENeRQt8xyMURo4RAp9YWTyKJy4Frz4WzmC2GGmJTCj7LnADX2fCG1SyPKFwcvSIsqID1+o4XBO15PvYfzp3dEyU9xmyVpe+vIp6EXHzZ37fb6SmsiizbiAPVg8FkgyNX3oWFjQdKOlqQjQd+T+M+gxiGP0aKZscYVDyzMoCYUDXoXf7jQP6qiluCtYvpm+sIrRr7F93ZOSN1yeDWq3UQLmqpmi9blP5jw8POFk4mtvjP9/yjG4U79T4DqrL33Ry/IAAAA"
+  },
+  "cp-hero": {
+    "width": 2400,
+    "height": 1350,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Women in bright saris gathered together on their street",
+    "focus": "45% 40%",
+    "lqip": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAACwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JbACdMoRwIsAKL0SN3ItpcibyW/qgAPw4j8ouA2Zxd+uiF5oSeE7ZxjOdVLMYo3FSDPrja0SOxH+ThA/vzZpU+z16lsBVIYABvZ7eJJ3EmwhY9awkw61KEzkZ/e291YDSQm4f7Lm+YMNJfN7ybyWp+DS5WJyGPtGjCjbbiJkigFsPcymdxX+BSRG4tAyBdcQ7InEpGQ4XAmX5TcCBzkSZtHfuD8WuIAA="
+  },
+  "cp-planting": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Two boys planting a sapling in red soil",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdL1yVhYfR55I22VjXStX/tgAA8mcWAv92hHqVWXwxuA99MSmfX+cwge/Bv6LRc2YoVu8mvkA/M7E57aCFWucPKSHlJhEyybAonuq86aQgtLLnH79gzg/NtffZr6D+gq3xPpTwOd+UtYFuj7nfEhirQCK7ttvJQC/EDqQQFN9qHmiCBqGJH5vB8eAA"
+  },
+  "cp-cleanup": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Volunteers in rain jackets clearing waste on a hillside",
+    "focus": "45% 40%",
+    "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdAB6s0a9pbpCMINN4VHAA/tUWTgo+tW1oI8+6qYN7MWo5S8mGuc+i/xPz6aPMedUJDOtP9TZhqHowRJsbPx9dAqc82HkTtgUCFV1F8mZRPErn3xQmUB87rjMQf9++j+w191OKfhLHlzGj4NrDyqTYyQF1MckS7fH3dnqdNiA0pddSc+ynXUMTS8X6AAA="
+  },
+  "news-hero": {
+    "width": 2400,
+    "height": 1601,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Students sitting together on the ground at a school event",
+    "focus": "45% 45%",
+    "lqip": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAAAQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JagCdMoAo1/jgBclLSMhhgAD9b+95CMVeAXTwItS/wlvZ+qUK+n7rtilyHMkZxl6d70XN2MaMwODOi+b9pWDROf5s/0MBF+8dfjXYFC0zTcm738xVLjmGajkRKwLqVnSs5X2RtyPNHAMiikl7CB14spI1f7su36UnBX9Pe3OY3lFnSzoCqfHrUPuoBrmDQfA/a+ZmKOzwZt8CYvQKR3FnDSlF7HQbp8RQ1GnLgnXI0UcdXkMNa9+mRbXLeEEVUdZPL4VPCruX7xKk+AA="
   }
 }

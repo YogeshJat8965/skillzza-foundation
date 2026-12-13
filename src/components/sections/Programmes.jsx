@@ -1,6 +1,7 @@
 import { useCallback, useRef } from 'react';
 import { PiArrowLeftBold, PiArrowRightBold } from 'react-icons/pi';
 import { programmes } from '../../data/content';
+import { programmeLink } from '../../data/programmes';
 import { useSectionFocus } from '../../hooks/useSectionFocus';
 import { useTicker } from '../../hooks/useTicker';
 import Petals from '../brand/Petals';
@@ -23,7 +24,12 @@ function ProgrammeCard({ item, spotlight, copy }) {
           {item.subtitle && <span className="prog-sub"> - {item.subtitle}</span>}
         </h3>
         <p className="prog-text">{item.body}</p>
-        <a href="#" className="link-arrow prog-link" tabIndex={copy ? -1 : undefined}>
+        <a
+          href={programmeLink(item.id).href}
+          data-focus={programmeLink(item.id).focus}
+          className="link-arrow prog-link"
+          tabIndex={copy ? -1 : undefined}
+        >
           <ArrowText>{programmes.learnMore}</ArrowText>
         </a>
       </div>
@@ -61,7 +67,12 @@ export default function Programmes() {
               {programmes.fundCta}
             </ArrowLink>
             <div className="programmes-arrows">
-              <button type="button" className="round-btn" aria-label="Previous programme" onClick={() => ticker.nudge(-1)}>
+              <button
+                type="button"
+                className="round-btn"
+                aria-label="Previous programme"
+                onClick={() => ticker.nudge(-1)}
+              >
                 <PiArrowLeftBold aria-hidden="true" />
               </button>
               <button type="button" className="round-btn" aria-label="Next programme" onClick={() => ticker.nudge(1)}>

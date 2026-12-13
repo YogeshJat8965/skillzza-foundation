@@ -1,67 +1,877 @@
 [
-  { "key": "hero", "pexelsId": 8636598, "page": "https://www.pexels.com/photo/a-woman-giving-presentation-to-colleagues-8636598/", "alt": "A young woman presenting her ideas to a group of peers in a bright meeting room", "focus": "50% 50%" },
-  { "key": "pathway-learn", "pexelsId": 18012459, "page": "https://www.pexels.com/photo/two-girls-in-school-uniforms-sitting-at-a-desk-18012459/", "alt": "Two schoolgirls in uniform writing in their notebooks at a classroom desk", "focus": "45% 55%" },
-  { "key": "pathway-earn", "pexelsId": 31321059, "page": "https://www.pexels.com/photo/smiling-textile-factory-workers-at-computers-31321059/", "alt": "Two women smiling as they work at computers in their workplace", "focus": "42% 50%" },
-  { "key": "pathway-lead", "pexelsId": 14507070, "page": "https://www.pexels.com/photo/brunette-young-woman-with-headscarf-sitting-at-market-14507070/", "alt": "A young woman running her own market stall of handmade crafts", "focus": "60% 35%" },
-  { "key": "prog-schools", "pexelsId": 20556421, "page": "https://www.pexels.com/photo/smiling-girl-and-boys-sitting-under-walls-with-letters-at-school-20556421/", "alt": "Children laughing together against a colourful alphabet wall at school", "focus": "50% 72%" },
-  { "key": "prog-padho-aage", "pexelsId": 3231358, "page": "https://www.pexels.com/photo/photograph-of-girls-in-a-classroom-3231358/", "alt": "Schoolgirls in uniform listening attentively in class", "focus": "35% 50%" },
-  { "key": "prog-skillup", "pexelsId": 4622108, "page": "https://www.pexels.com/photo/indian-students-doing-homework-in-campus-meadow-4622108/", "alt": "College students sharing a laptop and books on their campus lawn", "focus": "50% 70%" },
-  { "key": "prog-career", "pexelsId": 34947115, "page": "https://www.pexels.com/photo/engaged-students-in-a-seminar-setting-34947115/", "alt": "Young professionals taking notes during an industry masterclass", "focus": "62% 50%" },
-  { "key": "prog-her-rise", "pexelsId": 18067562, "page": "https://www.pexels.com/photo/women-in-office-by-laptop-at-table-18067562/", "alt": "Young women working together on a laptop", "focus": "50% 55%" },
-  { "key": "prog-founders", "pexelsId": 7413914, "page": "https://www.pexels.com/photo/man-and-woman-standing-near-the-white-board-7413914/", "alt": "Two young founders mapping out a startup idea on a whiteboard", "focus": "45% 55%" },
-  { "key": "focus-girls", "pexelsId": 12199101, "page": "https://www.pexels.com/photo/girls-in-indian-school-12199101/", "alt": "Girls and women learning together in a colourful rural classroom", "focus": "55% 55%" },
-  { "key": "focus-career", "pexelsId": 40259557, "page": "https://www.pexels.com/photo/interactive-classroom-session-with-engaged-students-40259557/", "alt": "Young adults attending an interactive session led by a trainer", "focus": "40% 60%" },
-  { "key": "focus-founders", "pexelsId": 39951328, "page": "https://www.pexels.com/photo/business-workshop-with-attentive-participants-39951328/", "alt": "Participants listening to a speaker at a founders' workshop", "focus": "55% 50%" },
-  { "key": "lab-ai", "pexelsId": 35551059, "page": "https://www.pexels.com/photo/interactive-classroom-session-with-engaged-students-35551059/", "alt": "Students learning in a modern lab classroom with an interactive display", "focus": "55% 60%" },
-  { "key": "lab-virtual", "pexelsId": 40211771, "page": "https://www.pexels.com/photo/young-girl-with-smartphone-outdoors-40211771/", "alt": "A young girl learning on a smartphone beside green fields", "focus": "45% 42%" },
-  { "key": "lab-innovation", "pexelsId": 33992840, "page": "https://www.pexels.com/photo/students-engaged-in-electronics-lab-activity-33992840/", "alt": "Students building and testing electronics projects in a hands-on lab", "focus": "55% 50%" },
-  { "key": "ai-sustainable", "pexelsId": 20445177, "page": "https://www.pexels.com/photo/farmer-in-india-20445177/", "alt": "A woman driving a tractor across a farm field", "focus": "55% 45%" },
-  { "key": "ai-health", "pexelsId": 40117751, "page": "https://www.pexels.com/photo/diverse-group-of-students-in-medical-lab-40117751/", "alt": "Young researchers working with microscopes in a medical lab", "focus": "40% 45%" },
-  { "key": "ai-fellows", "pexelsId": 39342696, "page": "https://www.pexels.com/photo/software-developer-working-in-modern-office-space-39342696/", "alt": "A young developer writing code at his desk", "focus": "65% 45%" },
-  { "key": "story-learn", "pexelsId": 16461275, "page": "https://www.pexels.com/photo/portrait-of-a-smiling-young-indian-student-reading-a-book-in-a-library-16461275/", "alt": "A young woman reading a book in a library", "focus": "72% 40%" },
-  { "key": "story-earn", "pexelsId": 37888103, "page": "https://www.pexels.com/photo/young-woman-working-at-computer-in-office-setting-37888103/", "alt": "A young woman focused on her work at an office computer", "focus": "35% 40%" },
-  { "key": "story-lead", "pexelsId": 11359621, "page": "https://www.pexels.com/photo/women-working-in-a-workshop-11359621/", "alt": "Two women at their sewing machines in a tailoring workshop", "focus": "50% 52%" },
-  { "key": "community", "pexelsId": 39006532, "page": "https://www.pexels.com/photo/group-of-indian-students-on-campus-bench-in-santiniketan-39006532/", "alt": "A group of college students sitting together on their campus", "focus": "55% 60%" },
-  { "key": "impact-map", "pexelsId": 31864391, "page": "https://www.pexels.com/photo/young-girl-learning-geography-with-indian-map-31864391/", "alt": "A schoolgirl pointing at a map of India in her classroom", "focus": "45% 45%" },
-  { "key": "scholar", "pexelsId": 3231359, "page": "https://www.pexels.com/photo/photograph-of-girls-wearing-uniform-3231359/", "alt": "Schoolgirls in uniform seated in a classroom", "focus": "45% 62%" },
-  { "key": "women-livelihood", "pexelsId": 36739505, "page": "https://www.pexels.com/photo/empowered-rajasthani-woman-operating-sewing-machine-36739505/", "alt": "A woman smiling at her sewing machine in her own workshop", "focus": "60% 45%" },
-  { "key": "story-school", "pexelsId": 15469318, "page": "https://www.pexels.com/photo/young-schoolgirls-in-uniforms-standing-in-front-of-a-building-and-smiling-15469318/", "alt": "Two schoolgirls in uniform laughing together on their way to class, school bags on their backs", "focus": "50% 40%" },
-  { "key": "story-college", "pexelsId": 16504588, "page": "https://www.pexels.com/photo/student-reading-a-book-16504588/", "alt": "A young woman studying from a textbook at a university library desk", "focus": "45% 45%" },
-  { "key": "story-enterprise", "pexelsId": 18977427, "page": "https://www.pexels.com/photo/woman-in-traditional-clothing-selling-pottery-18977427/", "alt": "A woman arranging handmade pottery at her own market stall", "focus": "30% 30%" },
-  { "key": "gap-scholar", "pexelsId": 19224969, "page": "https://www.pexels.com/photo/college-girl-sitting-in-library-reading-19224969/", "alt": "A young woman reading alone at a table by a window", "focus": "60% 45%" },
-  { "key": "gap-graduate", "pexelsId": 15598850, "page": "https://www.pexels.com/photo/young-indian-boy-is-doing-his-work-in-laptop-15598850/", "alt": "A young man on a bench, searching on his laptop", "focus": "50% 40%" },
-  { "key": "gap-founder", "pexelsId": 3869086, "page": "https://www.pexels.com/photo/indian-woman-sewing-dress-on-sewing-machine-3869086/", "alt": "A woman working at a sewing machine by a window at home", "focus": "45% 55%" },
-  { "key": "fa-girl-education", "pexelsId": 40582294, "page": "https://www.pexels.com/photo/indian-school-girls-smiling-indoors-40582294/", "alt": "Two schoolgirls in uniform smiling in their school corridor", "focus": "50% 40%" },
-  { "key": "fa-school-upskilling", "pexelsId": 22616347, "page": "https://www.pexels.com/photo/teacher-standing-among-young-boys-in-shirts-22616347/", "alt": "A teacher explaining a lesson to a crowd of curious schoolboys", "focus": "62% 40%" },
-  { "key": "fa-women-empowerment", "pexelsId": 17611927, "page": "https://www.pexels.com/photo/woman-in-traditional-clothing-sitting-with-smartphone-17611927/", "alt": "A woman in a bright saree checking her smartphone", "focus": "50% 45%" },
-  { "key": "fa-college-upskilling", "pexelsId": 4308091, "page": "https://www.pexels.com/photo/cheerful-young-indian-coworkers-with-laptop-discussing-project-in-office-4308091/", "alt": "A young woman taking notes as a mentor walks her through work on a laptop", "focus": "40% 45%" },
-  { "key": "fa-ai-upskilling", "pexelsId": 40538008, "page": "https://www.pexels.com/photo/young-students-engaged-in-robotics-project-40538008/", "alt": "Two schoolboys wiring up their own robotics project in a lab", "focus": "55% 55%" },
-  { "key": "band-talent", "pexelsId": 40378008, "page": "https://www.pexels.com/photo/indian-school-children-in-uniform-gathering-40378008/", "alt": "A crowd of schoolchildren in uniform, sitting together and looking ahead", "focus": "50% 45%" },
-  { "key": "vision-hero", "pexelsId": 10172966, "page": "https://www.pexels.com/photo/students-walking-on-a-street-10172966/", "alt": "Two schoolgirls in uniform walking down a busy market street", "focus": "55% 50%" },
-  { "key": "pin-agartala", "pexelsId": 40582306, "page": "https://www.pexels.com/photo/smiling-students-in-school-uniforms-in-india-40582306/", "alt": "Four school students in navy uniforms smiling outside their school in North East India", "focus": "50% 40%" },
-  { "key": "pin-raipur", "pexelsId": 36818423, "page": "https://www.pexels.com/photo/joyful-indian-children-smiling-outdoors-36818423/", "alt": "A schoolgirl with braided hair laughing beside a classmate", "focus": "30% 40%" },
-  { "key": "pin-jaipur", "pexelsId": 13812360, "page": "https://www.pexels.com/photo/girls-playing-games-on-the-street-13812360/", "alt": "Schoolgirls in sports uniforms playing with a hoop in the school grounds", "focus": "50% 40%" },
-  { "key": "pin-mumbai", "pexelsId": 16562720, "page": "https://www.pexels.com/photo/college-girl-walking-with-laptop-bag-16562720/", "alt": "A college student with a backpack on a tree-lined road", "focus": "50% 35%" },
-  { "key": "mission-women", "pexelsId": 35552523, "page": "https://www.pexels.com/photo/inclusive-education-in-rural-indian-classroom-35552523/", "alt": "Women in bright saris attending a class in a village school", "focus": "50% 50%" },
-  { "key": "value-stay", "pexelsId": 20356942, "page": "https://www.pexels.com/photo/farmers-in-india-20356942/", "alt": "A facilitator sitting in a circle with village women under a tree", "focus": "35% 60%" },
-  { "key": "value-girls", "pexelsId": 33526031, "page": "https://www.pexels.com/photo/nighttime-educational-scene-in-rural-india-33526031/", "alt": "A girl writing letters on a village wall by lamplight", "focus": "40% 50%" },
-  { "key": "value-count", "pexelsId": 31199564, "page": "https://www.pexels.com/photo/skilled-textile-worker-operating-sewing-machine-31199564/", "alt": "A woman smiling at her sewing machine on a factory floor", "focus": "40% 45%" },
-  { "key": "value-books", "pexelsId": 7964426, "page": "https://www.pexels.com/photo/woman-working-on-business-analytics-7964426/", "alt": "A woman reading through printed reports and charts on a desk", "focus": "50% 50%" },
-  { "key": "value-system", "pexelsId": 35152622, "page": "https://www.pexels.com/photo/rural-classroom-with-children-learning-in-india-35152622/", "alt": "Children sitting on mats in a government village classroom with their teacher", "focus": "50% 55%" },
-  { "key": "m30-hero", "pexelsId": 39112161, "page": "https://www.pexels.com/photo/aerial-view-of-school-assembly-in-jaipur-india-39112161/", "alt": "Students lined up for morning assembly outside a school, seen from above", "focus": "50% 60%" },
-  { "key": "target-skilled", "pexelsId": 35571660, "page": "https://www.pexels.com/photo/computer-classroom-with-focused-students-35571660/", "alt": "Rows of students working at computers in a full lab", "focus": "50% 50%" },
-  { "key": "target-girls", "pexelsId": 40582288, "page": "https://www.pexels.com/photo/40582288/", "alt": "A big group of schoolgirls in uniform smiling together", "focus": "50% 40%" },
-  { "key": "target-jobs", "pexelsId": 35872217, "page": "https://www.pexels.com/photo/technician-repairing-electronics-in-workshop-35872217/", "alt": "A young technician repairing electronics at his workbench", "focus": "45% 45%" },
-  { "key": "target-enterprise", "pexelsId": 11339065, "page": "https://www.pexels.com/photo/female-merchant-sitting-on-her-store-11339065/", "alt": "A woman sitting at the door of her own vegetable shop", "focus": "55% 45%" },
-  { "key": "m30-track", "pexelsId": 4308095, "page": "https://www.pexels.com/photo/focused-tutor-and-student-doing-homework-assignment-using-laptop-4308095/", "alt": "A mentor and a young woman going through her work on a laptop", "focus": "50% 40%" },
-  { "key": "partners-hero", "pexelsId": 4623465, "page": "https://www.pexels.com/photo/people-having-a-meeting-4623465/", "alt": "A team planning a programme together in front of a wall of sticky notes", "focus": "50% 40%" },
-  { "key": "pt-universities", "pexelsId": 40350770, "page": "https://www.pexels.com/photo/friends-enjoying-a-day-outdoors-at-kharagpur-campus-40350770/", "alt": "Three college students smiling on their university campus", "focus": "50% 35%" },
-  { "key": "pt-employers", "pexelsId": 4307874, "page": "https://www.pexels.com/photo/positive-young-indian-colleagues-using-tablet-in-modern-workspace-4307874/", "alt": "Two young colleagues going over work on a tablet", "focus": "60% 45%" },
-  { "key": "pt-foundations", "pexelsId": 20223767, "page": "https://www.pexels.com/photo/laughing-women-working-on-rural-field-20223767/", "alt": "Women laughing together as they work on their farm", "focus": "55% 50%" },
-  { "key": "pt-csr", "pexelsId": 14025670, "page": "https://www.pexels.com/photo/children-reading-books-14025670/", "alt": "Children sitting together outdoors reading new books", "focus": "50% 50%" },
-  { "key": "careers-hero", "pexelsId": 9159087, "page": "https://www.pexels.com/photo/a-teacher-pointing-at-a-student-s-laptop-during-class-9159087/", "alt": "A trainer guiding a student through her work on a laptop in class", "focus": "45% 45%" },
-  { "key": "reel-library", "pexelsId": 35551100, "page": "https://www.pexels.com/photo/students-studying-in-library-at-petlad-india-35551100/", "alt": "Students in uniform studying at rows of library desks", "focus": "50% 55%" },
-  { "key": "reel-lab", "pexelsId": 10638070, "page": "https://www.pexels.com/photo/students-sitting-in-the-classroom-10638070/", "alt": "Students working at computers in a school lab", "focus": "50% 50%" },
-  { "key": "reel-campus", "pexelsId": 37145891, "page": "https://www.pexels.com/photo/modern-educational-campus-in-india-at-daytime-37145891/", "alt": "Red-brick university buildings along a campus road", "focus": "55% 50%" },
-  { "key": "reel-reading", "pexelsId": 14025660, "page": "https://www.pexels.com/photo/children-in-a-circle-reading-books-14025660/", "alt": "Children sitting in a circle reading picture books outdoors", "focus": "50% 45%" }
+  {
+    "key": "hero",
+    "pexelsId": 8636598,
+    "page": "https://www.pexels.com/photo/a-woman-giving-presentation-to-colleagues-8636598/",
+    "alt": "A young woman presenting her ideas to a group of peers in a bright meeting room",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "pathway-learn",
+    "pexelsId": 18012459,
+    "page": "https://www.pexels.com/photo/two-girls-in-school-uniforms-sitting-at-a-desk-18012459/",
+    "alt": "Two schoolgirls in uniform writing in their notebooks at a classroom desk",
+    "focus": "45% 55%"
+  },
+  {
+    "key": "pathway-earn",
+    "pexelsId": 31321059,
+    "page": "https://www.pexels.com/photo/smiling-textile-factory-workers-at-computers-31321059/",
+    "alt": "Two women smiling as they work at computers in their workplace",
+    "focus": "42% 50%"
+  },
+  {
+    "key": "pathway-lead",
+    "pexelsId": 14507070,
+    "page": "https://www.pexels.com/photo/brunette-young-woman-with-headscarf-sitting-at-market-14507070/",
+    "alt": "A young woman running her own market stall of handmade crafts",
+    "focus": "60% 35%"
+  },
+  {
+    "key": "prog-schools",
+    "pexelsId": 20556421,
+    "page": "https://www.pexels.com/photo/smiling-girl-and-boys-sitting-under-walls-with-letters-at-school-20556421/",
+    "alt": "Children laughing together against a colourful alphabet wall at school",
+    "focus": "50% 72%"
+  },
+  {
+    "key": "prog-padho-aage",
+    "pexelsId": 3231358,
+    "page": "https://www.pexels.com/photo/photograph-of-girls-in-a-classroom-3231358/",
+    "alt": "Schoolgirls in uniform listening attentively in class",
+    "focus": "35% 50%"
+  },
+  {
+    "key": "prog-skillup",
+    "pexelsId": 4622108,
+    "page": "https://www.pexels.com/photo/indian-students-doing-homework-in-campus-meadow-4622108/",
+    "alt": "College students sharing a laptop and books on their campus lawn",
+    "focus": "50% 70%"
+  },
+  {
+    "key": "prog-career",
+    "pexelsId": 34947115,
+    "page": "https://www.pexels.com/photo/engaged-students-in-a-seminar-setting-34947115/",
+    "alt": "Young professionals taking notes during an industry masterclass",
+    "focus": "62% 50%"
+  },
+  {
+    "key": "prog-her-rise",
+    "pexelsId": 18067562,
+    "page": "https://www.pexels.com/photo/women-in-office-by-laptop-at-table-18067562/",
+    "alt": "Young women working together on a laptop",
+    "focus": "50% 55%"
+  },
+  {
+    "key": "prog-founders",
+    "pexelsId": 7413914,
+    "page": "https://www.pexels.com/photo/man-and-woman-standing-near-the-white-board-7413914/",
+    "alt": "Two young founders mapping out a startup idea on a whiteboard",
+    "focus": "45% 55%"
+  },
+  {
+    "key": "focus-girls",
+    "pexelsId": 12199101,
+    "page": "https://www.pexels.com/photo/girls-in-indian-school-12199101/",
+    "alt": "Girls and women learning together in a colourful rural classroom",
+    "focus": "55% 55%"
+  },
+  {
+    "key": "focus-career",
+    "pexelsId": 40259557,
+    "page": "https://www.pexels.com/photo/interactive-classroom-session-with-engaged-students-40259557/",
+    "alt": "Young adults attending an interactive session led by a trainer",
+    "focus": "40% 60%"
+  },
+  {
+    "key": "focus-founders",
+    "pexelsId": 39951328,
+    "page": "https://www.pexels.com/photo/business-workshop-with-attentive-participants-39951328/",
+    "alt": "Participants listening to a speaker at a founders' workshop",
+    "focus": "55% 50%"
+  },
+  {
+    "key": "lab-ai",
+    "pexelsId": 35551059,
+    "page": "https://www.pexels.com/photo/interactive-classroom-session-with-engaged-students-35551059/",
+    "alt": "Students learning in a modern lab classroom with an interactive display",
+    "focus": "55% 60%"
+  },
+  {
+    "key": "lab-virtual",
+    "pexelsId": 40211771,
+    "page": "https://www.pexels.com/photo/young-girl-with-smartphone-outdoors-40211771/",
+    "alt": "A young girl learning on a smartphone beside green fields",
+    "focus": "45% 42%"
+  },
+  {
+    "key": "lab-innovation",
+    "pexelsId": 33992840,
+    "page": "https://www.pexels.com/photo/students-engaged-in-electronics-lab-activity-33992840/",
+    "alt": "Students building and testing electronics projects in a hands-on lab",
+    "focus": "55% 50%"
+  },
+  {
+    "key": "ai-sustainable",
+    "pexelsId": 20445177,
+    "page": "https://www.pexels.com/photo/farmer-in-india-20445177/",
+    "alt": "A woman driving a tractor across a farm field",
+    "focus": "55% 45%"
+  },
+  {
+    "key": "ai-health",
+    "pexelsId": 40117751,
+    "page": "https://www.pexels.com/photo/diverse-group-of-students-in-medical-lab-40117751/",
+    "alt": "Young researchers working with microscopes in a medical lab",
+    "focus": "40% 45%"
+  },
+  {
+    "key": "ai-fellows",
+    "pexelsId": 39342696,
+    "page": "https://www.pexels.com/photo/software-developer-working-in-modern-office-space-39342696/",
+    "alt": "A young developer writing code at his desk",
+    "focus": "65% 45%"
+  },
+  {
+    "key": "story-learn",
+    "pexelsId": 16461275,
+    "page": "https://www.pexels.com/photo/portrait-of-a-smiling-young-indian-student-reading-a-book-in-a-library-16461275/",
+    "alt": "A young woman reading a book in a library",
+    "focus": "72% 40%"
+  },
+  {
+    "key": "story-earn",
+    "pexelsId": 37888103,
+    "page": "https://www.pexels.com/photo/young-woman-working-at-computer-in-office-setting-37888103/",
+    "alt": "A young woman focused on her work at an office computer",
+    "focus": "35% 40%"
+  },
+  {
+    "key": "story-lead",
+    "pexelsId": 11359621,
+    "page": "https://www.pexels.com/photo/women-working-in-a-workshop-11359621/",
+    "alt": "Two women at their sewing machines in a tailoring workshop",
+    "focus": "50% 52%"
+  },
+  {
+    "key": "community",
+    "pexelsId": 39006532,
+    "page": "https://www.pexels.com/photo/group-of-indian-students-on-campus-bench-in-santiniketan-39006532/",
+    "alt": "A group of college students sitting together on their campus",
+    "focus": "55% 60%"
+  },
+  {
+    "key": "impact-map",
+    "pexelsId": 31864391,
+    "page": "https://www.pexels.com/photo/young-girl-learning-geography-with-indian-map-31864391/",
+    "alt": "A schoolgirl pointing at a map of India in her classroom",
+    "focus": "45% 45%"
+  },
+  {
+    "key": "scholar",
+    "pexelsId": 3231359,
+    "page": "https://www.pexels.com/photo/photograph-of-girls-wearing-uniform-3231359/",
+    "alt": "Schoolgirls in uniform seated in a classroom",
+    "focus": "45% 62%"
+  },
+  {
+    "key": "women-livelihood",
+    "pexelsId": 36739505,
+    "page": "https://www.pexels.com/photo/empowered-rajasthani-woman-operating-sewing-machine-36739505/",
+    "alt": "A woman smiling at her sewing machine in her own workshop",
+    "focus": "60% 45%"
+  },
+  {
+    "key": "story-school",
+    "pexelsId": 15469318,
+    "page": "https://www.pexels.com/photo/young-schoolgirls-in-uniforms-standing-in-front-of-a-building-and-smiling-15469318/",
+    "alt": "Two schoolgirls in uniform laughing together on their way to class, school bags on their backs",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "story-college",
+    "pexelsId": 16504588,
+    "page": "https://www.pexels.com/photo/student-reading-a-book-16504588/",
+    "alt": "A young woman studying from a textbook at a university library desk",
+    "focus": "45% 45%"
+  },
+  {
+    "key": "story-enterprise",
+    "pexelsId": 18977427,
+    "page": "https://www.pexels.com/photo/woman-in-traditional-clothing-selling-pottery-18977427/",
+    "alt": "A woman arranging handmade pottery at her own market stall",
+    "focus": "30% 30%"
+  },
+  {
+    "key": "gap-scholar",
+    "pexelsId": 19224969,
+    "page": "https://www.pexels.com/photo/college-girl-sitting-in-library-reading-19224969/",
+    "alt": "A young woman reading alone at a table by a window",
+    "focus": "60% 45%"
+  },
+  {
+    "key": "gap-graduate",
+    "pexelsId": 15598850,
+    "page": "https://www.pexels.com/photo/young-indian-boy-is-doing-his-work-in-laptop-15598850/",
+    "alt": "A young man on a bench, searching on his laptop",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "gap-founder",
+    "pexelsId": 3869086,
+    "page": "https://www.pexels.com/photo/indian-woman-sewing-dress-on-sewing-machine-3869086/",
+    "alt": "A woman working at a sewing machine by a window at home",
+    "focus": "45% 55%"
+  },
+  {
+    "key": "fa-girl-education",
+    "pexelsId": 40582294,
+    "page": "https://www.pexels.com/photo/indian-school-girls-smiling-indoors-40582294/",
+    "alt": "Two schoolgirls in uniform smiling in their school corridor",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "fa-school-upskilling",
+    "pexelsId": 22616347,
+    "page": "https://www.pexels.com/photo/teacher-standing-among-young-boys-in-shirts-22616347/",
+    "alt": "A teacher explaining a lesson to a crowd of curious schoolboys",
+    "focus": "62% 40%"
+  },
+  {
+    "key": "fa-women-empowerment",
+    "pexelsId": 17611927,
+    "page": "https://www.pexels.com/photo/woman-in-traditional-clothing-sitting-with-smartphone-17611927/",
+    "alt": "A woman in a bright saree checking her smartphone",
+    "focus": "50% 45%"
+  },
+  {
+    "key": "fa-college-upskilling",
+    "pexelsId": 4308091,
+    "page": "https://www.pexels.com/photo/cheerful-young-indian-coworkers-with-laptop-discussing-project-in-office-4308091/",
+    "alt": "A young woman taking notes as a mentor walks her through work on a laptop",
+    "focus": "40% 45%"
+  },
+  {
+    "key": "fa-ai-upskilling",
+    "pexelsId": 40538008,
+    "page": "https://www.pexels.com/photo/young-students-engaged-in-robotics-project-40538008/",
+    "alt": "Two schoolboys wiring up their own robotics project in a lab",
+    "focus": "55% 55%"
+  },
+  {
+    "key": "band-talent",
+    "pexelsId": 40378008,
+    "page": "https://www.pexels.com/photo/indian-school-children-in-uniform-gathering-40378008/",
+    "alt": "A crowd of schoolchildren in uniform, sitting together and looking ahead",
+    "focus": "50% 45%"
+  },
+  {
+    "key": "vision-hero",
+    "pexelsId": 10172966,
+    "page": "https://www.pexels.com/photo/students-walking-on-a-street-10172966/",
+    "alt": "Two schoolgirls in uniform walking down a busy market street",
+    "focus": "55% 50%"
+  },
+  {
+    "key": "pin-agartala",
+    "pexelsId": 40582306,
+    "page": "https://www.pexels.com/photo/smiling-students-in-school-uniforms-in-india-40582306/",
+    "alt": "Four school students in navy uniforms smiling outside their school in North East India",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "pin-raipur",
+    "pexelsId": 36818423,
+    "page": "https://www.pexels.com/photo/joyful-indian-children-smiling-outdoors-36818423/",
+    "alt": "A schoolgirl with braided hair laughing beside a classmate",
+    "focus": "30% 40%"
+  },
+  {
+    "key": "pin-jaipur",
+    "pexelsId": 13812360,
+    "page": "https://www.pexels.com/photo/girls-playing-games-on-the-street-13812360/",
+    "alt": "Schoolgirls in sports uniforms playing with a hoop in the school grounds",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "pin-mumbai",
+    "pexelsId": 16562720,
+    "page": "https://www.pexels.com/photo/college-girl-walking-with-laptop-bag-16562720/",
+    "alt": "A college student with a backpack on a tree-lined road",
+    "focus": "50% 35%"
+  },
+  {
+    "key": "mission-women",
+    "pexelsId": 35552523,
+    "page": "https://www.pexels.com/photo/inclusive-education-in-rural-indian-classroom-35552523/",
+    "alt": "Women in bright saris attending a class in a village school",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "value-stay",
+    "pexelsId": 20356942,
+    "page": "https://www.pexels.com/photo/farmers-in-india-20356942/",
+    "alt": "A facilitator sitting in a circle with village women under a tree",
+    "focus": "35% 60%"
+  },
+  {
+    "key": "value-girls",
+    "pexelsId": 33526031,
+    "page": "https://www.pexels.com/photo/nighttime-educational-scene-in-rural-india-33526031/",
+    "alt": "A girl writing letters on a village wall by lamplight",
+    "focus": "40% 50%"
+  },
+  {
+    "key": "value-count",
+    "pexelsId": 31199564,
+    "page": "https://www.pexels.com/photo/skilled-textile-worker-operating-sewing-machine-31199564/",
+    "alt": "A woman smiling at her sewing machine on a factory floor",
+    "focus": "40% 45%"
+  },
+  {
+    "key": "value-books",
+    "pexelsId": 7964426,
+    "page": "https://www.pexels.com/photo/woman-working-on-business-analytics-7964426/",
+    "alt": "A woman reading through printed reports and charts on a desk",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "value-system",
+    "pexelsId": 35152622,
+    "page": "https://www.pexels.com/photo/rural-classroom-with-children-learning-in-india-35152622/",
+    "alt": "Children sitting on mats in a government village classroom with their teacher",
+    "focus": "50% 55%"
+  },
+  {
+    "key": "m30-hero",
+    "pexelsId": 39112161,
+    "page": "https://www.pexels.com/photo/aerial-view-of-school-assembly-in-jaipur-india-39112161/",
+    "alt": "Students lined up for morning assembly outside a school, seen from above",
+    "focus": "50% 60%"
+  },
+  {
+    "key": "target-skilled",
+    "pexelsId": 35571660,
+    "page": "https://www.pexels.com/photo/computer-classroom-with-focused-students-35571660/",
+    "alt": "Rows of students working at computers in a full lab",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "target-girls",
+    "pexelsId": 40582288,
+    "page": "https://www.pexels.com/photo/40582288/",
+    "alt": "A big group of schoolgirls in uniform smiling together",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "target-jobs",
+    "pexelsId": 35872217,
+    "page": "https://www.pexels.com/photo/technician-repairing-electronics-in-workshop-35872217/",
+    "alt": "A young technician repairing electronics at his workbench",
+    "focus": "45% 45%"
+  },
+  {
+    "key": "target-enterprise",
+    "pexelsId": 11339065,
+    "page": "https://www.pexels.com/photo/female-merchant-sitting-on-her-store-11339065/",
+    "alt": "A woman sitting at the door of her own vegetable shop",
+    "focus": "55% 45%"
+  },
+  {
+    "key": "m30-track",
+    "pexelsId": 4308095,
+    "page": "https://www.pexels.com/photo/focused-tutor-and-student-doing-homework-assignment-using-laptop-4308095/",
+    "alt": "A mentor and a young woman going through her work on a laptop",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "partners-hero",
+    "pexelsId": 4623465,
+    "page": "https://www.pexels.com/photo/people-having-a-meeting-4623465/",
+    "alt": "A team planning a programme together in front of a wall of sticky notes",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "pt-universities",
+    "pexelsId": 40350770,
+    "page": "https://www.pexels.com/photo/friends-enjoying-a-day-outdoors-at-kharagpur-campus-40350770/",
+    "alt": "Three college students smiling on their university campus",
+    "focus": "50% 35%"
+  },
+  {
+    "key": "pt-employers",
+    "pexelsId": 4307874,
+    "page": "https://www.pexels.com/photo/positive-young-indian-colleagues-using-tablet-in-modern-workspace-4307874/",
+    "alt": "Two young colleagues going over work on a tablet",
+    "focus": "60% 45%"
+  },
+  {
+    "key": "pt-foundations",
+    "pexelsId": 20223767,
+    "page": "https://www.pexels.com/photo/laughing-women-working-on-rural-field-20223767/",
+    "alt": "Women laughing together as they work on their farm",
+    "focus": "55% 50%"
+  },
+  {
+    "key": "pt-csr",
+    "pexelsId": 14025670,
+    "page": "https://www.pexels.com/photo/children-reading-books-14025670/",
+    "alt": "Children sitting together outdoors reading new books",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "careers-hero",
+    "pexelsId": 9159087,
+    "page": "https://www.pexels.com/photo/a-teacher-pointing-at-a-student-s-laptop-during-class-9159087/",
+    "alt": "A trainer guiding a student through her work on a laptop in class",
+    "focus": "45% 45%"
+  },
+  {
+    "key": "reel-library",
+    "pexelsId": 35551100,
+    "page": "https://www.pexels.com/photo/students-studying-in-library-at-petlad-india-35551100/",
+    "alt": "Students in uniform studying at rows of library desks",
+    "focus": "50% 55%"
+  },
+  {
+    "key": "reel-lab",
+    "pexelsId": 10638070,
+    "page": "https://www.pexels.com/photo/students-sitting-in-the-classroom-10638070/",
+    "alt": "Students working at computers in a school lab",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "reel-campus",
+    "pexelsId": 37145891,
+    "page": "https://www.pexels.com/photo/modern-educational-campus-in-india-at-daytime-37145891/",
+    "alt": "Red-brick university buildings along a campus road",
+    "focus": "55% 50%"
+  },
+  {
+    "key": "reel-reading",
+    "pexelsId": 14025660,
+    "page": "https://www.pexels.com/photo/children-in-a-circle-reading-books-14025660/",
+    "alt": "Children sitting in a circle reading picture books outdoors",
+    "focus": "50% 45%"
+  },
+  {
+    "key": "ss-hero",
+    "pexelsId": 35552292,
+    "page": "https://www.pexels.com/photo/engaging-classroom-activity-in-bangladesh-school-35552292/",
+    "alt": "Children in a rural classroom proudly holding up their drawings for their teacher",
+    "focus": "50% 45%"
+  },
+  {
+    "key": "ss-slates",
+    "pexelsId": 35558791,
+    "page": "https://www.pexels.com/photo/children-learning-at-rural-school-in-india-35558791/",
+    "alt": "Young children writing on slates on the floor of a village classroom",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "ss-smiles",
+    "pexelsId": 40378015,
+    "page": "https://www.pexels.com/photo/40378015/",
+    "alt": "A crowd of schoolboys in khaki uniforms grinning at the camera",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "ss-students",
+    "pexelsId": 10638115,
+    "page": "https://www.pexels.com/photo/10638115/",
+    "alt": "Schoolboys in uniform working together at a computer in their school lab",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "ss-teachers",
+    "pexelsId": 8466705,
+    "page": "https://www.pexels.com/photo/8466705/",
+    "alt": "A teacher explaining a lesson at the whiteboard",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "ss-labs",
+    "pexelsId": 10643463,
+    "page": "https://www.pexels.com/photo/students-learning-in-school-computer-lab-10643463/",
+    "alt": "Students at work in a school computer lab painted with tech illustrations",
+    "focus": "50% 55%"
+  },
+  {
+    "key": "ss-free",
+    "pexelsId": 40582291,
+    "page": "https://www.pexels.com/photo/40582291/",
+    "alt": "Students in uniform holding up their own posters in a school corridor",
+    "focus": "50% 45%"
+  },
+  {
+    "key": "pa-hero",
+    "pexelsId": 16562729,
+    "page": "https://www.pexels.com/photo/16562729/",
+    "alt": "A schoolgirl in glasses reading a book outdoors, her backpack beside her",
+    "focus": "45% 40%"
+  },
+  {
+    "key": "pa-school",
+    "pexelsId": 40582299,
+    "page": "https://www.pexels.com/photo/40582299/",
+    "alt": "Three schoolgirls in uniform smiling and making peace signs",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "pa-college",
+    "pexelsId": 6392977,
+    "page": "https://www.pexels.com/photo/6392977/",
+    "alt": "A young woman smiling as she studies at her desk",
+    "focus": "50% 35%"
+  },
+  {
+    "key": "pa-career",
+    "pexelsId": 17602823,
+    "page": "https://www.pexels.com/photo/focused-and-determined-this-young-girl-harnesses-the-power-of-technology-as-she-diligently-works-on-her-laptop-shaping-a-future-filled-with-endless-possibilities-17602823/",
+    "alt": "A young woman working on her laptop on a park bench",
+    "focus": "50% 45%"
+  },
+  {
+    "key": "pa-graduate",
+    "pexelsId": 13771314,
+    "page": "https://www.pexels.com/photo/a-woman-wearing-a-black-toga-holding-a-certificate-13771314/",
+    "alt": "A young woman in her graduation gown holding her certificate",
+    "focus": "50% 30%"
+  },
+  {
+    "key": "su-college",
+    "pexelsId": 15598845,
+    "page": "https://www.pexels.com/photo/young-indian-boy-is-doing-his-work-in-laptop-15598845/",
+    "alt": "A college student smiling as he works on his laptop on a bench",
+    "focus": "45% 40%"
+  },
+  {
+    "key": "su-iti",
+    "pexelsId": 35216547,
+    "page": "https://www.pexels.com/photo/technical-workshop-on-pcb-repair-35216547/",
+    "alt": "Two trainees soldering a circuit board in a hands-on workshop",
+    "focus": "45% 40%"
+  },
+  {
+    "key": "su-youth",
+    "pexelsId": 4307970,
+    "page": "https://www.pexels.com/photo/focused-young-indian-woman-typing-laptop-at-home-4307970/",
+    "alt": "A young woman typing on her laptop at home",
+    "focus": "55% 45%"
+  },
+  {
+    "key": "su-ai",
+    "pexelsId": 3861972,
+    "page": "https://www.pexels.com/photo/female-software-engineer-coding-on-computer-3861972/",
+    "alt": "Code on a pair of monitors and a laptop, seen from above a desk",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "su-digital",
+    "pexelsId": 33755641,
+    "page": "https://www.pexels.com/photo/33755641/",
+    "alt": "A trainee repairing electronics at a repair-course workbench",
+    "focus": "55% 45%"
+  },
+  {
+    "key": "su-creative",
+    "pexelsId": 15594934,
+    "page": "https://www.pexels.com/photo/young-indian-photographer-holding-his-professional-dslr-camera-and-clicking-pictures-15594934/",
+    "alt": "A young photographer smiling with his camera",
+    "focus": "50% 35%"
+  },
+  {
+    "key": "su-life",
+    "pexelsId": 7616700,
+    "page": "https://www.pexels.com/photo/group-students-talking-in-the-campus-7616700/",
+    "alt": "College students talking through their notes together on campus",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "c2c-hero",
+    "pexelsId": 20173236,
+    "page": "https://www.pexels.com/photo/young-people-listening-to-a-lecturer-and-sound-equipment-in-background-20173236/",
+    "alt": "A speaker from industry talking to a hall full of young people",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "c2c-masterclass",
+    "pexelsId": 40259575,
+    "page": "https://www.pexels.com/photo/40259575/",
+    "alt": "A student listening closely during a classroom session",
+    "focus": "45% 45%"
+  },
+  {
+    "key": "c2c-simulation",
+    "pexelsId": 4308104,
+    "page": "https://www.pexels.com/photo/happy-indian-partners-talking-while-working-on-project-using-laptop-4308104/",
+    "alt": "Two young colleagues working through a task together on a laptop",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "c2c-internship",
+    "pexelsId": 16659308,
+    "page": "https://www.pexels.com/photo/young-indian-corporate-man-is-looking-and-smiling-infront-of-camera-young-man-working-on-his-laptop-16659308/",
+    "alt": "A young man smiling as he works on his laptop",
+    "focus": "55% 40%"
+  },
+  {
+    "key": "c2c-hiring",
+    "pexelsId": 7255298,
+    "page": "https://www.pexels.com/photo/two-men-shaking-hands-7255298/",
+    "alt": "Two men shaking hands across a meeting table",
+    "focus": "55% 45%"
+  },
+  {
+    "key": "c2c-college",
+    "pexelsId": 20853049,
+    "page": "https://www.pexels.com/photo/university-building-in-india-in-sunlight-20853049/",
+    "alt": "A college building and its lawns on a sunny day",
+    "focus": "50% 55%"
+  },
+  {
+    "key": "c2c-iti",
+    "pexelsId": 37371667,
+    "page": "https://www.pexels.com/photo/young-engineer-working-in-research-laboratory-37371667/",
+    "alt": "A trainee wiring up electrical training panels in a workshop",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "c2c-poly",
+    "pexelsId": 33671149,
+    "page": "https://www.pexels.com/photo/air-conditioner-repair-technician-in-workshop-33671149/",
+    "alt": "A trainee servicing an air conditioner in a training lab",
+    "focus": "60% 45%"
+  },
+  {
+    "key": "hr-hero",
+    "pexelsId": 34657735,
+    "page": "https://www.pexels.com/photo/joyful-women-in-traditional-attire-on-rural-road-34657735/",
+    "alt": "Two women in yellow saris laughing together on a village road",
+    "focus": "50% 35%"
+  },
+  {
+    "key": "hr-work",
+    "pexelsId": 7580948,
+    "page": "https://www.pexels.com/photo/woman-inside-her-office-7580948/",
+    "alt": "A woman smiling at her desk in an office",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "hr-enterprise",
+    "pexelsId": 39424445,
+    "page": "https://www.pexels.com/photo/women-in-clothing-store-with-colorful-fabrics-39424445/",
+    "alt": "Women at work in their own clothing boutique",
+    "focus": "55% 40%"
+  },
+  {
+    "key": "hr-lead",
+    "pexelsId": 7875995,
+    "page": "https://www.pexels.com/photo/a-woman-talking-at-a-meeting-7875995/",
+    "alt": "A woman leading a discussion across a meeting table",
+    "focus": "60% 40%"
+  },
+  {
+    "key": "hr-village",
+    "pexelsId": 38165075,
+    "page": "https://www.pexels.com/photo/woman-in-traditional-attire-on-phone-38165075/",
+    "alt": "A woman in a red dupatta talking on her phone",
+    "focus": "45% 35%"
+  },
+  {
+    "key": "hr-city",
+    "pexelsId": 7580835,
+    "page": "https://www.pexels.com/photo/woman-talking-on-the-phone-7580835/",
+    "alt": "A woman taking a call at her office desk",
+    "focus": "55% 40%"
+  },
+  {
+    "key": "yf-hero",
+    "pexelsId": 7436476,
+    "page": "https://www.pexels.com/photo/a-woman-packing-orders-7436476/",
+    "alt": "A young woman packing orders for her own small brand",
+    "focus": "55% 40%"
+  },
+  {
+    "key": "yf-challenge",
+    "pexelsId": 15598638,
+    "page": "https://www.pexels.com/photo/15598638/",
+    "alt": "Two students working through an idea on a laptop",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "yf-bootcamp",
+    "pexelsId": 4623462,
+    "page": "https://www.pexels.com/photo/a-man-discussing-while-pointing-on-the-sticky-notes-4623462/",
+    "alt": "A founder walking a teammate through a wall of sticky notes",
+    "focus": "60% 35%"
+  },
+  {
+    "key": "yf-seed",
+    "pexelsId": 28382914,
+    "page": "https://www.pexels.com/photo/traditional-loom-weaving-by-skilled-artisan-28382914/",
+    "alt": "A smiling woman at work on a traditional loom",
+    "focus": "55% 40%"
+  },
+  {
+    "key": "yf-pitch",
+    "pexelsId": 18279964,
+    "page": "https://www.pexels.com/photo/crowd-clapping-in-the-audience-18279964/",
+    "alt": "A full auditorium of young people watching the stage",
+    "focus": "50% 45%"
+  },
+  {
+    "key": "cf-hero",
+    "pexelsId": 30945261,
+    "page": "https://www.pexels.com/photo/30945261/",
+    "alt": "A mentor showing a schoolgirl a plant she is holding",
+    "focus": "50% 35%"
+  },
+  {
+    "key": "cf-learner",
+    "pexelsId": 16504585,
+    "page": "https://www.pexels.com/photo/16504585/",
+    "alt": "A student reading at a library table",
+    "focus": "45% 45%"
+  },
+  {
+    "key": "cf-volunteer",
+    "pexelsId": 39038091,
+    "page": "https://www.pexels.com/photo/community-volunteers-cleaning-park-area-39038091/",
+    "alt": "Volunteers clearing litter from a park",
+    "focus": "50% 45%"
+  },
+  {
+    "key": "cf-chapter",
+    "pexelsId": 40259574,
+    "page": "https://www.pexels.com/photo/40259574/",
+    "alt": "College students in a classroom, one with his arms folded",
+    "focus": "55% 40%"
+  },
+  {
+    "key": "cf-mentor",
+    "pexelsId": 4308097,
+    "page": "https://www.pexels.com/photo/happy-indian-students-doing-homework-together-on-kitchen-using-netbook-4308097/",
+    "alt": "Two young people talking over a laptop at a table",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "sd-hero",
+    "pexelsId": 34182367,
+    "page": "https://www.pexels.com/photo/advanced-agricultural-drone-spraying-crops-34182367/",
+    "alt": "A drone spraying a green field",
+    "focus": "45% 45%"
+  },
+  {
+    "key": "sd-climate",
+    "pexelsId": 14523716,
+    "page": "https://www.pexels.com/photo/street-in-delhi-city-14523716/",
+    "alt": "Runners on a smoggy morning near Rashtrapati Bhavan, New Delhi",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "sd-water",
+    "pexelsId": 4511301,
+    "page": "https://www.pexels.com/photo/a-women-carrying-water-on-their-heads-4511301/",
+    "alt": "Women carrying water pots home from a well at sunrise, Araku Valley",
+    "focus": "55% 60%"
+  },
+  {
+    "key": "sd-farm",
+    "pexelsId": 20445169,
+    "page": "https://www.pexels.com/photo/farmer-in-india-20445169/",
+    "alt": "A farmer working in a tall green field",
+    "focus": "50% 45%"
+  },
+  {
+    "key": "sd-resilience",
+    "pexelsId": 19391751,
+    "page": "https://www.pexels.com/photo/flood-on-street-in-town-19391751/",
+    "alt": "A cyclist and a rickshaw crossing a flooded street",
+    "focus": "50% 55%"
+  },
+  {
+    "key": "sa-hero",
+    "pexelsId": 14558556,
+    "page": "https://www.pexels.com/photo/a-doctor-examining-patients-eye-14558556/",
+    "alt": "A doctor checking a young man's eyes",
+    "focus": "45% 35%"
+  },
+  {
+    "key": "sa-access",
+    "pexelsId": 20471645,
+    "page": "https://www.pexels.com/photo/arm-of-a-kid-getting-injected-20471645/",
+    "alt": "A child getting a vaccine in the arm",
+    "focus": "50% 45%"
+  },
+  {
+    "key": "sa-awareness",
+    "pexelsId": 17595469,
+    "page": "https://www.pexels.com/photo/17595469/",
+    "alt": "A woman in a sari reading on her phone",
+    "focus": "45% 35%"
+  },
+  {
+    "key": "sa-care",
+    "pexelsId": 4266930,
+    "page": "https://www.pexels.com/photo/a-woman-talking-to-her-doctor-4266930/",
+    "alt": "A health worker going through a tablet with a patient",
+    "focus": "55% 40%"
+  },
+  {
+    "key": "ag-hero",
+    "pexelsId": 35155421,
+    "page": "https://www.pexels.com/photo/35155421/",
+    "alt": "An engineer testing a circuit board at his lab bench",
+    "focus": "40% 40%"
+  },
+  {
+    "key": "ag-builder",
+    "pexelsId": 9474025,
+    "page": "https://www.pexels.com/photo/9474025/",
+    "alt": "A young man writing code on his laptop",
+    "focus": "50% 35%"
+  },
+  {
+    "key": "sl-hero",
+    "pexelsId": 40582303,
+    "page": "https://www.pexels.com/photo/40582303/",
+    "alt": "School students marching with placards about saving the planet",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "sch-hero",
+    "pexelsId": 31968811,
+    "page": "https://www.pexels.com/photo/group-of-happy-students-celebrating-together-outdoors-31968811/",
+    "alt": "College students celebrating together, shirts signed in coloured ink",
+    "focus": "50% 35%"
+  },
+  {
+    "key": "cp-hero",
+    "pexelsId": 33808945,
+    "page": "https://www.pexels.com/photo/vibrant-indian-neighborhood-celebration-outdoors-33808945/",
+    "alt": "Women in bright saris gathered together on their street",
+    "focus": "45% 40%"
+  },
+  {
+    "key": "cp-planting",
+    "pexelsId": 11130997,
+    "page": "https://www.pexels.com/photo/young-boys-planting-a-tree-on-brown-soil-11130997/",
+    "alt": "Two boys planting a sapling in red soil",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "cp-cleanup",
+    "pexelsId": 40582300,
+    "page": "https://www.pexels.com/photo/40582300/",
+    "alt": "Volunteers in rain jackets clearing waste on a hillside",
+    "focus": "45% 40%"
+  },
+  {
+    "key": "news-hero",
+    "pexelsId": 40377997,
+    "page": "https://www.pexels.com/photo/group-of-students-at-school-event-in-hyderabad-40377997/",
+    "alt": "Students sitting together on the ground at a school event",
+    "focus": "45% 45%"
+  }
 ]

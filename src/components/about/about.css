@@ -991,3 +991,40 @@ body:has(.site-header[data-hidden]) .subnav {
     opacity: 0;
   }
 }
+
+/* ---------- Dark page hero (shared option of PageHero) ---------- */
+.page-hero-dark {
+  background: var(--color-navy-950);
+  color: #fff;
+}
+.page-hero-dark .page-hero-bg {
+  background:
+    radial-gradient(50% 60% at 85% 20%, rgb(255 176 0 / 0.16), transparent 70%),
+    radial-gradient(45% 55% at 0% 100%, rgb(10 143 240 / 0.2), transparent 70%);
+}
+.page-hero-dark .page-hero-bg::after {
+  background-image: radial-gradient(rgb(255 255 255 / 0.09) 1px, transparent 1px);
+}
+.page-hero-dark .page-hero-petals {
+  opacity: 0.06;
+}
+.page-hero-dark .crumbs {
+  color: #afc0e0;
+}
+.page-hero-dark .crumbs [aria-current] {
+  color: #fff;
+}
+.page-hero-dark .page-hero-title {
+  color: #fff;
+}
+.page-hero-dark .page-hero-intro {
+  color: var(--color-navy-200);
+}
+
+/* The navbar's dark text needs its light glass bar while it sits over a dark hero. */
+body:has(.page-hero-dark) .site-header:not([data-mobile-open]) .nav-shell {
+  background: rgb(255 255 255 / 0.9);
+  -webkit-backdrop-filter: saturate(1.8) blur(18px);
+  backdrop-filter: saturate(1.8) blur(18px);
+  box-shadow: 0 14px 34px -14px rgb(0 0 0 / 0.35);
+}

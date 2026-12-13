@@ -1,0 +1,461 @@
+/* ===========================================================================
+   AI for Impact: AI for Sustainable Development, Salus AI, AI for Good Fellowships,
+   SDG Launchpad. One shared "lab" look: navy, fine grid lines, gold signal.
+   Builds on about.css (dark hero), programme.css and the home tokens.
+   =========================================================================== */
+
+/* ---------- Hero: photo under a scanning line, gold signal drawn over it ---------- */
+.sig {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  margin-inline: auto;
+  padding: 6% 2% 12% 14%;
+}
+.sig-grid {
+  position: absolute;
+  inset: -6% -4%;
+  background-image:
+    linear-gradient(rgb(255 176 0 / 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 176 0 / 0.1) 1px, transparent 1px);
+  background-size: 34px 34px;
+  -webkit-mask-image: radial-gradient(closest-side, #000 40%, transparent);
+  mask-image: radial-gradient(closest-side, #000 40%, transparent);
+  opacity: 0;
+  transition: opacity 1.2s ease 0.2s;
+}
+.page-hero.is-in .sig-grid {
+  opacity: 1;
+}
+.sig-photo {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 4 / 4.4;
+  overflow: hidden;
+  border: 1px solid rgb(255 255 255 / 0.14);
+  border-radius: 36px 36px 36px 8px;
+  box-shadow: 0 40px 80px -30px rgb(0 0 0 / 0.6);
+  clip-path: inset(0 100% 0 0 round 36px 36px 36px 8px);
+  transition: clip-path 1.2s var(--ease-in-out-quart) 0.3s;
+}
+.sig-photo img {
+  transform: scale(1.15);
+  transition: transform 1.9s var(--ease-out-expo) 0.3s;
+}
+.page-hero.is-in .sig-photo {
+  clip-path: inset(0 0 0 0 round 36px 36px 36px 8px);
+}
+.page-hero.is-in .sig-photo img {
+  transform: scale(1);
+}
+/* A soft gold band that sweeps down the photo, like a scan. */
+.sig-scan {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 34%;
+  background: linear-gradient(180deg, transparent, rgb(255 176 0 / 0.22) 92%, rgb(255 196 64 / 0.9) 100%);
+  mix-blend-mode: screen;
+  translate: 0 -100%;
+}
+.page-hero.is-in .sig-scan {
+  animation: sig-scan 4.2s var(--ease-in-out-quart) 1.6s infinite;
+}
+@keyframes sig-scan {
+  0% {
+    translate: 0 -100%;
+  }
+  60%,
+  100% {
+    translate: 0 300%;
+  }
+}
+.sig-net {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 66%;
+  overflow: visible;
+  filter: drop-shadow(0 0 10px rgb(255 176 0 / 0.55));
+}
+.sig-pulse .sig-net {
+  left: -4%;
+  bottom: 0;
+  width: 104%;
+}
+.sig-line {
+  fill: none;
+  stroke: var(--color-gold);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 2.2s var(--ease-in-out-quart) 1s;
+}
+.page-hero.is-in .sig-line {
+  stroke-dashoffset: 0;
+}
+.sig-dot {
+  fill: var(--color-navy-950);
+  stroke: var(--color-gold);
+  stroke-width: 3;
+  transform-box: fill-box;
+  transform-origin: center;
+  scale: 0;
+  transition: scale 0.6s var(--ease-out-expo);
+  transition-delay: calc(1.1s + var(--i) * 0.12s);
+}
+.page-hero.is-in .sig-dot {
+  scale: 1;
+}
+.page-hero.is-in .sig-dot:nth-of-type(3n + 1) {
+  animation: sig-blink 2.8s ease-in-out calc(3s + var(--i) * 0.2s) infinite;
+}
+@keyframes sig-blink {
+  50% {
+    fill: var(--color-gold);
+  }
+}
+
+/* Focus chips stay readable on the navy hero. */
+.page-hero-dark .focus-tag {
+  border-color: rgb(255 255 255 / 0.25);
+  background: rgb(255 255 255 / 0.08);
+  color: #fff;
+}
+.page-hero-dark .focus-tag svg {
+  color: var(--color-gold);
+}
+.page-hero-dark .page-hero-sub {
+  color: var(--color-gold);
+}
+
+/* ---------- The lab panel: problem areas ---------- */
+.lab-panel {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(28px, 5vw, 64px);
+  border-radius: 40px 40px 40px 10px;
+  background:
+    radial-gradient(50% 60% at 100% 0%, rgb(255 176 0 / 0.12), transparent 70%),
+    radial-gradient(45% 55% at 0% 100%, rgb(10 143 240 / 0.16), transparent 70%), var(--color-navy-950);
+  color: #fff;
+}
+.lab-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgb(255 255 255 / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+  -webkit-mask-image: linear-gradient(180deg, #000, transparent 70%);
+  mask-image: linear-gradient(180deg, #000, transparent 70%);
+}
+.lab-head {
+  position: relative;
+  max-width: 760px;
+}
+.lab-title {
+  margin-top: 16px;
+  font-size: var(--text-h2);
+  line-height: var(--text-h2--line-height);
+  letter-spacing: var(--text-h2--letter-spacing);
+  font-weight: 800;
+  text-wrap: balance;
+  color: #fff;
+}
+.lab-lead {
+  margin-top: 14px;
+  font-size: 1.08rem;
+  color: var(--color-navy-200);
+}
+.lab-tiles {
+  position: relative;
+  display: grid;
+  gap: 20px;
+  margin-top: clamp(28px, 4vw, 48px);
+}
+.lab-tile {
+  overflow: hidden;
+  border: 1px solid rgb(255 255 255 / 0.1);
+  border-radius: 26px 26px 26px 6px;
+  background: rgb(255 255 255 / 0.04);
+  transition:
+    opacity var(--dur-slow) var(--ease-out-expo),
+    transform 1s var(--ease-out-expo),
+    border-color 0.4s ease;
+}
+.lab-tile:hover {
+  border-color: rgb(255 176 0 / 0.45);
+}
+.lab-photo {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+.lab-photo img {
+  filter: grayscale(1) contrast(1.05) brightness(0.85);
+  transition: filter 1.2s ease calc(0.9s + var(--i) * 0.15s);
+}
+.lab-tile.is-in .lab-photo img {
+  filter: none;
+}
+.lab-scan {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 60%, rgb(255 176 0 / 0.3) 97%, var(--color-gold) 100%);
+  translate: 0 -100%;
+  pointer-events: none;
+}
+.lab-tile.is-in .lab-scan {
+  animation: lab-scan 1.5s var(--ease-in-out-quart) calc(0.3s + var(--i) * 0.15s) both;
+}
+@keyframes lab-scan {
+  from {
+    translate: 0 -100%;
+  }
+  to {
+    translate: 0 100%;
+  }
+}
+.lab-body {
+  display: flex;
+  gap: 14px;
+  padding: 20px 22px 24px;
+}
+.lab-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px 14px 14px 4px;
+  background: rgb(255 176 0 / 0.14);
+  color: var(--color-gold);
+  font-size: 1.5rem;
+}
+.lab-tile-title {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font: 800 clamp(1.15rem, 1.05rem + 0.4vw, 1.35rem) / 1.2 var(--font-display);
+  color: #fff;
+}
+.lab-num {
+  font: 700 0.78rem/1 var(--font-sans);
+  letter-spacing: 0.08em;
+  color: var(--color-gold);
+}
+.lab-text {
+  margin-top: 6px;
+  color: var(--color-navy-200);
+}
+@media (min-width: 768px) {
+  .lab-tiles-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .lab-tiles-4 .lab-tile:nth-child(even) {
+    translate: 0 36px;
+  }
+  .lab-tiles-4 {
+    padding-bottom: 36px;
+  }
+}
+@media (min-width: 1024px) {
+  .lab-tiles-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .lab-tiles-3 .lab-photo {
+    aspect-ratio: 4 / 4.2;
+  }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .lab-tiles-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .lab-tiles-3 .lab-tile:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ---------- Steps: a row (fellowships) or a ladder (launchpad) ---------- */
+.asteps-title {
+  margin-top: 16px;
+  max-width: 20ch;
+  font-size: var(--text-h2);
+  line-height: var(--text-h2--line-height);
+  letter-spacing: var(--text-h2--letter-spacing);
+  font-weight: 800;
+  text-wrap: balance;
+}
+.asteps-body {
+  position: relative;
+  margin-top: clamp(32px, 4vw, 52px);
+}
+.asteps-list {
+  display: grid;
+  gap: 18px;
+}
+.astep {
+  position: relative;
+  padding: clamp(22px, 3vw, 30px);
+  border-radius: 26px 26px 26px 6px;
+  background: var(--color-mist);
+}
+.astep-num {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 999px;
+  background: var(--color-navy);
+  color: #fff;
+  font: 800 1.05rem/1 var(--font-display);
+}
+.astep-title {
+  margin-top: 16px;
+  font: 800 clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem) / 1.2 var(--font-display);
+  color: var(--color-navy);
+}
+.astep-text {
+  margin-top: 8px;
+  color: var(--color-body);
+}
+@media (min-width: 768px) {
+  .asteps-row .asteps-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  /* A dashed thread through the three numbers. */
+  .asteps-row .asteps-list::before {
+    content: '';
+    position: absolute;
+    top: calc(clamp(22px, 3vw, 30px) + 22px);
+    left: 8%;
+    right: 8%;
+    border-top: 2px dashed var(--color-navy-200);
+  }
+  .asteps-row .astep {
+    background: transparent;
+  }
+  .asteps-row .astep-num {
+    position: relative;
+    box-shadow: 0 0 0 8px #fff;
+  }
+}
+
+/* Ladder: each step a little higher than the last, the top one lit, a rocket waiting above. */
+.asteps-ladder .astep:last-child {
+  background: var(--color-navy-950);
+}
+.asteps-ladder .astep:last-child .astep-num {
+  background: var(--color-gold);
+  color: var(--color-navy);
+}
+.asteps-ladder .astep:last-child .astep-title {
+  color: #fff;
+}
+.asteps-ladder .astep:last-child .astep-text {
+  color: var(--color-navy-200);
+}
+.asteps-rocket {
+  position: absolute;
+  right: 0;
+  top: -76px;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 999px;
+  background: var(--color-gold);
+  color: var(--color-navy);
+  font-size: 2rem;
+  box-shadow: 0 0 0 10px rgb(255 176 0 / 0.18);
+}
+.asteps-rocket.is-in {
+  animation: rocket-hover 3s ease-in-out 1.2s infinite;
+}
+@keyframes rocket-hover {
+  50% {
+    translate: 6px -8px;
+  }
+}
+@media (max-width: 767px) {
+  .asteps-ladder .astep {
+    margin-left: calc(var(--i) * 12px);
+  }
+  .asteps-rocket {
+    display: none;
+  }
+}
+@media (min-width: 768px) {
+  .asteps-ladder .asteps-list {
+    grid-template-columns: repeat(4, 1fr);
+    align-items: end;
+    gap: 16px;
+  }
+  .asteps-ladder .astep {
+    margin-bottom: calc(var(--i) * 44px);
+  }
+  .asteps-ladder .asteps-body {
+    padding-top: 40px;
+  }
+}
+
+/* ---------- SDG Launchpad: the three goals ---------- */
+.sdgs-wrap {
+  padding-bottom: clamp(48px, 6vw, 80px);
+}
+.sdgs {
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+}
+.sdg {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 24px;
+  border-radius: 24px 24px 24px 6px;
+  background: var(--sdg);
+  color: #fff;
+}
+.sdg-num {
+  font: 800 clamp(2.6rem, 2rem + 2vw, 3.6rem) / 1 var(--font-display);
+  letter-spacing: -0.04em;
+}
+.sdg-name {
+  /* 1.2rem bold counts as large text, so the white stays readable on every SDG colour. */
+  font: 800 1.2rem/1.2 var(--font-display);
+}
+@media (min-width: 768px) {
+  .sdgs {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .sdg {
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 200px;
+    justify-content: space-between;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sig-grid,
+  .sig-line,
+  .sig-dot,
+  .lab-photo img,
+  .lab-tile {
+    transition: none !important;
+  }
+  .sig-scan,
+  .lab-scan,
+  .sig-dot,
+  .asteps-rocket {
+    animation: none !important;
+  }
+  .sig-scan,
+  .lab-scan {
+    display: none;
+  }
+}

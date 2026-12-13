@@ -34,9 +34,12 @@ import {
   PiUsersThreeDuotone,
 } from 'react-icons/pi';
 import { aboutHref } from './about/pages';
+import { hubPath } from './hub';
+import { programmeLink } from './programmes';
 
 // Menu text is verbatim from the navigation screenshots. `href` is an inner page once it is
-// built (see data/about/pages.js), otherwise the landing-page section that covers the link (`focus` tells that section what to highlight); '#' = not live yet.
+// built (see data/about/pages.js), otherwise the landing-page section that covers the link (`focus` tells that section what to highlight). Links with
+// no home section have their own page (data/hub.js).
 // `spy` lists the sections that mark the item active while scrolling.
 export const navigation = [
   {
@@ -83,35 +86,39 @@ export const navigation = [
         label: 'EDUCATION & UPSKILLING',
         accent: 'blue',
         links: [
-          { label: 'Skillzza Schools', icon: PiChalkboardTeacherDuotone, href: '#programmes', focus: 'skillzza-schools' },
-          { label: 'Padho Aage - Girl Education', icon: PiStudentDuotone, href: '#programmes', focus: 'padho-aage' },
-          { label: 'SkillUp Bharat - Youth Skilling', icon: PiCertificateDuotone, href: '#programmes', focus: 'skillup-bharat' },
+          { label: 'Skillzza Schools', icon: PiChalkboardTeacherDuotone, ...programmeLink('skillzza-schools') },
+          { label: 'Padho Aage - Girl Education', icon: PiStudentDuotone, ...programmeLink('padho-aage') },
+          { label: 'SkillUp Bharat - Youth Skilling', icon: PiCertificateDuotone, ...programmeLink('skillup-bharat') },
         ],
       },
       {
         label: 'EMPLOYABILITY & CAREERS',
         accent: 'orange',
         links: [
-          { label: 'Career-to-Campus', icon: PiGraduationCapDuotone, href: '#programmes', focus: 'career-to-campus' },
-          { label: 'Her Rise - Women in Leadership', icon: PiFlowerLotusDuotone, href: '#programmes', focus: 'her-rise' },
+          { label: 'Career-to-Campus', icon: PiGraduationCapDuotone, ...programmeLink('career-to-campus') },
+          { label: 'Her Rise - Women in Leadership', icon: PiFlowerLotusDuotone, ...programmeLink('her-rise') },
         ],
       },
       {
         label: 'ENTREPRENEURSHIP & INNOVATION',
         accent: 'red',
         links: [
-          { label: 'Young Founders', icon: PiRocketLaunchDuotone, href: '#programmes', focus: 'young-founders' },
-          { label: 'Changemaker Fellowship', icon: PiSparkleDuotone, href: '#pathway', focus: 'lead' },
+          { label: 'Young Founders', icon: PiRocketLaunchDuotone, ...programmeLink('young-founders') },
+          { label: 'Changemaker Fellowship', icon: PiSparkleDuotone, ...programmeLink('changemaker-fellowship') },
         ],
       },
       {
         label: 'AI FOR IMPACT',
         accent: 'navy',
         links: [
-          { label: 'AI for Sustainable Development', icon: PiPlantDuotone, href: '#ai-for-impact', focus: 'ai-sustainable' },
-          { label: 'Salus AI - Innovative Healthcare', icon: PiHeartbeatDuotone, href: '#ai-for-impact', focus: 'salus-ai' },
-          { label: 'AI for Good Fellowships', icon: PiBrainDuotone, href: '#ai-for-impact', focus: 'ai-for-good' },
-          { label: 'SDG Launchpad', icon: PiGlobeHemisphereEastDuotone, href: '#ai-for-impact', focus: 'sdg-launchpad' },
+          {
+            label: 'AI for Sustainable Development',
+            icon: PiPlantDuotone,
+            ...programmeLink('ai-for-sustainable-development'),
+          },
+          { label: 'Salus AI - Innovative Healthcare', icon: PiHeartbeatDuotone, ...programmeLink('salus-ai') },
+          { label: 'AI for Good Fellowships', icon: PiBrainDuotone, ...programmeLink('ai-for-good-fellowships') },
+          { label: 'SDG Launchpad', icon: PiGlobeHemisphereEastDuotone, ...programmeLink('sdg-launchpad') },
         ],
       },
     ],
@@ -152,7 +159,7 @@ export const navigation = [
         label: 'SKILLZZA SCHOLARSHIP',
         links: [
           { label: 'About the Scholarship', icon: PiMedalDuotone, href: '#girls-women-first' },
-          { label: 'Eligibility & How to Apply', icon: PiClipboardTextDuotone, href: '#' },
+          { label: 'Eligibility & How to Apply', icon: PiClipboardTextDuotone, href: hubPath('how-to-apply') },
           { label: 'Scholar Stories', icon: PiQuotesDuotone, href: '#stories' },
         ],
       },
@@ -174,15 +181,15 @@ export const navigation = [
         links: [
           { label: 'Impact Dashboard', icon: PiChartLineUpDuotone, href: '#impact' },
           { label: 'Where We Work', icon: PiMapPinDuotone, href: '#impact', focus: 'map' },
-          { label: 'Community Projects', icon: PiUsersFourDuotone, href: '#' },
-          { label: 'Reports & Publications', icon: PiFileTextDuotone, href: '#' },
+          { label: 'Community Projects', icon: PiUsersFourDuotone, href: hubPath('community-projects') },
+          { label: 'Reports & Publications', icon: PiFileTextDuotone, href: hubPath('reports') },
         ],
       },
       {
         label: 'STORIES & NEWS',
         links: [
           { label: 'Stories of Change', icon: PiBookBookmarkDuotone, href: '#stories' },
-          { label: 'News & Events', icon: PiNewspaperDuotone, href: '#' },
+          { label: 'News & Events', icon: PiNewspaperDuotone, href: hubPath('news-and-events') },
         ],
       },
     ],
@@ -203,7 +210,12 @@ export const navigation = [
         links: [
           { label: 'CSR Partnerships', icon: PiHandshakeDuotone, href: '#get-involved', focus: 'csr' },
           { label: 'Government & Institutions', icon: PiBankDuotone, href: '#get-involved', focus: 'government' },
-          { label: 'Employers & Mentors', icon: PiIdentificationBadgeDuotone, href: '#get-involved', focus: 'employers' },
+          {
+            label: 'Employers & Mentors',
+            icon: PiIdentificationBadgeDuotone,
+            href: '#get-involved',
+            focus: 'employers',
+          },
         ],
       },
       {

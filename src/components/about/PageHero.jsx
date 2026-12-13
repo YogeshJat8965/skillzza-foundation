@@ -5,8 +5,19 @@ import { SplitWords } from '../ui/primitives';
 
 // Compact hero shared by inner pages: breadcrumb, headline, a short intro and a photo composition.
 // The entrance waits for the intro (first visit) and replays when the hero comes back into view.
-// tone="dark" gives a navy hero (Mission 2030).
-export default function PageHero({ crumbs, title, intro, accent = 'red', tone = 'light', actions, children }) {
+// tone="dark" gives a navy hero (Mission 2030). Programme pages add a `subtitle` under the
+// headline and `tags` (the focus areas they serve).
+export default function PageHero({
+  crumbs,
+  title,
+  subtitle,
+  intro,
+  tags,
+  accent = 'red',
+  tone = 'light',
+  actions,
+  children,
+}) {
   const [ready, setReady] = useState(false);
   const [visible, setVisible] = useState(true);
   const ref = useRef(null);
@@ -41,7 +52,9 @@ export default function PageHero({ crumbs, title, intro, accent = 'red', tone = 
           <h1 id="page-title" className="page-hero-title">
             <SplitWords text={title} baseDelay={120} />
           </h1>
+          {subtitle && <p className="page-hero-sub">{subtitle}</p>}
           <p className="page-hero-intro">{intro}</p>
+          {tags && <div className="page-hero-tags">{tags}</div>}
           {actions && <div className="page-hero-actions">{actions}</div>}
         </div>
         <div className="page-hero-visual">{children}</div>

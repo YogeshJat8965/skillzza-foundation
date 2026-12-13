@@ -406,11 +406,11 @@ export const footer = {
     {
       title: 'Transparency',
       links: [
-        { label: 'Annual reports', href: '#' },
-        { label: 'Financial statements', href: '#' },
-        { label: 'Registrations (12A · 80G · CSR-1)', href: '#' },
-        { label: 'Board & governance', href: '#' },
-        { label: 'Grievance redressal', href: '#' },
+        { label: 'Annual reports', href: '/impact/reports#annual-reports' },
+        { label: 'Financial statements', href: '/impact/reports#financial-statements' },
+        { label: 'Registrations (12A · 80G · CSR-1)', href: '/impact/reports#transparency' },
+        { label: 'Board & governance', href: '/impact/reports#board' },
+        { label: 'Grievance redressal', href: '/impact/reports#grievance' },
       ],
     },
   ],
