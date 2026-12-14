@@ -29,7 +29,7 @@ export default function Labs() {
           </div>
           <div className="labs-intro" data-reveal>
             <p>{labs.body}</p>
-            <Button href="#get-involved" data-focus="csr" magnetic>
+            <Button href="#enquire" data-focus="csr" magnetic>
               {labs.cta}
             </Button>
           </div>

@@ -56,7 +56,7 @@ export default function FloatingUI() {
         <PiArrowUpBold aria-hidden="true" />
       </a>
       <div className="cta-bar" data-show={showBar || undefined}>
-        <Button href="#get-involved" size="sm">
+        <Button href="#enquire" size="sm">
           {hero.primaryCta}
         </Button>
         <Button href="#donate" size="sm" variant="outline" sparkle>

@@ -25,7 +25,9 @@ export default function Reports() {
       hero={hero}
       actions={
         <>
-          <Button href="#contact">{hero.primary}</Button>
+          <Button href="#enquire" data-focus="report">
+            {hero.primary}
+          </Button>
           <Button href="#transparency" variant="outline">
             {hero.secondary}
           </Button>
@@ -54,7 +56,11 @@ export default function Reports() {
                   <h3 className="pub-title">{item.title}</h3>
                   <p className={`pub-status ${item.status === 'On request' ? 'is-open' : ''}`}>{item.status}</p>
                   {item.note && <p className="pub-note">{item.note}</p>}
-                  <ArrowLink href={item.cta?.href ?? '#contact'} className="pub-link">
+                  <ArrowLink
+                    href={item.cta?.href ?? '#enquire'}
+                    data-focus={item.cta?.focus ?? 'report'}
+                    className="pub-link"
+                  >
                     {`${item.cta?.label ?? publications.request} →`}
                   </ArrowLink>
                 </div>

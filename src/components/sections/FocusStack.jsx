@@ -129,10 +129,10 @@ export default function FocusStack() {
           })}
         </ul>
         <div className="focus-ctas">
-          <Button variant="accent" burst magnetic>
+          <Button href="#apply-scholarship" variant="accent" burst magnetic>
             {girlsWomen.primaryCta}
           </Button>
-          <Button variant="outline" burst>
+          <Button href="#enquire" data-focus="sponsor" variant="outline" burst>
             {girlsWomen.secondaryCta}
           </Button>
         </div>
@@ -147,7 +147,7 @@ export default function FocusStack() {
           <RichText parts={careerToCampus.body} />
         </p>
         <FeatureChips items={careerToCampus.items} icons={CAREER_ICONS} />
-        <ArrowLink href="#get-involved" data-focus="government" className="focus-link">
+        <ArrowLink href="#enquire" data-focus="government" className="focus-link">
           {careerToCampus.cta}
         </ArrowLink>
       </FocusCard>

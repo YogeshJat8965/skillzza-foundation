@@ -3,6 +3,7 @@ import { finePointer, prefersReducedMotion } from '../lib/motion';
 import { scrollToId } from '../lib/scroll';
 import { starBurst } from '../lib/burst';
 import { transitionTo } from '../lib/transition';
+import { FORM_HASHES, openForm } from '../data/forms';
 
 // Page-wide behaviour wired once: replaying reveal-on-scroll, in-page and page-to-page links,
 // button feedback, magnetic CTAs.
@@ -61,6 +62,8 @@ export function useGlobalInteractions(navigate) {
         e.preventDefault();
         const id = href.slice(1);
         if (!id) return;
+        // "#enquire" / "#apply-scholarship" open a form, on any page; data-focus picks its topic.
+        if (FORM_HASHES[id]) return openForm(FORM_HASHES[id], focus);
         if (document.getElementById(id)) scrollToId(id, { focus });
         else if (window.location.pathname !== '/') go(`/${href}`, { focus });
         return;

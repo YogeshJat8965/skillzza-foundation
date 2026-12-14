@@ -90,7 +90,7 @@ export function PartnerBand({
   title = partnership.title,
   body = partnership.body,
   cta = partnership.cta,
-  href = '#get-involved',
+  href = '#enquire',
   focus,
   tone,
 }) {

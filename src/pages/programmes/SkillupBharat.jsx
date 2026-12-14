@@ -17,7 +17,7 @@ export default function SkillupBharat() {
       goal={goal}
       actions={
         <>
-          <Button href="#get-involved">{hero.primary}</Button>
+          <Button href="#enquire">{hero.primary}</Button>
           <Button href="#skill-tracks" variant="outline">
             {hero.secondary}
           </Button>

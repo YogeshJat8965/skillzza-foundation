@@ -153,3 +153,19 @@
   color: var(--accent);
   -webkit-text-stroke-color: var(--accent);
 }
+
+/* Line under the sign-up field once it has been sent (or failed). */
+.footer-form-status {
+  min-height: 1.4em;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-gold);
+}
+.footer-form-status:empty {
+  margin-top: 0;
+  min-height: 0;
+}
+.footer-form-status.is-error {
+  color: #ffb3b6;
+}

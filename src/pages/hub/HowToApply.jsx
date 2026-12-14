@@ -17,7 +17,7 @@ export default function HowToApply() {
       hero={hero}
       actions={
         <>
-          <Button href="#apply">{hero.primary}</Button>
+          <Button href="#apply-scholarship">{hero.primary}</Button>
           <Button href="#eligibility" variant="outline">
             {hero.secondary}
           </Button>
@@ -45,7 +45,7 @@ export default function HowToApply() {
           </div>
         </div>
       }
-      closing={{ ...closing, tone: 'violet', href: '#contact' }}
+      closing={{ ...closing, tone: 'violet', href: '#apply-scholarship' }}
       next={padhoAage}
     >
       <section id="eligibility" className="elig section-y" aria-labelledby="elig-title" tabIndex={-1}>

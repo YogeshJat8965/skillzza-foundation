@@ -1,6 +1,9 @@
+import { useState } from 'react';
 import { PiClockDuotone, PiEnvelopeSimpleDuotone, PiMapPinDuotone } from 'react-icons/pi';
 import { logoFullDark } from '../brand/logos';
 import { footer, newsletter } from '../../data/content';
+import { newsletterStatus } from '../../data/forms';
+import { sendForm } from '../../lib/emailjs';
 import { resolveProgrammeLink } from '../../data/programmes';
 import { ArrowText } from '../ui/primitives';
 import './footer.css';
@@ -9,6 +12,27 @@ const WORD_ACCENTS = ['blue', 'orange', 'red'];
 
 export default function Footer() {
   const words = footer.tagline.split(' ');
+  const [status, setStatus] = useState('idle'); // idle | sending | done | failed
+
+  // Sign-ups are emailed to ma'am, like every other form.
+  const subscribe = async (e) => {
+    e.preventDefault();
+    const email = new FormData(e.currentTarget).get('email');
+    setStatus('sending');
+    try {
+      await sendForm({
+        form: 'Newsletter',
+        subject: `Newsletter sign-up: ${email}`,
+        name: '',
+        email,
+        fields: [['Email', email]],
+      });
+      setStatus('done');
+    } catch (err) {
+      console.error(err);
+      setStatus('failed');
+    }
+  };
   return (
     <footer className="footer on-dark">
       <div className="container-x">
@@ -17,7 +41,7 @@ export default function Footer() {
             <h2 className="footer-news-title">{newsletter.title}</h2>
             <p className="footer-news-text">{newsletter.body}</p>
           </div>
-          <form className="footer-form" onSubmit={(e) => e.preventDefault()}>
+          <form className="footer-form" onSubmit={subscribe}>
             <label htmlFor="newsletter-email" className="footer-label">
               {newsletter.label}
             </label>
@@ -30,10 +54,14 @@ export default function Footer() {
                 autoComplete="email"
                 required
               />
-              <button type="submit" className="btn btn-primary btn-sm" data-burst>
+              <button type="submit" className="btn btn-primary btn-sm" data-burst disabled={status === 'sending'}>
                 {newsletter.cta}
               </button>
             </div>
+            <p className={`footer-form-status ${status === 'failed' ? 'is-error' : ''}`} role="status">
+              {status === 'done' && newsletterStatus.done}
+              {status === 'failed' && newsletterStatus.failed}
+            </p>
           </form>
         </div>
 

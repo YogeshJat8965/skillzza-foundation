@@ -104,7 +104,7 @@ export default function Programmes() {
             <h3 className="partner-band-title">{programmes.partnership.title}</h3>
             <p className="partner-band-text">{programmes.partnership.body}</p>
           </div>
-          <Button href="#get-involved" variant="light" magnetic>
+          <Button href="#enquire" data-focus="csr" variant="light" magnetic>
             {programmes.partnership.cta}
           </Button>
         </div>

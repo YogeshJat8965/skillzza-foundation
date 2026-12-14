@@ -63,7 +63,7 @@ export default function PadhoAage() {
               <Odometer value={`${scholarship.value}${scholarship.unit}`} className="schol-num" />
             </p>
             <p className="schol-text">{scholarship.text}</p>
-            <Button href="#contact" burst>
+            <Button href="#apply-scholarship" burst>
               {scholarship.cta}
             </Button>
           </div>

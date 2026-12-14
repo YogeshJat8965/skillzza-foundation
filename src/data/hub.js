@@ -127,7 +127,7 @@ export const communityProjects = {
         id: 'district',
         title: 'Adopt a district',
         text: 'One partner funds the full Learn–Earn–Lead pathway in one district.', // home: CSR
-        link: { label: 'Talk to us', href: '#get-involved', focus: 'csr' },
+        link: { label: 'Talk to us', href: '#enquire', focus: 'csr' },
       },
     ],
   },
@@ -192,7 +192,7 @@ export const reports = {
         year: 'For partners',
         status: 'On request',
         note: programmes.partnership.body, // home
-        cta: { label: programmes.partnership.cta, href: '#get-involved' }, // home
+        cta: { label: programmes.partnership.cta, href: '#enquire', focus: 'csr' }, // home
         tone: 'red',
       },
     ],
@@ -206,7 +206,12 @@ export const reports = {
       { id: 'reg-80g', label: '80G registration', value: fact('reg.80g'), note: donate.note }, // home
       { id: 'reg-csr1', label: 'CSR-1 registration', value: fact('reg.csr1') },
       { id: 'board', label: 'Board & governance', link: { label: 'Meet the leadership', href: '/about/leadership' } },
-      { id: 'grievance', label: 'Grievance redressal', value: fact('reg.grievance') },
+      {
+        id: 'grievance',
+        label: 'Grievance redressal',
+        value: fact('contact.email'),
+        note: 'Write to us with "Grievance" in the subject line.',
+      },
     ],
   },
   closing: {
@@ -260,7 +265,7 @@ export const newsEvents = {
     title: 'The first news from the field is on its way.',
     body: newsletter.body, // home
     cta: newsletter.cta, // home: Subscribe
-    media: { label: 'Media enquiries', value: fact('news.mediaEmail') },
+    media: { label: 'Media enquiries', value: fact('contact.email') },
   },
   closing: { title: employers.title, body: employers.body, cta: employers.cta, focus: employers.id }, // home
 };

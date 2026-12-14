@@ -3,10 +3,13 @@
 //   placeholder - the [bracket] text shown while the fact is unknown
 //   demo        - a realistic sample so the site looks finished in demos (never a legal ID)
 //   real        - ma'am's confirmed value; once set, it is shown everywhere and wins over the rest
+//   ours        - true when the team decides this itself (amounts, fellowship terms, steps): the
+//                 demo value is shown everywhere and ma'am is not asked for it
+//   optional    - nice to have from ma'am; the site works without it
 //   page / section / ask - where it appears and what to ask for (feeds LAUNCH-CHECKLIST.md)
 //
-// Which one shows: `real` if set; otherwise `demo` on local and Vercel preview builds, and the
-// placeholder on the live (production) site. Set VITE_DEMO_DATA=on (or off) to force it.
+// Which one shows: `real` if set; `demo` if `ours`; otherwise `demo` on local and Vercel preview
+// builds and the placeholder on the live (production) site. VITE_DEMO_DATA=on (or off) forces it.
 
 const env = import.meta.env ?? {};
 const forced = env.VITE_DEMO_DATA;
@@ -55,6 +58,7 @@ export const FACTS = {
     demo: '1,200+',
   },
   'stories.learn': {
+    optional: true,
     page: 'Home',
     section: 'Stories of change - LEARN card',
     ask: 'A real learner story: first name, district and state, one-line headline, a photo (with consent)',
@@ -62,6 +66,7 @@ export const FACTS = {
     demo: { tag: 'LEARN · Bastar, Chhattisgarh', title: 'Kavya, the first girl from her village to clear NEET' },
   },
   'stories.earn': {
+    optional: true,
     page: 'Home',
     section: 'Stories of change - EARN card',
     ask: 'A real "first job" story: first name, district and state, one-line headline, a photo (with consent)',
@@ -69,6 +74,7 @@ export const FACTS = {
     demo: { tag: 'EARN · West Tripura, Tripura', title: 'Megha went from a Tier-3 campus to her first analyst job' },
   },
   'stories.lead': {
+    optional: true,
     page: 'Home',
     section: 'Stories of change - LEAD card',
     ask: 'A real founder story: first name, district and state, one-line headline, a photo (with consent)',
@@ -90,6 +96,7 @@ export const FACTS = {
     ],
   },
   'donate.girl': {
+    ours: true,
     page: 'Home',
     section: 'Back a young changemaker - first amount',
     ask: 'Amount that keeps a girl in school for a year',
@@ -97,6 +104,7 @@ export const FACTS = {
     demo: '₹12,000',
   },
   'donate.job': {
+    ours: true,
     page: 'Home',
     section: 'Back a young changemaker - second amount',
     ask: 'Amount that takes a young person from skills to a first job',
@@ -104,6 +112,7 @@ export const FACTS = {
     demo: '₹45,000',
   },
   'donate.enterprise': {
+    ours: true,
     page: 'Home',
     section: 'Back a young changemaker - third amount',
     ask: 'Amount that seeds a woman-led enterprise',
@@ -122,7 +131,7 @@ export const FACTS = {
   'contact.email': {
     page: 'Every page',
     section: 'Footer - email',
-    ask: 'Public email address for the foundation',
+    ask: 'Email address where all website forms should arrive (also shown in the footer)',
     placeholder: '[foundation@skillzza.com]',
     demo: 'foundation@skillzza.com',
   },
@@ -138,7 +147,7 @@ export const FACTS = {
   'leadership.founder': {
     page: 'About Us > Leadership & Board',
     section: 'A note from our founder',
-    ask: "Founder's name, role and a two or three line message in their own words; a headshot",
+    ask: "Founder's name, role and a two or three line message in their own words (a photo if possible)",
     placeholder: {
       quote: '[A two or three line message from our founder, in their own words.]',
       name: '[Founder name]',
@@ -152,6 +161,7 @@ export const FACTS = {
     },
   },
   'leadership.team': {
+    optional: true,
     page: 'About Us > Leadership & Board',
     section: 'Leadership team (4 cards)',
     ask: 'For each team lead: name, role, one-line bio, headshot',
@@ -168,6 +178,7 @@ export const FACTS = {
     ],
   },
   'leadership.board': {
+    optional: true,
     page: 'About Us > Leadership & Board',
     section: 'Board & advisors (4 cards)',
     ask: 'For each board member or advisor: name, role, one-line bio, headshot',
@@ -182,6 +193,7 @@ export const FACTS = {
 
   /* ----------------------------- Programmes ------------------------------ */
   'fellowship.eligibility': {
+    ours: true,
     page: 'Programmes > Changemaker Fellowship',
     section: 'At a glance - Eligibility',
     ask: 'Who can apply (age, education, location)',
@@ -189,6 +201,7 @@ export const FACTS = {
     demo: 'Ages 18–29, any background',
   },
   'fellowship.duration': {
+    ours: true,
     page: 'Programmes > Changemaker Fellowship',
     section: 'At a glance - Duration',
     ask: 'How long the fellowship runs, and full-time or part-time',
@@ -196,6 +209,7 @@ export const FACTS = {
     demo: '12 months, part-time',
   },
   'fellowship.support': {
+    ours: true,
     page: 'Programmes > Changemaker Fellowship',
     section: 'At a glance - Support and certificate',
     ask: 'What fellows get (mentor, training, stipend, certificate)',
@@ -203,6 +217,7 @@ export const FACTS = {
     demo: 'A mentor, training and a certificate',
   },
   'aiFellowship.eligibility': {
+    ours: true,
     page: 'Programmes > AI for Good Fellowships',
     section: 'At a glance - Eligibility',
     ask: 'Who can apply',
@@ -210,6 +225,7 @@ export const FACTS = {
     demo: 'Students and early-career builders',
   },
   'aiFellowship.duration': {
+    ours: true,
     page: 'Programmes > AI for Good Fellowships',
     section: 'At a glance - Duration',
     ask: 'How long the fellowship runs',
@@ -217,6 +233,7 @@ export const FACTS = {
     demo: '6 months',
   },
   'aiFellowship.support': {
+    ours: true,
     page: 'Programmes > AI for Good Fellowships',
     section: 'At a glance - Mentors, compute and stipend',
     ask: 'What fellows get (mentors, compute credits, stipend amount)',
@@ -240,13 +257,15 @@ export const FACTS = {
     demo: 'Your family earns under ₹3 lakh a year.',
   },
   'scholarship.form': {
+    ours: true,
     page: 'Scholarships > Eligibility & How to Apply',
     section: 'How to apply - step 1 (Apply)',
     ask: 'Link to the application form, and when it is open',
     placeholder: '[Form link]',
-    demo: 'Online form, open every April to June',
+    demo: 'The online form on this page',
   },
   'scholarship.documents': {
+    ours: true,
     page: 'Scholarships > Eligibility & How to Apply',
     section: 'How to apply - step 2 (Documents)',
     ask: 'List of documents students must upload',
@@ -254,15 +273,17 @@ export const FACTS = {
     demo: 'Class 10 marksheet, income certificate, Aadhaar',
   },
   'scholarship.selection': {
+    ours: true,
     page: 'Scholarships > Eligibility & How to Apply',
     section: 'How to apply - step 3 (Selection)',
     ask: 'How students are selected (test, interview, merit)',
     placeholder: '[How students are selected]',
-    demo: 'A short aptitude test and a call with our team',
+    demo: 'A short call with our team',
   },
 
   /* ----------------------------- Impact > Community Projects ----------------------------- */
   'projects.stories': {
+    optional: true,
     page: 'Impact > Community Projects',
     section: 'Project stories (3 cards)',
     ask: 'Three real projects: name, district and state, what changed in one line, a photo each',
@@ -292,6 +313,7 @@ export const FACTS = {
 
   /* ------------------------------ Impact > Reports ------------------------------ */
   'reports.annualYear': {
+    ours: true,
     page: 'Impact > Reports & Publications',
     section: 'Publications - Annual Report',
     ask: 'Latest annual report (PDF) and its year',
@@ -299,6 +321,7 @@ export const FACTS = {
     demo: 'FY 2025–26',
   },
   'reports.impactYear': {
+    ours: true,
     page: 'Impact > Reports & Publications',
     section: 'Publications - Impact Report',
     ask: 'Latest impact report (PDF) and its year',
@@ -306,6 +329,7 @@ export const FACTS = {
     demo: '2026',
   },
   'reports.financialYear': {
+    ours: true,
     page: 'Impact > Reports & Publications',
     section: 'Publications - Financial Statements',
     ask: 'Audited financial statements (PDF) and the financial year',
@@ -316,7 +340,7 @@ export const FACTS = {
   'reg.12a': {
     page: 'Impact > Reports & Publications',
     section: 'Registrations & governance - 12A',
-    ask: '12A registration number (and certificate PDF if it can be shown)',
+    ask: '12A registration number',
     placeholder: '[Registration number]',
     demo: 'Shared on request',
   },
@@ -334,38 +358,25 @@ export const FACTS = {
     placeholder: '[Registration number]',
     demo: 'Shared on request',
   },
-  'reg.grievance': {
-    page: 'Impact > Reports & Publications',
-    section: 'Registrations & governance - Grievance redressal',
-    ask: 'Grievance officer name and email',
-    placeholder: '[Grievance officer name and email]',
-    demo: 'Grievance officer · grievance@skillzza.com',
-  },
 
   /* ---------------------------- Impact > News & Events ---------------------------- */
   'events.list': {
+    ours: true,
     page: 'Impact > News & Events',
     section: 'Hero calendar card and "Where you can meet us" (4 events)',
     ask: 'Date and city for each event: National pitch day, Innovation challenges, Campus hiring days, Industry masterclasses',
     placeholder: [1, 2, 3, 4].map(() => ({ date: '[Date]', place: '[City]' })),
     demo: [
-      { date: '20 Mar 2027', place: 'New Delhi' },
-      { date: 'Jan–Feb 2027', place: 'Raipur & Agartala' },
+      { date: 'Every year', place: 'Date announced here' },
+      { date: 'Through the year', place: 'Schools & colleges' },
       { date: 'Every quarter', place: 'Partner campuses' },
       { date: 'Every month', place: 'Online & on campus' },
     ],
-  },
-  'news.mediaEmail': {
-    page: 'Impact > News & Events',
-    section: 'Newsroom - Media enquiries',
-    ask: 'Email for press and media',
-    placeholder: '[Media contact email]',
-    demo: 'media@skillzza.com',
   },
 };
 
 export const fact = (key) => {
   const entry = FACTS[key];
   if (!entry) throw new Error(`Unknown fact: ${key}`);
-  return entry.real ?? (SHOW_DEMO ? entry.demo : entry.placeholder);
+  return entry.real ?? (entry.ours || SHOW_DEMO ? entry.demo : entry.placeholder);
 };

@@ -42,10 +42,10 @@ export default function DonateBand() {
             {donate.note}
           </p>
           <div className="donate-ctas">
-            <Button type="button" burst magnetic>
+            <Button href="#enquire" data-focus="donate" burst magnetic>
               {donate.primaryCta}
             </Button>
-            <Button type="button" variant="ghost-light" burst>
+            <Button href="#enquire" data-focus="donate" variant="ghost-light" burst>
               {donate.secondaryCta}
             </Button>
           </div>

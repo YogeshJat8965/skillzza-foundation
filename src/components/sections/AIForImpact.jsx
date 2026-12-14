@@ -47,7 +47,7 @@ export default function AIForImpact() {
             </div>
             <div className="ai-intro" data-reveal>
               <p>{aiForImpact.body}</p>
-              <Button href="#get-involved" variant="light" magnetic>
+              <Button href="#enquire" variant="light" magnetic>
                 {aiForImpact.cta}
               </Button>
             </div>

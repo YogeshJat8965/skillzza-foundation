@@ -27,7 +27,7 @@ export default function Careers() {
         actions={
           <>
             <Button href="#open-roles">{hero.primary}</Button>
-            <Button href="#contact" variant="outline">
+            <Button href="#enquire" data-focus="careers" variant="outline">
               {hero.secondary}
             </Button>
           </>
@@ -91,13 +91,13 @@ export default function Careers() {
               <div className="roles-empty" data-reveal>
                 <PiEnvelopeSimpleDuotone className="roles-empty-icon" aria-hidden="true" />
                 <p className="roles-empty-text">{roles.empty}</p>
-                <Button href="#contact" size="sm">
+                <Button href="#enquire" data-focus="careers" size="sm">
                   {roles.cta}
                 </Button>
               </div>
             )}
 
-            <a href="#contact" className="fellow" data-reveal>
+            <a href="#enquire" data-focus="young-people" className="fellow" data-reveal>
               <Petals className="fellow-petals" />
               <span className="fellow-copy">
                 <span className="fellow-eyebrow">{fellow.eyebrow}</span>

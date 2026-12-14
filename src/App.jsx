@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useLayoutEffect } from 'react';
 import { Navigate, Route, Routes, useLocation, useNavigate } from 'react-router';
+import FormModal from './components/forms/FormModal';
 import Navbar from './components/layout/Navbar';
 import Preloader from './components/layout/Preloader';
 import { useGlobalInteractions } from './hooks/useGlobalInteractions';
@@ -46,6 +47,7 @@ export default function App() {
         Skip to content
       </a>
       <Preloader />
+      <FormModal />
       {/* Re-mounted per page so scroll-spy and the active item follow the route. */}
       <Navbar key={pathname} />
       <main id="main" tabIndex={-1} className="outline-none">

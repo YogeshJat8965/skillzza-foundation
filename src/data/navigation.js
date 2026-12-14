@@ -151,7 +151,7 @@ export const navigation = [
     width: 780,
     title: 'Scholarships',
     description: 'Up to 90% scholarship on JEE & NEET preparation for deserving students.',
-    cta: { label: 'Apply now →', href: '#girls-women-first' },
+    cta: { label: 'Apply now →', href: '#apply-scholarship' },
     image: 'scholar',
     spy: ['girls-women-first'],
     groups: [
@@ -201,7 +201,7 @@ export const navigation = [
     width: 880,
     title: 'Get Involved',
     description: 'Change a life - or change a district.',
-    cta: { label: 'Partner with us →', href: '#get-involved' },
+    cta: { label: 'Partner with us →', href: '#enquire' },
     image: 'women-livelihood',
     spy: ['get-involved', 'donate'],
     groups: [
@@ -230,4 +230,4 @@ export const navigation = [
   },
 ];
 
-export const contactCta = { label: 'Contact Us', href: '#contact' };
+export const contactCta = { label: 'Contact Us', href: '#enquire' };

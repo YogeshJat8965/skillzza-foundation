@@ -23,7 +23,7 @@ export default function HerRise() {
       goal={goal}
       actions={
         <>
-          <Button href="#get-involved">{hero.primary}</Button>
+          <Button href="#enquire">{hero.primary}</Button>
           <Button href="#paths" variant="outline">
             {hero.secondary}
           </Button>

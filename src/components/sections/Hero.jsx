@@ -48,7 +48,7 @@ export default function Hero() {
             {hero.body}
           </p>
           <div className="hero-ctas" style={{ '--i': 2 }}>
-            <Button href="#get-involved" magnetic>
+            <Button href="#enquire" magnetic>
               {hero.primaryCta}
             </Button>
             <Button href="#donate" variant="outline" sparkle magnetic>

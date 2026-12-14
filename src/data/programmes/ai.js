@@ -60,7 +60,7 @@ export const aiSustainablePage = {
       },
     ],
   },
-  cta: { label: aiForImpact.cta, href: '#get-involved' },
+  cta: { label: aiForImpact.cta, href: '#enquire' },
 };
 
 const salus = item('salus-ai');
@@ -102,7 +102,7 @@ export const salusPage = {
       },
     ],
   },
-  cta: { label: aiForImpact.cta, href: '#get-involved' },
+  cta: { label: aiForImpact.cta, href: '#enquire' },
 };
 
 const fellows = item('ai-for-good');
@@ -139,7 +139,7 @@ export const aiFellowshipsPage = {
       { label: 'What fellows get', value: fact('aiFellowship.support') },
     ],
   },
-  cta: { label: fellows.cta, href: '#get-involved', focus: youngPeople.id },
+  cta: { label: fellows.cta, href: '#enquire', focus: youngPeople.id },
 };
 
 const sdg = item('sdg-launchpad');
@@ -174,5 +174,5 @@ export const sdgLaunchpadPage = {
       { n: 8, name: 'Decent Work and Economic Growth', color: '#A21942' },
     ],
   },
-  cta: { label: sdg.cta, href: '#get-involved', focus: youngPeople.id },
+  cta: { label: sdg.cta, href: '#enquire', focus: youngPeople.id },
 };

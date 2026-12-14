@@ -17,7 +17,7 @@ export default function SkillzzaSchools() {
       goal={goal}
       actions={
         <>
-          <Button href="#get-involved">{hero.primary}</Button>
+          <Button href="#enquire">{hero.primary}</Button>
           <Button href="#labs" variant="outline">
             {hero.secondary}
           </Button>

@@ -40,7 +40,7 @@ export default function GetInvolved() {
               <p className="involve-audience">{item.audience}</p>
               <h3 className="involve-card-title">{item.title}</h3>
               <p className="involve-text">{item.body}</p>
-              <a href="#" className="link-arrow involve-link">
+              <a href="#enquire" data-focus={item.id} className="link-arrow involve-link">
                 <ArrowText>{item.cta}</ArrowText>
               </a>
             </li>
