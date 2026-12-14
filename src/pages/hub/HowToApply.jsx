@@ -2,6 +2,7 @@ import { PiCheckBold, PiStudentDuotone } from 'react-icons/pi';
 import HubPage from '../../components/hub/HubPage';
 import Photo from '../../components/ui/Photo';
 import { ArrowLink, Button, Eyebrow } from '../../components/ui/primitives';
+import { isPlaceholder } from '../../data/facts';
 import { howToApply } from '../../data/hub';
 import { getProgramme } from '../../data/programmes';
 
@@ -97,7 +98,9 @@ export default function HowToApply() {
                   </span>
                   <h3 className="ticket-title">{step.title}</h3>
                   <p className="ticket-text">{step.text}</p>
-                  {step.detail && <p className="ticket-detail">{step.detail}</p>}
+                  {step.detail && (
+                    <p className={`ticket-detail ${isPlaceholder(step.detail) ? 'is-pending' : ''}`}>{step.detail}</p>
+                  )}
                 </li>
               ))}
             </ol>

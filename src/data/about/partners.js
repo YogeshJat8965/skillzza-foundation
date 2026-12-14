@@ -3,7 +3,7 @@ import { getInvolved, partners as homePartners, programmes } from '../content';
 // Our Partners page copy. Title, intro, partner-logo placeholders, the "ways to partner" cards
 // and the deck button are the approved home-page words; each partner type adds one line and
 // the focus areas it backs.
-const slot = (i) => homePartners.items[i]; // '[Govt partner]' etc. until real logos arrive
+const slot = (i) => homePartners.items[i]; // from facts.js until real names and logos arrive
 
 export const partnersPage = {
   meta: {

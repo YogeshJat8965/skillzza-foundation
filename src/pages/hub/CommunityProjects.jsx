@@ -8,6 +8,7 @@ import {
 import HubPage from '../../components/hub/HubPage';
 import Photo from '../../components/ui/Photo';
 import { ArrowLink, Button, Eyebrow } from '../../components/ui/primitives';
+import { isPlaceholder } from '../../data/facts';
 import { communityProjects } from '../../data/hub';
 
 const NOTE_ICONS = {
@@ -17,6 +18,7 @@ const NOTE_ICONS = {
   district: PiMapTrifoldDuotone,
 };
 const NOTE_TONES = ['orange', 'violet', 'blue', 'red'];
+const STORY_TONES = ['orange', 'blue', 'violet'];
 
 export default function CommunityProjects() {
   const { meta, hero, board, where, stories, closing } = communityProjects;
@@ -98,7 +100,12 @@ export default function CommunityProjects() {
         </h2>
         <ul className="pstories-list">
           {stories.items.map((story, i) => (
-            <li key={i} className="pstory" data-reveal style={{ '--i': i }}>
+            <li
+              key={i}
+              className={`pstory accent-${STORY_TONES[i % STORY_TONES.length]} ${isPlaceholder(story.title) ? 'is-pending' : ''}`}
+              data-reveal
+              style={{ '--i': i }}
+            >
               <span className="pstory-place">{story.place}</span>
               <h3 className="pstory-title">{story.title}</h3>
               <p className="pstory-text">{story.text}</p>

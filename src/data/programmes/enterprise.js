@@ -1,5 +1,6 @@
 import { getInvolved, programmes, youngFounders as yfHome } from '../content';
 import { focusAreas } from '../about/focusAreas';
+import { fact } from '../facts';
 
 // Copy for the two Entrepreneurship & Innovation pages. Facts come from the approved home page
 // text (marked "home"); anything the home page doesn't say stays a [bracket placeholder].
@@ -102,9 +103,9 @@ export const changemakerPage = {
   glance: {
     eyebrow: 'Fellowship at a glance',
     items: [
-      { label: 'Who can apply', value: '[Eligibility]' },
-      { label: 'How long', value: '[Duration]' },
-      { label: 'What fellows get', value: '[Support and certificate]' },
+      { label: 'Who can apply', value: fact('fellowship.eligibility') },
+      { label: 'How long', value: fact('fellowship.duration') },
+      { label: 'What fellows get', value: fact('fellowship.support') },
     ],
   },
   closing: {

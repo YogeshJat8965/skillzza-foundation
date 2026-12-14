@@ -1,9 +1,9 @@
 import { footer } from '../content';
+import { fact } from '../facts';
 
-// Leadership & Board page. Every [bracketed] value is a placeholder waiting for the client's real
-// names, roles, one-line bios and headshots - keep the brackets until then, and never use stock
-// faces. To add a headshot later, put the photo in scripts/photos.json and set `image` to its key.
-const person = (role) => ({ name: '[Name]', role, bio: '[One-line bio]', image: null });
+// Leadership & Board page. Names, roles and bios come from facts.js (placeholder, demo or real).
+// Never use stock faces: to add a headshot, put the photo in scripts/photos.json and set the
+// person's `image` to its key in facts.js.
 const governanceLabels = ['Registrations (12A · 80G · CSR-1)', 'Board & governance', 'Annual reports'];
 
 export const leadership = {
@@ -17,19 +17,17 @@ export const leadership = {
   },
   founder: {
     eyebrow: 'A note from our founder',
-    quote: '[A two or three line message from our founder, in their own words.]',
-    name: '[Founder name]',
-    role: '[Role]',
+    ...fact('leadership.founder'),
   },
   team: {
     eyebrow: 'Leadership team',
     title: 'Running the work, day to day.',
-    people: [person('[Role]'), person('[Role]'), person('[Role]'), person('[Role]')],
+    people: fact('leadership.team'),
   },
   board: {
     eyebrow: 'Board & advisors',
     title: 'Guiding the work, and checking it.',
-    people: [person('[Board role]'), person('[Board role]'), person('[Advisor]'), person('[Advisor]')],
+    people: fact('leadership.board'),
   },
   governance: {
     eyebrow: 'Governance',

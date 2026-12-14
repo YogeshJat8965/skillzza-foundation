@@ -1,5 +1,6 @@
 import { aiForImpact, getInvolved } from '../content';
 import { focusAreas } from '../about/focusAreas';
+import { fact } from '../facts';
 
 // Copy for the four AI for Impact pages. Each one opens with the home page's line for it
 // (marked "home"); the areas and steps underneath name the work in plain words and make no
@@ -133,9 +134,9 @@ export const aiFellowshipsPage = {
   glance: {
     eyebrow: 'Fellowship at a glance',
     items: [
-      { label: 'Who can apply', value: '[Eligibility]' },
-      { label: 'How long', value: '[Duration]' },
-      { label: 'What fellows get', value: '[Mentors, compute and stipend]' },
+      { label: 'Who can apply', value: fact('aiFellowship.eligibility') },
+      { label: 'How long', value: fact('aiFellowship.duration') },
+      { label: 'What fellows get', value: fact('aiFellowship.support') },
     ],
   },
   cta: { label: fellows.cta, href: '#get-involved', focus: youngPeople.id },

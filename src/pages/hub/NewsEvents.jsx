@@ -2,6 +2,7 @@ import { PiEnvelopeSimpleDuotone, PiNewspaperClippingDuotone } from 'react-icons
 import HubPage from '../../components/hub/HubPage';
 import Photo from '../../components/ui/Photo';
 import { ArrowLink, Button, Eyebrow } from '../../components/ui/primitives';
+import { isPlaceholder } from '../../data/facts';
 import { newsEvents } from '../../data/hub';
 
 // A tear-off calendar page: two rings, a red header and the date.
@@ -56,7 +57,7 @@ export default function NewsEvents() {
           <ul className="events-list">
             {events.items.map((event, i) => (
               <li key={event.title} className="event" data-reveal style={{ '--i': i }}>
-                <CalendarTop date="[Date]" place="[City]" />
+                <CalendarTop date={event.date} place={event.place} />
                 <div className="event-body">
                   <h3 className="event-title">{event.title}</h3>
                   <p className="event-text">{event.text}</p>
@@ -81,7 +82,10 @@ export default function NewsEvents() {
             <p className="newsroom-body">{newsroom.body}</p>
             <p className="newsroom-media">
               <PiEnvelopeSimpleDuotone aria-hidden="true" />
-              {newsroom.media.label}: <span className="pending">{newsroom.media.value}</span>
+              {newsroom.media.label}:{' '}
+              <span className={isPlaceholder(newsroom.media.value) ? 'pending' : 'newsroom-media-value'}>
+                {newsroom.media.value}
+              </span>
             </p>
           </div>
           <Button href="#newsletter-email" variant="accent">

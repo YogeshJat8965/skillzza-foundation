@@ -10,10 +10,11 @@ import {
   whyDifferent,
   youngFounders,
 } from './content';
+import { fact, isPlaceholder } from './facts';
 
 // Pages for navbar links that had nowhere to go: one under Scholarships, three under Impact.
 // Facts come from the approved home page text (marked "home"); whatever the home page doesn't
-// say stays a [bracket placeholder] until ma'am sends the real detail.
+// say comes from facts.js (placeholder, demo or real value).
 export const hubPages = [
   {
     id: 'how-to-apply',
@@ -62,9 +63,9 @@ export const howToApply = {
     items: [
       { text: 'You are preparing for JEE or NEET.' }, // home
       { text: 'Your family is from an underprivileged background.' }, // home
-      { text: '[Class or year of study]', pending: true },
-      { text: '[Family income limit]', pending: true },
-    ],
+      { text: fact('scholarship.class') },
+      { text: fact('scholarship.income') },
+    ].map((item) => ({ ...item, pending: isPlaceholder(item.text) })),
     girls: {
       text: 'Girls and women are at the heart of every programme we run.', // home
       link: 'See Padho Aage',
@@ -75,9 +76,9 @@ export const howToApply = {
     title: 'From form to first class.',
     stamp: 'Up to 90%',
     items: [
-      { title: 'Apply', text: 'Fill in the scholarship form.', detail: '[Form link]' },
-      { title: 'Documents', text: 'Keep these ready.', detail: '[Marksheet, income certificate, ID]' },
-      { title: 'Selection', text: 'We go through every application.', detail: '[How students are selected]' },
+      { title: 'Apply', text: 'Fill in the scholarship form.', detail: fact('scholarship.form') },
+      { title: 'Documents', text: 'Keep these ready.', detail: fact('scholarship.documents') },
+      { title: 'Selection', text: 'We go through every application.', detail: fact('scholarship.selection') },
       { title: 'Start', text: 'Begin JEE or NEET preparation with up to 90% of the fee covered.' }, // home
     ],
   },
@@ -137,12 +138,11 @@ export const communityProjects = {
   },
   stories: {
     eyebrow: 'Project stories',
-    title: 'The first write-ups are on their way.',
-    items: [
-      { title: '[Project name]', place: '[District, State]', text: '[What changed, in one line]' },
-      { title: '[Project name]', place: '[District, State]', text: '[What changed, in one line]' },
-      { title: '[Project name]', place: '[District, State]', text: '[What changed, in one line]' },
-    ],
+    // Until real write-ups arrive the cards are placeholders, and the heading says so.
+    title: isPlaceholder(fact('projects.stories')[0].title)
+      ? 'The first write-ups are on their way.'
+      : 'What changed, place by place.',
+    items: fact('projects.stories'),
   },
   closing: { title: csr.title, body: csr.body, cta: csr.cta, focus: csr.id }, // home
 };
@@ -164,11 +164,17 @@ export const reports = {
     title: 'What we publish.',
     request: 'Request a copy',
     items: [
-      { id: 'annual-reports', title: 'Annual Report', year: '[Year]', status: 'Being prepared', tone: 'navy' },
+      {
+        id: 'annual-reports',
+        title: 'Annual Report',
+        year: fact('reports.annualYear'),
+        status: 'Being prepared',
+        tone: 'navy',
+      },
       {
         id: 'impact-report',
         title: 'Impact Report',
-        year: '[Year]',
+        year: fact('reports.impactYear'),
         status: 'Being prepared',
         note: impact.meta, // home: data as of …, independently verified …
         tone: 'gold',
@@ -176,7 +182,7 @@ export const reports = {
       {
         id: 'financial-statements',
         title: 'Financial Statements',
-        year: '[Financial year]',
+        year: fact('reports.financialYear'),
         status: 'Being prepared',
         tone: 'blue',
       },
@@ -196,11 +202,11 @@ export const reports = {
     eyebrow: 'Registrations & governance',
     title: 'Registered, and open about it.',
     rows: [
-      { id: 'reg-12a', label: '12A registration', value: '[Registration number]' },
-      { id: 'reg-80g', label: '80G registration', value: '[Registration number]', note: donate.note }, // home
-      { id: 'reg-csr1', label: 'CSR-1 registration', value: '[Registration number]' },
+      { id: 'reg-12a', label: '12A registration', value: fact('reg.12a') },
+      { id: 'reg-80g', label: '80G registration', value: fact('reg.80g'), note: donate.note }, // home
+      { id: 'reg-csr1', label: 'CSR-1 registration', value: fact('reg.csr1') },
       { id: 'board', label: 'Board & governance', link: { label: 'Meet the leadership', href: '/about/leadership' } },
-      { id: 'grievance', label: 'Grievance redressal', value: '[Grievance officer name and email]' },
+      { id: 'grievance', label: 'Grievance redressal', value: fact('reg.grievance') },
     ],
   },
   closing: {
@@ -221,7 +227,7 @@ export const newsEvents = {
     primary: 'Get updates by email',
     secondary: 'See the events',
     image: 'news-hero',
-    next: { date: '[Date]', title: youngFounders.items[3] }, // home: National pitch day
+    next: { date: fact('events.list')[0].date, title: youngFounders.items[3] }, // home: National pitch day
   },
   events: {
     eyebrow: 'Events we run',
@@ -247,14 +253,14 @@ export const newsEvents = {
         text: 'People who do the job teach the class.',
         link: { label: 'Career-to-Campus', href: '/programmes/career-to-campus' },
       },
-    ],
+    ].map((item, i) => ({ ...item, ...fact('events.list')[i] })), // date and place
   },
   newsroom: {
     eyebrow: 'Newsroom',
     title: 'The first news from the field is on its way.',
     body: newsletter.body, // home
     cta: newsletter.cta, // home: Subscribe
-    media: { label: 'Media enquiries', value: '[Media contact email]' },
+    media: { label: 'Media enquiries', value: fact('news.mediaEmail') },
   },
   closing: { title: employers.title, body: employers.body, cta: employers.cta, focus: employers.id }, // home
 };

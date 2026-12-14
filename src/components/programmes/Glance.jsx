@@ -1,3 +1,4 @@
+import { isPlaceholder } from '../../data/facts';
 import { Eyebrow } from '../ui/primitives';
 
 // Key facts about a fellowship. Values still in [brackets] are waiting for the real details and
@@ -13,7 +14,7 @@ export default function Glance({ eyebrow, items, accent = 'violet' }) {
           {items.map((item, i) => (
             <div key={item.label} className="glance-item" style={{ '--i': i }}>
               <dt className="glance-label">{item.label}</dt>
-              <dd className={`glance-value ${item.value.startsWith('[') ? 'is-pending' : ''}`}>{item.value}</dd>
+              <dd className={`glance-value ${isPlaceholder(item.value) ? 'is-pending' : ''}`}>{item.value}</dd>
             </div>
           ))}
         </dl>

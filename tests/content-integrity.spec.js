@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { expect, test } from '@playwright/test';
+import { FACTS, fact } from '../src/data/facts.js';
 import { navigation, contactCta } from '../src/data/navigation.js';
 
 const root = path.resolve(import.meta.dirname, '..');
@@ -9,12 +10,27 @@ const normalise = (s) => s.replace(/\s+/g, ' ').trim();
 
 // Photo notes are art direction, not copy. Mission 2030 targets are shown without their brackets.
 const UNBRACKETED = new Set(['[1 Crore]', '[10 Lakh]', '[5 Lakh]', '[1 Lakh]']);
+// Facts in facts.js may show a demo or real value in place of the client's [placeholder]: pair
+// every placeholder string with what the page shows now, field by field.
+const factPairs = [];
+const pair = (placeholder, value) => {
+  if (typeof placeholder === 'string') factPairs.push([placeholder, value]);
+  else if (placeholder && typeof placeholder === 'object')
+    for (const key of Object.keys(placeholder)) pair(placeholder[key], value?.[key]);
+};
+for (const key of Object.keys(FACTS)) pair(FACTS[key].placeholder, fact(key));
+const withFacts = (line) =>
+  factPairs.reduce((out, [placeholder, value]) => (value ? out.replaceAll(placeholder, value) : out), line);
+
 const contentLines = fs
   .readFileSync(path.join(root, 'content.txt'), 'utf8')
   .split('\n')
   .map(normalise)
   .filter((line) => line && !/^\[(Hero photo|Photo)/.test(line))
-  .map((line) => (UNBRACKETED.has(line) ? line.slice(1, -1) : line));
+  .map((line) => (UNBRACKETED.has(line) ? line.slice(1, -1) : line))
+  .map(withFacts);
+// Two stats share the placeholder "[000+]", so every current fact value is also allowed text.
+const factValues = factPairs.map(([, value]) => value).filter((v) => typeof v === 'string');
 
 const navStrings = navigation.flatMap((item) => [
   item.label,
@@ -67,7 +83,7 @@ test('every navigation menu shows its screenshot text verbatim', async ({ page }
 });
 
 test('no visible text exists that is not in the content', async ({ page }) => {
-  const corpus = normalise([...contentLines, ...navStrings, ...APPROVED_EXTRAS].join(' \n '));
+  const corpus = normalise([...contentLines, ...factValues, ...navStrings, ...APPROVED_EXTRAS].join(' \n '));
   const fragments = await page.evaluate(() => {
     const out = [];
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);

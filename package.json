@@ -12,7 +12,8 @@
     "images": "node scripts/build-images.mjs",
     "brand": "node scripts/process-logo.mjs",
     "contrast": "node scripts/check-contrast.mjs",
-    "test": "playwright test"
+    "test": "playwright test",
+    "checklist": "node scripts/launch-checklist.mjs"
   },
   "dependencies": {
     "gsap": "^3.15.0",

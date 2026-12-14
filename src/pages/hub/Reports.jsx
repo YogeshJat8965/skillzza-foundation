@@ -1,5 +1,6 @@
 import HubPage from '../../components/hub/HubPage';
 import { ArrowLink, Button, Eyebrow } from '../../components/ui/primitives';
+import { isPlaceholder } from '../../data/facts';
 import { reports } from '../../data/hub';
 
 // A report cover drawn in CSS: the foundation's mark, the title and the year.
@@ -90,7 +91,9 @@ export default function Reports() {
               >
                 <dt className="transp-label">{row.label}</dt>
                 <dd className="transp-value">
-                  {row.value && <span className={row.value.startsWith('[') ? 'pending' : ''}>{row.value}</span>}
+                  {row.value && (
+                    <span className={isPlaceholder(row.value) ? 'pending' : 'transp-plain'}>{row.value}</span>
+                  )}
                   {row.note && <span className="transp-note">{row.note}</span>}
                   {row.link && <ArrowLink href={row.link.href}>{`${row.link.label} →`}</ArrowLink>}
                 </dd>

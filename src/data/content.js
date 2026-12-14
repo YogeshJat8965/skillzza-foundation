@@ -1,5 +1,7 @@
 // Every visible word on the page, copied verbatim from content.txt.
-// Bracketed values are placeholders waiting for real data - keep the brackets until then.
+// Facts only ma'am can confirm (numbers, stories, partners, contacts) come from facts.js, which
+// shows the [bracket] placeholder, a demo value or the real value - see the note there.
+import { fact } from './facts';
 
 export const hero = {
   headline: ['Learn.', 'Earn.', 'Lead.'],
@@ -278,12 +280,12 @@ export const whyDifferent = {
 
 export const impact = {
   title: 'Impact so far',
-  meta: 'Data as of [Month Year] · Independently verified [partner name]',
+  meta: fact('impact.asOf'),
   stats: [
-    { value: '[0,00,000+]', label: 'Young people skilled', accent: 'blue' },
-    { value: '[00,000+]', label: 'Girls supported in education', accent: 'violet' },
-    { value: '[000+]', label: 'Schools & campuses upskilled', accent: 'orange' },
-    { value: '[000+]', label: 'Enterprises supported', accent: 'red' },
+    { value: fact('impact.skilled'), label: 'Young people skilled', accent: 'blue' },
+    { value: fact('impact.girls'), label: 'Girls supported in education', accent: 'violet' },
+    { value: fact('impact.campuses'), label: 'Schools & campuses upskilled', accent: 'orange' },
+    { value: fact('impact.enterprises'), label: 'Enterprises supported', accent: 'red' },
   ],
   activeLabel: 'Active in',
   states: ['Chhattisgarh', 'Tripura', 'Maharashtra', 'Andhra Pradesh', 'Rajasthan', 'Gujarat', 'Delhi'],
@@ -296,20 +298,17 @@ export const stories = {
   readStory: 'Read story →',
   items: [
     {
-      tag: 'LEARN · [District, State]',
-      title: '[A first-generation girl who cleared her entrance exam]',
+      ...fact('stories.learn'),
       image: 'story-learn',
       accent: 'blue',
     },
     {
-      tag: 'EARN · [District, State]',
-      title: '[A Tier-3 graduate hired through Career-to-Campus]',
+      ...fact('stories.earn'),
       image: 'story-earn',
       accent: 'orange',
     },
     {
-      tag: 'LEAD · [District, State]',
-      title: '[A woman founder who now employs her neighbours]',
+      ...fact('stories.lead'),
       image: 'story-lead',
       accent: 'red',
     },
@@ -319,7 +318,7 @@ export const stories = {
 export const partners = {
   title: 'Partners in change',
   body: 'Governments, technology leaders, universities, employers, foundations and CSR partners.',
-  items: ['[Govt partner]', '[Tech partner]', '[University]', '[Employer]', '[Foundation]', '[CSR partner]'],
+  items: fact('partners.list'),
 };
 
 export const getInvolved = {
@@ -364,9 +363,9 @@ export const getInvolved = {
 export const donate = {
   title: 'Back a young changemaker',
   tiers: [
-    { amount: '[₹0,000]', text: 'keeps a girl in school for a year', accent: 'violet' },
-    { amount: '[₹00,000]', text: 'takes a young person from skills to a first job', accent: 'orange' },
-    { amount: '[₹0,00,000]', text: 'seeds a woman-led enterprise.', accent: 'red' },
+    { amount: fact('donate.girl'), text: 'keeps a girl in school for a year', accent: 'violet' },
+    { amount: fact('donate.job'), text: 'takes a young person from skills to a first job', accent: 'orange' },
+    { amount: fact('donate.enterprise'), text: 'seeds a woman-led enterprise.', accent: 'red' },
   ],
   note: 'Donations eligible under Section 80G.',
   primaryCta: 'Donate once',
@@ -385,9 +384,9 @@ export const footer = {
   name: 'Skillzza Foundation',
   tagline: 'Learn. Earn. Lead.',
   address: 'WeWork India, Chromium, Powai, Mumbai, Maharashtra',
-  registered: '[Registered office address]',
-  email: '[foundation@skillzza.com]',
-  phone: '[+91 00000 00000]',
+  registered: fact('contact.registered'),
+  email: fact('contact.email'),
+  phone: fact('contact.phone'),
   hours: 'Mon–Sat, 10:00 AM – 6:00 PM',
   columns: [
     {
