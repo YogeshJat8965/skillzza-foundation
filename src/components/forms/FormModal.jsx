@@ -1,25 +1,14 @@
 import { useEffect, useId, useRef, useState } from 'react';
-import { PiCheckBold, PiXBold } from 'react-icons/pi';
+import { PiXBold } from 'react-icons/pi';
 import { footer } from '../../data/content';
-import { enquiry, formStatus, scholarship, topicFor } from '../../data/forms';
+import { formStatus, scholarship } from '../../data/forms';
 import { sendForm } from '../../lib/emailjs';
 import { startScroll, stopScroll } from '../../lib/scroll';
 import Petals from '../brand/Petals';
 import { Eyebrow } from '../ui/primitives';
+import Field from './Field';
+import SentMark from './SentMark';
 import './forms.css';
-
-function Field({ label, hint, children, wide }) {
-  const id = useId();
-  return (
-    <div className={`fm-field ${wide ? 'fm-wide' : ''}`}>
-      <label htmlFor={id} className="fm-label">
-        {label}
-      </label>
-      {children(id)}
-      {hint && <p className="fm-hint">{hint}</p>}
-    </div>
-  );
-}
 
 // Chips that behave as one radio group.
 function Choices({ name, legend, options, value, onChange, wide = true }) {
@@ -45,22 +34,6 @@ function Choices({ name, legend, options, value, onChange, wide = true }) {
         })}
       </div>
     </fieldset>
-  );
-}
-
-function EnquiryFields({ topic, setTopic }) {
-  const f = enquiry.fields;
-  return (
-    <>
-      <Choices name="topic" legend={enquiry.topicLabel} options={enquiry.topics} value={topic} onChange={setTopic} />
-      <Field label={f.name}>{(id) => <input id={id} name="name" autoComplete="name" required />}</Field>
-      <Field label={f.email}>{(id) => <input id={id} name="email" type="email" autoComplete="email" required />}</Field>
-      <Field label={f.phone}>{(id) => <input id={id} name="phone" type="tel" autoComplete="tel" />}</Field>
-      <Field label={f.organisation}>{(id) => <input id={id} name="organisation" autoComplete="organization" />}</Field>
-      <Field label={f.message} hint={f.messageHint} wide>
-        {(id) => <textarea id={id} name="message" rows={4} required />}
-      </Field>
-    </>
   );
 }
 
@@ -104,13 +77,13 @@ function ScholarshipFields({ exam, setExam }) {
   );
 }
 
-// One dialog for the site's two forms, opened by links to #enquire / #apply-scholarship
-// (see useGlobalInteractions) or openForm(). Submissions go to ma'am's inbox via EmailJS.
+// The scholarship application, in a dialog opened by links to #apply-scholarship (see
+// useGlobalInteractions) or openForm(). It goes to ma'am's inbox via EmailJS. Contact and
+// enquiry have pages of their own (src/pages/contact).
 export default function FormModal() {
   const ref = useRef(null);
-  const [form, setForm] = useState(null); // 'enquiry' | 'scholarship' | null (never opened yet)
+  const [form, setForm] = useState(null); // 'scholarship' | null (never opened yet)
   const [opens, setOpens] = useState(0); // bumped on every open request
-  const [topic, setTopic] = useState('general');
   const [exam, setExam] = useState('');
   const [status, setStatus] = useState('idle'); // idle | sending | sent | failed
   const [sentTo, setSentTo] = useState({ name: '', email: '' });
@@ -119,7 +92,6 @@ export default function FormModal() {
   useEffect(() => {
     const onOpen = (e) => {
       setForm(e.detail.form);
-      setTopic(topicFor(e.detail.topic));
       setExam('');
       setStatus('idle');
       setOpens((n) => n + 1);
@@ -148,43 +120,24 @@ export default function FormModal() {
     setSentTo({ name: name.split(' ')[0], email: data.email });
     setStatus('sending');
     try {
-      if (form === 'scholarship') {
-        const f = scholarship.fields;
-        await sendForm({
-          form: 'Scholarship application',
-          subject: `Scholarship application: ${name} (${data.exam})`,
-          name,
-          email: data.email,
-          phone: data.phone,
-          fields: [
-            [f.name, name],
-            [f.exam, data.exam],
-            [f.stage, data.stage],
-            [f.state, data.state],
-            [f.income, data.income],
-            [f.phone, data.phone],
-            [f.email, data.email],
-            ['Note', data.message],
-          ],
-        });
-      } else {
-        const topicLabel = enquiry.topics.find((t) => t.id === data.topic)?.label;
-        await sendForm({
-          form: 'Enquiry',
-          subject: `${topicLabel}: ${name}${data.organisation ? `, ${data.organisation}` : ''}`,
-          name,
-          email: data.email,
-          phone: data.phone,
-          fields: [
-            ['About', topicLabel],
-            ['Name', name],
-            ['Organisation', data.organisation],
-            ['Email', data.email],
-            ['Phone', data.phone],
-            ['Message', data.message],
-          ],
-        });
-      }
+      const f = scholarship.fields;
+      await sendForm({
+        form: 'Scholarship application',
+        subject: `Scholarship application: ${name} (${data.exam})`,
+        name,
+        email: data.email,
+        phone: data.phone,
+        fields: [
+          [f.name, name],
+          [f.exam, data.exam],
+          [f.stage, data.stage],
+          [f.state, data.state],
+          [f.income, data.income],
+          [f.phone, data.phone],
+          [f.email, data.email],
+          ['Note', data.message],
+        ],
+      });
       setStatus('sent');
     } catch (err) {
       console.error(err);
@@ -192,8 +145,8 @@ export default function FormModal() {
     }
   };
 
-  const copy = form === 'scholarship' ? scholarship : { ...enquiry, ...enquiry.headings[topic] };
-  const accent = form === 'scholarship' ? 'violet' : (enquiry.topics.find((t) => t.id === topic)?.accent ?? 'navy');
+  const copy = scholarship;
+  const accent = 'violet';
 
   return (
     <dialog
@@ -213,18 +166,11 @@ export default function FormModal() {
 
           {status === 'sent' ? (
             <div className="fm-done" role="status">
-              <span className="fm-done-mark" aria-hidden="true">
-                <svg viewBox="0 0 80 80">
-                  <circle cx="40" cy="40" r="34" pathLength="1" />
-                </svg>
-                <PiCheckBold />
-              </span>
+              <SentMark />
               <h2 id={titleId} className="fm-title">
                 {formStatus.sentTitle(sentTo.name)}
               </h2>
-              <p className="fm-intro">
-                {form === 'scholarship' ? formStatus.sentScholarship(sentTo.email) : formStatus.sentBody(sentTo.email)}
-              </p>
+              <p className="fm-intro">{formStatus.sentScholarship(sentTo.email)}</p>
               <button type="button" className="btn btn-primary" onClick={close} data-burst>
                 {formStatus.close}
               </button>
@@ -239,11 +185,7 @@ export default function FormModal() {
                 <p className="fm-intro">{copy.intro}</p>
               </header>
               <form className="fm-grid" onSubmit={onSubmit}>
-                {form === 'scholarship' ? (
-                  <ScholarshipFields exam={exam} setExam={setExam} />
-                ) : (
-                  <EnquiryFields topic={topic} setTopic={setTopic} />
-                )}
+                <ScholarshipFields exam={exam} setExam={setExam} />
                 <input className="fm-trap" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" />
                 {status === 'failed' && (
                   <p className="fm-error fm-wide" role="alert">

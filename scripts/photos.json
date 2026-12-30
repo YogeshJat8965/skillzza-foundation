@@ -1,9 +1,23 @@
 [
   {
-    "key": "hero",
-    "pexelsId": 8636598,
-    "page": "https://www.pexels.com/photo/a-woman-giving-presentation-to-colleagues-8636598/",
-    "alt": "A young woman presenting her ideas to a group of peers in a bright meeting room",
+    "key": "home-about",
+    "pexelsId": 31447794,
+    "page": "https://www.pexels.com/photo/group-of-school-children-in-uniforms-smiling-31447794/",
+    "alt": "Smiling schoolchildren in uniform",
+    "focus": "50% 40%"
+  },
+  {
+    "key": "home-about-2",
+    "pexelsId": 18012457,
+    "page": "https://www.pexels.com/photo/two-children-sitting-at-desks-in-a-classroom-18012457/",
+    "alt": "Two young children at their desks in a classroom",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "home-about-3",
+    "pexelsId": 15119089,
+    "page": "https://www.pexels.com/photo/15119089/",
+    "alt": "Children learning together in a decorated classroom",
     "focus": "50% 50%"
   },
   {
@@ -29,38 +43,38 @@
   },
   {
     "key": "prog-schools",
-    "pexelsId": 20556421,
-    "page": "https://www.pexels.com/photo/smiling-girl-and-boys-sitting-under-walls-with-letters-at-school-20556421/",
-    "alt": "Children laughing together against a colourful alphabet wall at school",
-    "focus": "50% 72%"
+    "pexelsId": 18012458,
+    "page": "https://www.pexels.com/photo/18012458/",
+    "alt": "Young children at their desks in a government school classroom",
+    "focus": "40% 45%"
   },
   {
-    "key": "prog-padho-aage",
+    "key": "home-wwd-beti",
     "pexelsId": 3231358,
     "page": "https://www.pexels.com/photo/photograph-of-girls-in-a-classroom-3231358/",
-    "alt": "Schoolgirls in uniform listening attentively in class",
+    "alt": "Schoolgirls in uniform listening closely in class",
     "focus": "35% 50%"
   },
   {
-    "key": "prog-skillup",
+    "key": "home-higher-ed",
     "pexelsId": 4622108,
     "page": "https://www.pexels.com/photo/indian-students-doing-homework-in-campus-meadow-4622108/",
     "alt": "College students sharing a laptop and books on their campus lawn",
     "focus": "50% 70%"
   },
   {
-    "key": "prog-career",
+    "key": "home-wwd-teachers",
     "pexelsId": 34947115,
     "page": "https://www.pexels.com/photo/engaged-students-in-a-seminar-setting-34947115/",
-    "alt": "Young professionals taking notes during an industry masterclass",
+    "alt": "Teachers taking notes during a training workshop",
     "focus": "62% 50%"
   },
   {
-    "key": "prog-her-rise",
-    "pexelsId": 18067562,
-    "page": "https://www.pexels.com/photo/women-in-office-by-laptop-at-table-18067562/",
-    "alt": "Young women working together on a laptop",
-    "focus": "50% 55%"
+    "key": "home-news-2",
+    "pexelsId": 39951328,
+    "page": "https://www.pexels.com/photo/business-workshop-with-attentive-participants-39951328/",
+    "alt": "Young people listening to a speaker at a workshop",
+    "focus": "55% 50%"
   },
   {
     "key": "prog-founders",
@@ -70,25 +84,28 @@
     "focus": "45% 55%"
   },
   {
-    "key": "focus-girls",
+    "key": "home-news-1",
     "pexelsId": 12199101,
     "page": "https://www.pexels.com/photo/girls-in-indian-school-12199101/",
     "alt": "Girls and women learning together in a colourful rural classroom",
     "focus": "55% 55%"
   },
   {
-    "key": "focus-career",
-    "pexelsId": 40259557,
-    "page": "https://www.pexels.com/photo/interactive-classroom-session-with-engaged-students-40259557/",
-    "alt": "Young adults attending an interactive session led by a trainer",
-    "focus": "40% 60%"
+    "key": "home-hero-2",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "Smiling schoolchildren in uniform with their school bags",
+    "focus": "50% 35%",
+    "focusMobile": "50% 35%",
+    "wide": true
   },
   {
-    "key": "focus-founders",
-    "pexelsId": 39951328,
-    "page": "https://www.pexels.com/photo/business-workshop-with-attentive-participants-39951328/",
-    "alt": "Participants listening to a speaker at a founders' workshop",
-    "focus": "55% 50%"
+    "key": "home-wwd-glow",
+    "pexelsId": 8636598,
+    "page": "https://www.pexels.com/photo/a-woman-giving-presentation-to-colleagues-8636598/",
+    "alt": "A young woman confidently presenting her ideas to a group",
+    "focus": "80% 45%"
   },
   {
     "key": "lab-ai",
@@ -98,7 +115,7 @@
     "focus": "55% 60%"
   },
   {
-    "key": "lab-virtual",
+    "key": "home-news-4",
     "pexelsId": 40211771,
     "page": "https://www.pexels.com/photo/young-girl-with-smartphone-outdoors-40211771/",
     "alt": "A young girl learning on a smartphone beside green fields",
@@ -119,14 +136,16 @@
     "focus": "55% 45%"
   },
   {
-    "key": "ai-health",
-    "pexelsId": 40117751,
-    "page": "https://www.pexels.com/photo/diverse-group-of-students-in-medical-lab-40117751/",
-    "alt": "Young researchers working with microscopes in a medical lab",
-    "focus": "40% 45%"
+    "key": "home-hero-3",
+    "pexelsId": 20556421,
+    "page": "https://www.pexels.com/photo/smiling-girl-and-boys-sitting-under-walls-with-letters-at-school-20556421/",
+    "alt": "Children laughing together against an alphabet wall at school",
+    "focus": "50% 78%",
+    "focusMobile": "50% 80%",
+    "wide": true
   },
   {
-    "key": "ai-fellows",
+    "key": "home-wwd-bootcamps",
     "pexelsId": 39342696,
     "page": "https://www.pexels.com/photo/software-developer-working-in-modern-office-space-39342696/",
     "alt": "A young developer writing code at his desk",
@@ -140,10 +159,10 @@
     "focus": "72% 40%"
   },
   {
-    "key": "story-earn",
+    "key": "home-news-3",
     "pexelsId": 37888103,
     "page": "https://www.pexels.com/photo/young-woman-working-at-computer-in-office-setting-37888103/",
-    "alt": "A young woman focused on her work at an office computer",
+    "alt": "A young woman focused on her work at a computer",
     "focus": "35% 40%"
   },
   {
@@ -253,10 +272,10 @@
   },
   {
     "key": "fa-ai-upskilling",
-    "pexelsId": 40538008,
-    "page": "https://www.pexels.com/photo/young-students-engaged-in-robotics-project-40538008/",
-    "alt": "Two schoolboys wiring up their own robotics project in a lab",
-    "focus": "55% 55%"
+    "pexelsId": 10638075,
+    "page": "https://www.pexels.com/photo/students-using-computers-in-their-class-10638075/",
+    "alt": "Schoolchildren with headphones working at computers in their school lab",
+    "focus": "40% 50%"
   },
   {
     "key": "band-talent",
@@ -873,5 +892,53 @@
     "page": "https://www.pexels.com/photo/group-of-students-at-school-event-in-hyderabad-40377997/",
     "alt": "Students sitting together on the ground at a school event",
     "focus": "45% 45%"
+  },
+  {
+    "key": "home-hero-1",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "A teacher reading with her students in a classroom",
+    "focus": "58% 40%",
+    "focusMobile": "62% 40%",
+    "wide": true
+  },
+  {
+    "key": "home-imagine",
+    "pexelsId": 31864392,
+    "page": "https://www.pexels.com/photo/31864392/",
+    "alt": "Three schoolchildren in red hoodies working on a class activity together",
+    "focus": "58% 45%",
+    "wide": true,
+    "focusMobile": "35% 55%"
+  },
+  {
+    "key": "home-wwd-creative",
+    "pexelsId": 30858451,
+    "page": "https://www.pexels.com/photo/cheerful-young-girl-learning-online-at-home-30858451/",
+    "alt": "A smiling girl with a headset learning on a laptop",
+    "focus": "55% 40%"
+  },
+  {
+    "key": "home-wwd-playground",
+    "pexelsId": 32074907,
+    "page": "https://www.pexels.com/photo/diverse-group-of-students-collaborating-inside-32074907/",
+    "alt": "Three young people trying out ideas together on a laptop",
+    "focus": "50% 45%"
+  },
+  {
+    "key": "home-govt",
+    "pexelsId": 40582302,
+    "page": "https://www.pexels.com/photo/40582302/",
+    "alt": "Smiling schoolchildren in uniform with their arms around each other",
+    "focus": "55% 30%"
+  },
+  {
+    "key": "home-cta",
+    "pexelsId": 30124240,
+    "page": "https://www.pexels.com/photo/group-of-kids-posing-outdoors-in-village-setting-30124240/",
+    "alt": "A group of smiling children standing together in their village",
+    "focus": "50% 40%",
+    "wide": true
   }
 ]

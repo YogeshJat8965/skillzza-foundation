@@ -29,7 +29,9 @@ export default function MobileMenu({ open, onClose, burgerRef }) {
         return;
       }
       if (e.key !== 'Tab') return;
-      const nodes = [burgerRef.current, ...root.querySelectorAll(FOCUSABLE)].filter((el) => el && !el.closest('[inert]'));
+      const nodes = [burgerRef.current, ...root.querySelectorAll(FOCUSABLE)].filter(
+        (el) => el && !el.closest('[inert]'),
+      );
       const first = nodes[0];
       const lastNode = nodes.at(-1);
       if (e.shiftKey && document.activeElement === first) {
@@ -81,16 +83,21 @@ export default function MobileMenu({ open, onClose, burgerRef }) {
                 {item.label}
                 <PiCaretDownBold className="mm-caret" aria-hidden="true" />
               </button>
-              <div id={`mm-${item.id}`} className="mm-panel" data-open={expanded === i || undefined} inert={expanded !== i}>
+              <div
+                id={`mm-${item.id}`}
+                className="mm-panel"
+                data-open={expanded === i || undefined}
+                inert={expanded !== i}
+              >
                 <div className="mm-panel-inner">
                   <div className="mm-panel-body">
                     <p className="mm-desc">{item.description}</p>
                     <a href={item.cta.href} className="link-arrow mm-cta" onClick={close}>
                       <ArrowText>{item.cta.label}</ArrowText>
                     </a>
-                    {item.groups.map((group) => (
-                      <div key={group.label} className="mm-group">
-                        <p className="mm-group-label">{group.label}</p>
+                    {item.groups.map((group, g) => (
+                      <div key={group.label ?? g} className="mm-group">
+                        {group.label && <p className="mm-group-label">{group.label}</p>}
                         <ul>
                           {group.links.map((link) => {
                             const Icon = link.icon;

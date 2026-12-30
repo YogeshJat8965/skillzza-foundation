@@ -1,5 +1,5 @@
 /* ===========================================================================
-   The site's form dialog (enquiry + scholarship application). A sheet from the bottom on
+   The scholarship dialog, and the fields shared with the contact and enquiry pages (.cf-form). A sheet from the bottom on
    phones, a petal-cornered card in the middle on larger screens.
    =========================================================================== */
 
@@ -111,9 +111,9 @@
   font-size: 0.82rem;
   color: var(--color-muted);
 }
-.fm input:not([type='radio']),
-.fm select,
-.fm textarea {
+:is(.fm, .cf-form) input:not([type='radio']),
+:is(.fm, .cf-form) select,
+:is(.fm, .cf-form) textarea {
   width: 100%;
   padding: 12px 14px;
   border: 1.5px solid var(--color-line);
@@ -126,11 +126,11 @@
     background 0.2s ease,
     box-shadow 0.2s ease;
 }
-.fm textarea {
+:is(.fm, .cf-form) textarea {
   resize: vertical;
   min-height: 96px;
 }
-.fm select {
+:is(.fm, .cf-form) select {
   appearance: none;
   padding-right: 40px;
   background-image:
@@ -142,17 +142,17 @@
   background-size: 5px 5px;
   background-repeat: no-repeat;
 }
-.fm input:not([type='radio']):focus,
-.fm select:focus,
-.fm textarea:focus {
+:is(.fm, .cf-form) input:not([type='radio']):focus,
+:is(.fm, .cf-form) select:focus,
+:is(.fm, .cf-form) textarea:focus {
   outline: none;
   border-color: var(--accent);
   background-color: #fff;
   box-shadow: 0 0 0 4px var(--accent-soft);
 }
-.fm input:not([type='radio']):user-invalid,
-.fm select:user-invalid,
-.fm textarea:user-invalid {
+:is(.fm, .cf-form) input:not([type='radio']):user-invalid,
+:is(.fm, .cf-form) select:user-invalid,
+:is(.fm, .cf-form) textarea:user-invalid {
   border-color: var(--color-red);
 }
 

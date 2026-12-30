@@ -3,11 +3,12 @@ import { gsap } from '../lib/motion';
 
 // Endless right-to-left carousel. The track holds two identical groups and slides by one group's
 // width forever; hover, focus or dragging ease it to a stop instead of cutting it.
-export function useTicker({ speed = 45 } = {}) {
+// `still` keeps it stopped (e.g. reduced motion) while drag and the nudge buttons still work.
+export function useTicker({ speed = 45, still = false } = {}) {
   const viewportRef = useRef(null);
   const trackRef = useRef(null);
   const tweenRef = useRef(null);
-  const holds = useRef({ hover: false, focus: false, offscreen: false, nudge: false, drag: false, seek: false });
+  const holds = useRef({ hover: false, focus: false, offscreen: false, nudge: false, drag: false, seek: false, still });
   const seekTimer = useRef(0);
 
   const settle = useCallback((duration = 0.6) => {

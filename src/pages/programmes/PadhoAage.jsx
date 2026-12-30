@@ -43,7 +43,7 @@ export default function PadhoAage() {
               </h2>
               <p className="pband-text">{sponsor.body}</p>
             </div>
-            <Button href="#donate" variant="light" magnetic burst>
+            <Button href="/enquiry" data-focus="donate" variant="light" burst>
               {sponsor.cta}
             </Button>
           </div>

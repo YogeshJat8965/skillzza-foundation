@@ -5,7 +5,6 @@ import {
   girlsWomen,
   hero as homeHero,
   impact,
-  newsletter,
   programmes,
   whyDifferent,
   youngFounders,
@@ -109,7 +108,7 @@ export const communityProjects = {
         id: 'labs',
         title: 'Labs in the community',
         text: 'Labs set up where young people live, not only where they study.', // home: labs in communities
-        link: { label: 'See Skillzza Labs', href: '#labs' },
+        link: { label: 'See Skillzza Labs', href: '/programmes/skillzza-schools#labs' },
       },
       {
         id: 'chapters',
@@ -127,7 +126,7 @@ export const communityProjects = {
         id: 'district',
         title: 'Adopt a district',
         text: 'One partner funds the full Learn–Earn–Lead pathway in one district.', // home: CSR
-        link: { label: 'Talk to us', href: '#enquire', focus: 'csr' },
+        link: { label: 'Talk to us', href: '/enquiry', focus: 'csr' },
       },
     ],
   },
@@ -192,7 +191,7 @@ export const reports = {
         year: 'For partners',
         status: 'On request',
         note: programmes.partnership.body, // home
-        cta: { label: programmes.partnership.cta, href: '#enquire', focus: 'csr' }, // home
+        cta: { label: programmes.partnership.cta, href: '/enquiry', focus: 'csr' }, // home
         tone: 'red',
       },
     ],
@@ -215,9 +214,10 @@ export const reports = {
     ],
   },
   closing: {
-    title: newsletter.title, // home
-    body: newsletter.body, // home
-    cta: newsletter.cta, // home
+    title: 'Need a report or a document?',
+    body: 'Tell us which one and we will email it to you.',
+    cta: 'Ask for a report',
+    focus: 'report',
   },
 };
 
@@ -229,8 +229,7 @@ export const newsEvents = {
   hero: {
     title: 'News & Events',
     intro: 'What is coming up, and what just happened.',
-    primary: 'Get updates by email',
-    secondary: 'See the events',
+    primary: 'See the events',
     image: 'news-hero',
     next: { date: fact('events.list')[0].date, title: youngFounders.items[3] }, // home: National pitch day
   },
@@ -263,8 +262,6 @@ export const newsEvents = {
   newsroom: {
     eyebrow: 'Newsroom',
     title: 'The first news from the field is on its way.',
-    body: newsletter.body, // home
-    cta: newsletter.cta, // home: Subscribe
     media: { label: 'Media enquiries', value: fact('contact.email') },
   },
   closing: { title: employers.title, body: employers.body, cta: employers.cta, focus: employers.id }, // home

@@ -17,7 +17,7 @@ export default function ChangemakerFellowship() {
       goal={goal}
       actions={
         <>
-          <Button href="#enquire" data-focus="young-people">
+          <Button href="/enquiry" data-focus="young-people">
             {hero.primary}
           </Button>
           <Button href="#loop" variant="outline">

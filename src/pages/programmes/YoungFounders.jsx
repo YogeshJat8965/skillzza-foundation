@@ -20,7 +20,7 @@ export default function YoungFounders() {
       goal={goal}
       actions={
         <>
-          <Button href="#enquire" data-focus="young-people">
+          <Button href="/enquiry" data-focus="young-people">
             {hero.primary}
           </Button>
           <Button href="#stages" variant="outline">
@@ -72,7 +72,7 @@ export default function YoungFounders() {
           </ul>
           <div className="yfs-foot">
             <p className="yfs-note">{statement.note}</p>
-            <Button href="#enquire" data-focus="young-people" variant="light" magnetic burst>
+            <Button href="/enquiry" data-focus="young-people" variant="light" burst>
               {statement.cta}
             </Button>
           </div>

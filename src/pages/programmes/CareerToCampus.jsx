@@ -17,7 +17,7 @@ export default function CareerToCampus() {
       goal={goal}
       actions={
         <>
-          <Button href="#enquire">{hero.primary}</Button>
+          <Button href="/enquiry">{hero.primary}</Button>
           <Button href="#campus-map" variant="outline">
             {hero.secondary}
           </Button>

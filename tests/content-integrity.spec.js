@@ -8,8 +8,8 @@ import { navigation, contactCta } from '../src/data/navigation.js';
 const root = path.resolve(import.meta.dirname, '..');
 const normalise = (s) => s.replace(/\s+/g, ' ').trim();
 
-// Photo notes are art direction, not copy. Mission 2030 targets are shown without their brackets.
-const UNBRACKETED = new Set(['[1 Crore]', '[10 Lakh]', '[5 Lakh]', '[1 Lakh]']);
+// content.txt = the home copy from src/data/home.js (ma'am's 29 Dec 2026 content) + the footer.
+// Photo notes are art direction, not copy.
 // Facts in facts.js may show a demo or real value in place of the client's [placeholder]: pair
 // every placeholder string with what the page shows now, field by field.
 const factPairs = [];
@@ -27,7 +27,6 @@ const contentLines = fs
   .split('\n')
   .map(normalise)
   .filter((line) => line && !/^\[(Hero photo|Photo)/.test(line))
-  .map((line) => (UNBRACKETED.has(line) ? line.slice(1, -1) : line))
   .map(withFacts);
 // Two stats share the placeholder "[000+]", so every current fact value is also allowed text.
 const factValues = factPairs.map(([, value]) => value).filter((v) => typeof v === 'string');
@@ -49,7 +48,6 @@ test.use({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
 test.beforeEach(async ({ page }) => {
   await page.addInitScript(() => sessionStorage.setItem('skz-intro-seen', '1'));
   await page.goto('/', { waitUntil: 'networkidle' });
-  // Everything below the hero loads as its own chunk; wait until it has rendered (down to the footer).
   await page.locator('footer').waitFor();
   // Compare the words as written: uppercase eyebrows are a CSS style, not a change to the copy.
   await page.addStyleTag({ content: '* { text-transform: none !important; }' });
@@ -59,7 +57,15 @@ test('every line of content.txt appears verbatim', async ({ page }) => {
   // Rolling digits are a visual copy of each number; read the plain value that sits beside them instead.
   await page.addStyleTag({ content: '.odo [aria-hidden="true"] { display: none !important; }' });
   const placeholders = await page.$$eval('[placeholder]', (els) => els.map((el) => el.getAttribute('placeholder')));
-  const text = normalise([await page.locator('body').innerText(), ...placeholders].join(' '));
+  // Copy behind tabs (What we do) shows one card at a time: open each tab and read its card too.
+  const tabbed = [];
+  for (const tab of await page.locator('main [role="tab"]').all()) {
+    await tab.click();
+    const panel = page.locator(`[id="${await tab.getAttribute('aria-controls')}"]`);
+    await expect(panel).toBeVisible();
+    tabbed.push(await panel.innerText());
+  }
+  const text = normalise([await page.locator('body').innerText(), ...tabbed, ...placeholders].join(' '));
   const missing = contentLines.filter((line) => !text.includes(line));
   expect(missing, `Missing from page:\n${missing.join('\n')}`).toEqual([]);
 });

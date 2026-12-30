@@ -35,6 +35,7 @@ export const FACTS = {
     ask: 'Total young people skilled so far',
     placeholder: '[0,00,000+]',
     demo: '2,40,000+',
+    real: '5,00,000+', // ma'am's home content (29 Dec 2026): "5 Lakh+ Students trained"
   },
   'impact.girls': {
     page: 'Home',
@@ -86,11 +87,12 @@ export const FACTS = {
     section: 'Partners in change (logo strip) and the partner-type cards',
     ask: 'Names and logos (PNG or SVG) of partners we may show publicly: government, technology, university, employer, foundation, CSR',
     placeholder: ['[Govt partner]', '[Tech partner]', '[University]', '[Employer]', '[Foundation]', '[CSR partner]'],
+    // First four from ma'am's home content (29 Dec 2026): MoU states, ecosystem, universities, NASSCOM.
     demo: [
-      'State Skill Development Missions',
-      'Kodeshala Labs',
-      'Narmada Valley University',
-      'Northstar Retail',
+      'Governments of Chhattisgarh & Tripura',
+      'Microsoft · AWS · Adobe · Canva',
+      '50+ Universities',
+      'NASSCOM',
       'Udaan Futures Trust',
       'Meridian Steel CSR',
     ],

@@ -17,12 +17,14 @@ const ACTIVE = {
   Maharashtra: 'Maharashtra',
   'Andhra Pradesh': 'Andhra Pradesh',
   Rajasthan: 'Rajasthan',
-  Gujarat: 'Gujarat',
-  'NCT of Delhi': 'Delhi',
+  'Uttar Pradesh': 'Uttar Pradesh',
+  Odisha: 'Odisha',
 };
 
 if (!existsSync(src)) {
-  const res = await fetch('https://raw.githubusercontent.com/datameet/maps/master/website/docs/data/geojson/states.geojson');
+  const res = await fetch(
+    'https://raw.githubusercontent.com/datameet/maps/master/website/docs/data/geojson/states.geojson',
+  );
   await fs.mkdir(path.dirname(src), { recursive: true });
   await fs.writeFile(src, Buffer.from(await res.arrayBuffer()));
 }
@@ -46,9 +48,13 @@ const viewBox = svg.match(/viewBox="([^"]+)"/)[1];
 const group = (id) => svg.match(new RegExp(`<g id="${id}"[^>]*>([\\s\\S]*?)</g>`))[1];
 const attrs = (tag) => Object.fromEntries([...tag.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
 const tags = (id, name) => [...group(id).matchAll(new RegExp(`<${name}\\b[^>]*>`, 'g'))].map((m) => attrs(m[0]));
-const country = tags('country', 'path').map((t) => t.d).join(' ');
+const country = tags('country', 'path')
+  .map((t) => t.d)
+  .join(' ');
 const states = tags('states', 'path').map((t) => ({ name: ACTIVE[t.id], d: t.d }));
 const dots = tags('dots', 'circle').map((t) => ({ name: ACTIVE[t.id], x: Number(t.cx), y: Number(t.cy) }));
 
 await fs.writeFile(out, `${JSON.stringify({ viewBox, country, states, dots })}\n`);
-console.log(`india-map.json: ${states.length} states, ${dots.length} dots, ${(JSON.stringify({ country, states }).length / 1024).toFixed(1)} KB`);
+console.log(
+  `india-map.json: ${states.length} states, ${dots.length} dots, ${(JSON.stringify({ country, states }).length / 1024).toFixed(1)} KB`,
+);

@@ -30,7 +30,7 @@ export default function CommunityProjects() {
       hero={hero}
       actions={
         <>
-          <Button href="#enquire">{hero.primary}</Button>
+          <Button href="/enquiry">{hero.primary}</Button>
           <Button href="#projects" variant="outline">
             {hero.secondary}
           </Button>

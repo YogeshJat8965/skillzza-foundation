@@ -1,8 +1,9 @@
-// The site's forms: every "talk to us" button opens the enquiry form with its topic picked, the
-// scholarship buttons open the application, and both send (EmailJS is faked without keys).
+// The site's forms: Contact Us goes to /contact, every other "talk to us" button to /enquiry with
+// its topic picked, the scholarship buttons open the application dialog; all of them send
+// (EmailJS is faked without keys).
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
-import { enquiry, formStatus, newsletterStatus, scholarship } from '../src/data/forms.js';
+import { contact, enquiry, formStatus, scholarship } from '../src/data/forms.js';
 
 const open = async (page, path = '/', viewport = { width: 1440, height: 900 }) => {
   await page.setViewportSize(viewport);
@@ -18,38 +19,47 @@ const click = (page, selector) =>
     .first()
     .evaluate((el) => el.click());
 
-test('Contact Us opens the enquiry form, which sends and closes', async ({ page }) => {
+test('Contact Us goes to the contact page, whose form sends', async ({ page }) => {
   await open(page);
   await page.locator('.nav-contact').click();
-  await expect(dialog(page)).toBeVisible();
-  await expect(dialog(page).getByRole('heading', { name: enquiry.title })).toBeVisible();
-  await expect(dialog(page).locator('input[name=topic]:checked')).toHaveValue('general');
+  await expect(page).toHaveURL(/\/contact$/);
+  await expect(page.getByRole('heading', { level: 1, name: contact.title })).toBeVisible();
 
   // Required fields stop an empty send.
-  await dialog(page).getByRole('button', { name: enquiry.submit }).click();
-  await expect(dialog(page).locator('.fm-done')).toHaveCount(0);
+  const form = page.locator('form.cf-form');
+  await form.getByRole('button', { name: contact.submit }).click();
+  await expect(page.locator('.fm-done')).toHaveCount(0);
 
-  await dialog(page).getByLabel(enquiry.fields.name).fill('Riya Sharma');
-  await dialog(page).getByLabel(enquiry.fields.email).fill('riya@example.com');
-  await dialog(page).getByLabel(enquiry.fields.message).fill('We would like to fund a lab.');
-  await dialog(page).getByRole('button', { name: enquiry.submit }).click();
-  await expect(dialog(page).getByText(formStatus.sentTitle('Riya'))).toBeVisible();
-
-  await page.keyboard.press('Escape');
-  await expect(dialog(page)).toBeHidden();
+  await form.getByLabel(contact.fields.name).fill('Riya Sharma');
+  await form.getByLabel(contact.fields.email).fill('riya@example.com');
+  await form.getByLabel(contact.fields.message).fill('We would like to visit a school.');
+  await form.getByRole('button', { name: contact.submit }).click();
+  await expect(page.getByText(formStatus.sentTitle('Riya'))).toBeVisible();
 });
 
-test('each Get involved card opens the form on its own topic', async ({ page }) => {
+test('each Get Involved menu link opens the enquiry page on its own topic', async ({ page }) => {
   await open(page);
-  for (const id of ['csr', 'government', 'employers', 'young-people']) {
-    await click(page, `a.involve-link[data-focus="${id}"]`);
-    await expect(dialog(page).locator('input[name=topic]:checked')).toHaveValue(id);
-    await dialog(page).getByRole('button', { name: formStatus.closeLabel }).click();
-    await expect(dialog(page)).toBeHidden();
+  for (const id of ['csr', 'government', 'employers', 'young-people', 'donate']) {
+    await click(page, `a.mega-link[data-focus="${id}"]`);
+    await expect(page).toHaveURL(new RegExp(`/enquiry\\?topic=${id}$`));
+    await expect(page.getByLabel(enquiry.topicLabel)).toHaveValue(id);
   }
-  await click(page, '.donate-ctas a');
-  await expect(dialog(page).locator('input[name=topic]:checked')).toHaveValue('donate');
-  await expect(dialog(page).getByRole('heading', { name: enquiry.headings.donate.title })).toBeVisible();
+
+  const form = page.locator('form.cf-form');
+  await form.getByLabel(enquiry.fields.name).fill('Arjun Mehta');
+  await form.getByLabel(enquiry.fields.email).fill('arjun@example.com');
+  await form.getByLabel(enquiry.fields.phone).fill('9876543210');
+  await form.getByLabel(enquiry.fields.message).fill('We would like to sponsor a student.');
+  await form.getByRole('button', { name: enquiry.submit }).click();
+  await expect(page.getByText(formStatus.sentBody('arjun@example.com'))).toBeVisible();
+});
+
+test('every enquiry button on the home page leads to the enquiry page', async ({ page }) => {
+  await open(page);
+  await expect(page.locator('main a[href="#enquire"]')).toHaveCount(0);
+  await click(page, '#partner a[href="/enquiry"]');
+  await expect(page).toHaveURL(/\/enquiry\?topic=csr$/);
+  await expect(page.getByLabel(enquiry.topicLabel)).toHaveValue('csr');
 });
 
 test('Apply for scholarship opens the application on the scholarship page', async ({ page }) => {
@@ -68,20 +78,13 @@ test('Apply for scholarship opens the application on the scholarship page', asyn
   await expect(dialog(page).getByText(formStatus.sentScholarship('kavya@example.com'))).toBeVisible();
 });
 
-test('newsletter sign-up confirms', async ({ page }) => {
-  await open(page, '/impact/news-and-events');
-  await page.locator('#newsletter-email').fill('reader@example.com');
-  await page.locator('.footer-form button[type=submit]').click();
-  await expect(page.getByText(newsletterStatus.done)).toBeVisible();
-});
-
 for (const viewport of [
   { name: 'desktop', width: 1440, height: 900 },
   { name: 'mobile', width: 390, height: 844 },
 ]) {
-  test(`open forms have no WCAG 2.2 AA violations (${viewport.name})`, async ({ page }) => {
+  test(`the scholarship dialog has no WCAG 2.2 AA violations (${viewport.name})`, async ({ page }) => {
     await open(page, '/', viewport);
-    for (const selector of ['a.involve-link[data-focus="csr"]', 'a[href="#apply-scholarship"]']) {
+    for (const selector of ['a[href="#apply-scholarship"]']) {
       await click(page, selector);
       await expect(dialog(page)).toBeVisible();
       const results = await new AxeBuilder({ page })

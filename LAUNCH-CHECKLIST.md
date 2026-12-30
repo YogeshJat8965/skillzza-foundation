@@ -1,12 +1,11 @@
 # What we still need from ma'am
 
-15 needed, 7 optional, 0 already filled in.
+14 needed, 7 optional, 1 already filled in.
 Everything else on the site (amounts, fellowship terms, application steps, event timing) the team decided itself; see `ours` in src/data/facts.js.
 
 ## Needed
 
 - Month and year the numbers were counted, and who verified them (auditor or partner name) - _Home_
-- Total young people skilled so far - _Home_
 - Total girls supported in education so far - _Home_
 - Total schools, colleges and ITIs worked with - _Home_
 - Total enterprises supported - _Home_

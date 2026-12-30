@@ -44,7 +44,7 @@ function GroupSubNav({ current }) {
             </li>
           ))}
           <li>
-            <a href="#programmes" className="subnav-link subnav-all accent-navy">
+            <a href="/#what-we-do" className="subnav-link subnav-all accent-navy">
               <PiSquaresFourDuotone aria-hidden="true" />
               All programmes
             </a>
@@ -90,7 +90,7 @@ export function PartnerBand({
   title = partnership.title,
   body = partnership.body,
   cta = partnership.cta,
-  href = '#enquire',
+  href = '/enquiry',
   focus,
   tone,
 }) {
@@ -104,7 +104,7 @@ export function PartnerBand({
           </h2>
           <p className="pband-text">{body}</p>
         </div>
-        <Button href={href} data-focus={focus} variant="light" magnetic burst>
+        <Button href={href} data-focus={focus} variant="light" burst>
           {cta}
         </Button>
       </div>

@@ -29,10 +29,7 @@ export default function NewsEvents() {
       hero={hero}
       actions={
         <>
-          <Button href="#newsletter-email">{hero.primary}</Button>
-          <Button href="#events" variant="outline">
-            {hero.secondary}
-          </Button>
+          <Button href="#events">{hero.primary}</Button>
         </>
       }
       visual={
@@ -79,7 +76,6 @@ export default function NewsEvents() {
             <h2 id="newsroom-title" className="newsroom-title">
               {newsroom.title}
             </h2>
-            <p className="newsroom-body">{newsroom.body}</p>
             <p className="newsroom-media">
               <PiEnvelopeSimpleDuotone aria-hidden="true" />
               {newsroom.media.label}:{' '}
@@ -88,9 +84,6 @@ export default function NewsEvents() {
               </span>
             </p>
           </div>
-          <Button href="#newsletter-email" variant="accent">
-            {newsroom.cta}
-          </Button>
         </div>
       </section>
     </HubPage>

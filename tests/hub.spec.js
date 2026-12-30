@@ -61,7 +61,6 @@ const PAGES = [
       ne.events.title,
       ...ne.events.items.flatMap((e) => [e.title, e.text, e.link.label]),
       ne.newsroom.title,
-      ne.newsroom.body,
       ne.newsroom.media.value,
       ...closingLines(ne.closing),
     ],
@@ -107,7 +106,7 @@ test('every navbar link goes somewhere', async ({ page }) => {
 
 test('menu roots and footer transparency links land in the right place', async ({ page }) => {
   await open(page, '/scholarships');
-  await expect(page).toHaveURL(/\/#girls-women-first$/);
+  await expect(page).toHaveURL(/\/programmes\/padho-aage$/);
   await open(page, '/impact');
   await expect(page).toHaveURL(/\/#impact$/);
 

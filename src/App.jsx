@@ -28,6 +28,8 @@ const HowToApply = lazy(() => import('./pages/hub/HowToApply'));
 const CommunityProjects = lazy(() => import('./pages/hub/CommunityProjects'));
 const Reports = lazy(() => import('./pages/hub/Reports'));
 const NewsEvents = lazy(() => import('./pages/hub/NewsEvents'));
+const Contact = lazy(() => import('./pages/contact/Contact'));
+const Enquiry = lazy(() => import('./pages/contact/Enquiry'));
 
 export default function App() {
   const navigate = useNavigate();
@@ -54,6 +56,8 @@ export default function App() {
         <Suspense fallback={<div className="min-h-[100vh]" aria-hidden="true" />}>
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/enquiry" element={<Enquiry />} />
             <Route path="/about" element={<Navigate to="/about/our-story" replace />} />
             <Route path="/about/our-story" element={<OurStory />} />
             <Route path="/about/vision-mission-values" element={<VisionMissionValues />} />
@@ -61,7 +65,7 @@ export default function App() {
             <Route path="/about/partners" element={<Partners />} />
             <Route path="/about/careers" element={<Careers />} />
             <Route path="/about/leadership" element={<Leadership />} />
-            <Route path="/programmes" element={<Navigate to="/#programmes" replace />} />
+            <Route path="/programmes" element={<Navigate to="/#what-we-do" replace />} />
             <Route path="/programmes/skillzza-schools" element={<SkillzzaSchools />} />
             <Route path="/programmes/padho-aage" element={<PadhoAage />} />
             <Route path="/programmes/skillup-bharat" element={<SkillupBharat />} />
@@ -73,7 +77,7 @@ export default function App() {
             <Route path="/programmes/salus-ai" element={<SalusAI />} />
             <Route path="/programmes/ai-for-good-fellowships" element={<AiFellowships />} />
             <Route path="/programmes/sdg-launchpad" element={<SdgLaunchpad />} />
-            <Route path="/scholarships" element={<Navigate to="/#girls-women-first" replace />} />
+            <Route path="/scholarships" element={<Navigate to="/programmes/padho-aage" replace />} />
             <Route path="/scholarships/how-to-apply" element={<HowToApply />} />
             <Route path="/impact" element={<Navigate to="/#impact" replace />} />
             <Route path="/impact/community-projects" element={<CommunityProjects />} />

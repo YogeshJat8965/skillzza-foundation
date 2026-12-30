@@ -25,7 +25,7 @@ export default function Reports() {
       hero={hero}
       actions={
         <>
-          <Button href="#enquire" data-focus="report">
+          <Button href="/enquiry" data-focus="report">
             {hero.primary}
           </Button>
           <Button href="#transparency" variant="outline">
@@ -40,7 +40,7 @@ export default function Reports() {
           ))}
         </div>
       }
-      closing={{ ...closing, href: '#newsletter-email' }}
+      closing={closing}
     >
       <section id="publications" className="pubs section-y" aria-labelledby="pubs-title" tabIndex={-1}>
         <div className="container-x">
@@ -57,7 +57,7 @@ export default function Reports() {
                   <p className={`pub-status ${item.status === 'On request' ? 'is-open' : ''}`}>{item.status}</p>
                   {item.note && <p className="pub-note">{item.note}</p>}
                   <ArrowLink
-                    href={item.cta?.href ?? '#enquire'}
+                    href={item.cta?.href ?? '/enquiry'}
                     data-focus={item.cta?.focus ?? 'report'}
                     className="pub-link"
                   >

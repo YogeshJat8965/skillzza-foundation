@@ -109,11 +109,13 @@ function MegaPanel({ item, onNavigate }) {
       </div>
       <div className="mega-groups" style={{ '--cols': item.groups.length }}>
         {item.groups.map((group, g) => (
-          <div key={group.label} className={`mega-group accent-${group.accent ?? item.accent}`}>
-            <p className="mega-group-label">
-              <span className="eyebrow-dot" aria-hidden="true" />
-              {group.label}
-            </p>
+          <div key={group.label ?? g} className={`mega-group accent-${group.accent ?? item.accent}`}>
+            {group.label && (
+              <p className="mega-group-label">
+                <span className="eyebrow-dot" aria-hidden="true" />
+                {group.label}
+              </p>
+            )}
             <ul>
               {group.links.map((link, k) => {
                 const Icon = link.icon;

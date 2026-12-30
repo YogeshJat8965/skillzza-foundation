@@ -170,6 +170,8 @@ export default function Navbar() {
   }, [closeMobile]);
 
   const megaOpen = open !== null;
+  // On the home page the bar sits over the dark hero photo until the page scrolls: white text and logo.
+  const overHero = pathname === '/' && !scrolled && !megaOpen && !mobileOpen;
   return (
     <>
       <header
@@ -179,6 +181,7 @@ export default function Navbar() {
         data-hidden={(hidden && !megaOpen && !mobileOpen) || undefined}
         data-mega={megaOpen || undefined}
         data-mobile-open={mobileOpen || undefined}
+        data-over-hero={overHero || undefined}
         onMouseEnter={() => clearTimeout(timers.current.close)}
         onMouseLeave={requestClose}
         onBlur={onHeaderBlur}
@@ -186,7 +189,14 @@ export default function Navbar() {
         <div className="nav-shell">
           <nav className="nav-bar" aria-label="Main">
             <a href="/" className="nav-logo">
-              <img id="nav-logo" className="logo-light" {...logoFull} sizes="170px" alt="Skillzza Foundation" fetchPriority="high" />
+              <img
+                id="nav-logo"
+                className="logo-light"
+                {...logoFull}
+                sizes="170px"
+                alt="Skillzza Foundation"
+                fetchPriority="high"
+              />
               <img className="logo-dark" {...logoFullDark} sizes="170px" alt="" />
             </a>
 
@@ -225,7 +235,7 @@ export default function Navbar() {
               </ul>
             </div>
 
-            <a href={contactCta.href} className="btn btn-primary btn-sm nav-contact" data-magnetic>
+            <a href={contactCta.href} className="btn btn-primary btn-sm nav-contact">
               {contactCta.label}
             </a>
             <button

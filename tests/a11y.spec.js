@@ -24,6 +24,8 @@ const PAGES = [
   '/impact/community-projects',
   '/impact/reports',
   '/impact/news-and-events',
+  '/contact',
+  '/enquiry',
 ];
 const VIEWPORTS = [
   { name: 'desktop', width: 1440, height: 900 },

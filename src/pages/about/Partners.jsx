@@ -67,14 +67,14 @@ export default function Partners() {
                   <p className="pw-audience">{item.audience}</p>
                   <h3 className="pw-card-title">{item.title}</h3>
                   <p className="pw-text">{item.body}</p>
-                  <a href="#enquire" data-focus={item.id} className="link-arrow pw-link">
+                  <a href="/enquiry" data-focus={item.id} className="link-arrow pw-link">
                     <ArrowText>{item.cta}</ArrowText>
                   </a>
                 </li>
               ))}
             </ul>
             <div className="pw-cta" data-reveal>
-              <Button href="#enquire" data-focus="csr" magnetic sparkle>
+              <Button href="/enquiry" data-focus="csr" sparkle>
                 {ways.cta}
               </Button>
             </div>

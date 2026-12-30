@@ -14,7 +14,7 @@ export const aboutPages = [
   },
   {
     id: 'vision',
-    label: 'Vision, Mission & Values',
+    label: 'Our Vision',
     path: '/about/vision-mission-values',
     accent: 'blue',
     image: 'vision-hero',
@@ -32,7 +32,7 @@ export const aboutPages = [
   },
   {
     id: 'leadership',
-    label: 'Leadership & Board',
+    label: 'Leadership & Governance',
     path: '/about/leadership',
     accent: 'navy',
     image: null, // no team photos yet: the next-page card shows the logo's petals instead
@@ -50,7 +50,7 @@ export const aboutPages = [
   },
   {
     id: 'careers',
-    label: 'Careers',
+    label: 'Join Our Movement',
     path: '/about/careers',
     accent: 'violet',
     image: 'careers-hero',

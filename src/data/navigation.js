@@ -37,7 +37,8 @@ import { aboutHref } from './about/pages';
 import { hubPath } from './hub';
 import { programmeLink } from './programmes';
 
-// Menu text is verbatim from the navigation screenshots. `href` is an inner page once it is
+// Menu text is verbatim from the navigation screenshots, with the client's later renames
+// (Innovation Labs, Our Vision, Leadership & Governance, Join Our Movement; About Us has no group headings). `href` is an inner page once it is
 // built (see data/about/pages.js), otherwise the landing-page section that covers the link (`focus` tells that section what to highlight). Links with
 // no home section have their own page (data/hub.js).
 // `spy` lists the sections that mark the item active while scrolling.
@@ -46,27 +47,25 @@ export const navigation = [
     id: 'about',
     label: 'About Us',
     accent: 'navy',
-    width: 860,
+    width: 900,
     title: 'About Us',
     description: 'Who we are, why we exist and the people behind the mission.',
     cta: { label: 'Read our story →', href: aboutHref('our-story') },
     image: 'community',
-    spy: ['mission-2030', 'why-we-exist', 'why-different', 'partners'],
+    spy: ['who-we-are', 'ecosystem'],
     groups: [
       {
-        label: 'WHO WE ARE',
         links: [
           { label: 'Our Story', icon: PiBookOpenTextDuotone, href: aboutHref('our-story') },
-          { label: 'Vision, Mission & Values', icon: PiCompassDuotone, href: aboutHref('vision') },
+          { label: 'Our Vision', icon: PiCompassDuotone, href: aboutHref('vision') },
           { label: 'Mission 2030', icon: PiTargetDuotone, href: aboutHref('mission-2030') },
         ],
       },
       {
-        label: 'OUR PEOPLE',
         links: [
-          { label: 'Leadership & Board', icon: PiUsersThreeDuotone, href: aboutHref('leadership') },
+          { label: 'Leadership & Governance', icon: PiUsersThreeDuotone, href: aboutHref('leadership') },
           { label: 'Our Partners', icon: PiHandshakeDuotone, href: aboutHref('partners') },
-          { label: 'Careers', icon: PiBriefcaseDuotone, href: aboutHref('careers') },
+          { label: 'Join Our Movement', icon: PiBriefcaseDuotone, href: aboutHref('careers') },
         ].filter((link) => link.href), // unbuilt pages with nowhere to go stay hidden
       },
     ],
@@ -78,9 +77,9 @@ export const navigation = [
     width: 1240,
     title: 'Programmes',
     description: 'One connected journey for India’s youth: Learn. Earn. Lead.',
-    cta: { label: 'See all programmes →', href: '#programmes' },
+    cta: { label: 'See all programmes →', href: '#what-we-do' },
     image: 'pathway-learn',
-    spy: ['pathway', 'programmes', 'career-to-campus', 'young-founders', 'ai-for-impact'],
+    spy: ['what-we-do'],
     groups: [
       {
         label: 'EDUCATION & UPSKILLING',
@@ -125,21 +124,21 @@ export const navigation = [
   },
   {
     id: 'labs',
-    label: 'Labs',
+    label: 'Innovation Labs',
     accent: 'orange',
     width: 760,
-    title: 'Labs',
+    title: 'Innovation Labs',
     description: 'Hands-on and virtual labs where young India learns by building.',
-    cta: { label: 'Set up a lab →', href: '#labs' },
+    cta: { label: 'Set up a lab →', href: '/programmes/skillzza-schools#labs' },
     image: 'lab-innovation',
-    spy: ['labs'],
+    spy: [],
     groups: [
       {
         label: 'OUR LABS',
         links: [
-          { label: 'AI Learning Labs', icon: PiCpuDuotone, href: '#labs', focus: 'ai-learning-labs' },
-          { label: 'Virtual Labs', icon: PiDeviceMobileDuotone, href: '#labs', focus: 'virtual-labs' },
-          { label: 'Innovation Labs', icon: PiLightbulbFilamentDuotone, href: '#labs', focus: 'innovation-labs' },
+          { label: 'AI Learning Labs', icon: PiCpuDuotone, href: '/programmes/skillzza-schools#labs' },
+          { label: 'Virtual Labs', icon: PiDeviceMobileDuotone, href: '/programmes/skillzza-schools#labs' },
+          { label: 'Innovation Labs', icon: PiLightbulbFilamentDuotone, href: '/programmes/skillzza-schools#labs' },
         ],
       },
     ],
@@ -153,14 +152,14 @@ export const navigation = [
     description: 'Up to 90% scholarship on JEE & NEET preparation for deserving students.',
     cta: { label: 'Apply now →', href: '#apply-scholarship' },
     image: 'scholar',
-    spy: ['girls-women-first'],
+    spy: [],
     groups: [
       {
         label: 'SKILLZZA SCHOLARSHIP',
         links: [
-          { label: 'About the Scholarship', icon: PiMedalDuotone, href: '#girls-women-first' },
+          { label: 'About the Scholarship', icon: PiMedalDuotone, href: '/programmes/padho-aage' },
           { label: 'Eligibility & How to Apply', icon: PiClipboardTextDuotone, href: hubPath('how-to-apply') },
-          { label: 'Scholar Stories', icon: PiQuotesDuotone, href: '#stories' },
+          { label: 'Scholar Stories', icon: PiQuotesDuotone, href: '#news' },
         ],
       },
     ],
@@ -174,13 +173,13 @@ export const navigation = [
     description: 'The lives, campuses and districts moving forward with us.',
     cta: { label: 'View impact →', href: '#impact' },
     image: 'impact-map',
-    spy: ['impact', 'stories'],
+    spy: ['impact', 'news'],
     groups: [
       {
         label: 'OUR IMPACT',
         links: [
           { label: 'Impact Dashboard', icon: PiChartLineUpDuotone, href: '#impact' },
-          { label: 'Where We Work', icon: PiMapPinDuotone, href: '#impact', focus: 'map' },
+          { label: 'Where We Work', icon: PiMapPinDuotone, href: '#impact' },
           { label: 'Community Projects', icon: PiUsersFourDuotone, href: hubPath('community-projects') },
           { label: 'Reports & Publications', icon: PiFileTextDuotone, href: hubPath('reports') },
         ],
@@ -188,7 +187,7 @@ export const navigation = [
       {
         label: 'STORIES & NEWS',
         links: [
-          { label: 'Stories of Change', icon: PiBookBookmarkDuotone, href: '#stories' },
+          { label: 'Stories of Change', icon: PiBookBookmarkDuotone, href: '#news' },
           { label: 'News & Events', icon: PiNewspaperDuotone, href: hubPath('news-and-events') },
         ],
       },
@@ -201,19 +200,19 @@ export const navigation = [
     width: 880,
     title: 'Get Involved',
     description: 'Change a life - or change a district.',
-    cta: { label: 'Partner with us →', href: '#enquire' },
+    cta: { label: 'Partner with us →', href: '/enquiry' },
     image: 'women-livelihood',
-    spy: ['get-involved', 'donate'],
+    spy: ['government', 'partner'],
     groups: [
       {
         label: 'PARTNER',
         links: [
-          { label: 'CSR Partnerships', icon: PiHandshakeDuotone, href: '#get-involved', focus: 'csr' },
-          { label: 'Government & Institutions', icon: PiBankDuotone, href: '#get-involved', focus: 'government' },
+          { label: 'CSR Partnerships', icon: PiHandshakeDuotone, href: '/enquiry', focus: 'csr' },
+          { label: 'Government & Institutions', icon: PiBankDuotone, href: '/enquiry', focus: 'government' },
           {
             label: 'Employers & Mentors',
             icon: PiIdentificationBadgeDuotone,
-            href: '#get-involved',
+            href: '/enquiry',
             focus: 'employers',
           },
         ],
@@ -221,13 +220,13 @@ export const navigation = [
       {
         label: 'JOIN',
         links: [
-          { label: 'Volunteer', icon: PiHandHeartDuotone, href: '#get-involved', focus: 'young-people' },
-          { label: 'Campus Chapters', icon: PiGraduationCapDuotone, href: '#get-involved', focus: 'young-people' },
-          { label: 'Fundraise for Us', icon: PiCoinsDuotone, href: '#donate' },
+          { label: 'Volunteer', icon: PiHandHeartDuotone, href: '/enquiry', focus: 'young-people' },
+          { label: 'Campus Chapters', icon: PiGraduationCapDuotone, href: '/enquiry', focus: 'young-people' },
+          { label: 'Fundraise for Us', icon: PiCoinsDuotone, href: '/enquiry', focus: 'donate' },
         ],
       },
     ],
   },
 ];
 
-export const contactCta = { label: 'Contact Us', href: '#enquire' };
+export const contactCta = { label: 'Contact Us', href: '/contact' };

@@ -1,47 +1,61 @@
-// The site's only forms. Every "talk to us" button opens the enquiry form (with the topic it
-// came from picked); "Apply for scholarship" opens the application. Both are emailed to ma'am.
-// Links open them with href="#enquire" or "#apply-scholarship"; data-focus picks the topic.
+// The site's forms. Contact and enquiry each have a page of their own (/contact, /enquiry): the
+// navbar's Contact Us goes to the first, every other "talk to us" button to the second, with its
+// topic picked (a link's data-focus becomes ?topic=). "Apply for scholarship" opens the
+// application in a dialog (href="#apply-scholarship"). All of them are emailed to ma'am.
 import { girlsWomen } from './content';
 
-export const FORM_HASHES = { enquire: 'enquiry', 'apply-scholarship': 'scholarship' };
+export const CONTACT_PATH = '/contact';
+export const ENQUIRY_PATH = '/enquiry';
+export const FORM_HASHES = { 'apply-scholarship': 'scholarship' };
 
-export const enquiry = {
-  eyebrow: 'Get in touch',
-  title: 'Tell us how you would like to help.',
-  intro: 'Leave your details and a line about what you have in mind. We read every message and reply by email.',
-  topicLabel: 'I am reaching out about',
-  topics: [
-    { id: 'csr', label: 'CSR partnership', accent: 'red' },
-    { id: 'government', label: 'Government or institution', accent: 'blue' },
-    { id: 'employers', label: 'Hiring, hosting or mentoring', accent: 'orange' },
-    { id: 'young-people', label: 'Volunteering or a fellowship', accent: 'violet' },
-    { id: 'donate', label: 'Donating', accent: 'gold' },
-    { id: 'report', label: 'A report or document', accent: 'navy' },
-    { id: 'careers', label: 'Working with us', accent: 'blue' },
-    { id: 'general', label: 'Something else', accent: 'navy' },
-  ],
-  // Topics some buttons pass in that share a form topic.
-  aliases: { sponsor: 'donate', lead: 'young-people' },
-  // A few topics open with their own heading.
-  headings: {
-    donate: {
-      title: 'Back a young changemaker.',
-      intro: 'Tell us how you would like to give, once or every month. We will write back with the details.',
-    },
-    careers: {
-      title: 'Work with us.',
-      intro: 'Tell us about yourself and the work you would like to do. Add a link to your CV or LinkedIn.',
-    },
+export const contact = {
+  meta: {
+    title: 'Contact Us - Skillzza Foundation',
+    description: 'Write to Skillzza Foundation, call us or visit our office in Powai, Mumbai.',
   },
+  eyebrow: 'Contact us',
+  title: 'Talk to us.',
+  intro: 'Send us a message and we will write back.',
+  details: { address: 'Office', email: 'Email', phone: 'Phone', hours: 'Hours' },
   fields: {
     name: 'Your name',
     email: 'Email',
     phone: 'Phone (optional)',
-    organisation: 'Organisation (optional)',
     message: 'Message',
-    messageHint: 'A line or two is enough.',
   },
   submit: 'Send message',
+};
+
+export const enquiry = {
+  meta: {
+    title: 'Enquiry - Skillzza Foundation',
+    description: 'Partnerships, programmes, volunteering or donations: send Skillzza Foundation an enquiry.',
+  },
+  eyebrow: 'Enquiry',
+  title: 'Make an enquiry.',
+  intro: 'Tell us what you are looking for and we will get back to you.',
+  topicLabel: 'Enquiry about',
+  topics: [
+    { id: 'csr', label: 'CSR partnership' },
+    { id: 'government', label: 'Government or institution' },
+    { id: 'employers', label: 'Hiring, hosting or mentoring' },
+    { id: 'young-people', label: 'Volunteering or a fellowship' },
+    { id: 'donate', label: 'Donating' },
+    { id: 'report', label: 'A report or document' },
+    { id: 'careers', label: 'Working with us' },
+    { id: 'general', label: 'A programme or something else' },
+  ],
+  // Topics some buttons pass in that share a form topic.
+  aliases: { sponsor: 'donate', lead: 'young-people' },
+  fields: {
+    name: 'Your name',
+    email: 'Email',
+    phone: 'Phone',
+    organisation: 'Organisation (optional)',
+    message: 'Your enquiry',
+  },
+  submit: 'Send enquiry',
+  reach: 'Prefer email or a call?',
 };
 
 export const scholarship = {
@@ -70,13 +84,9 @@ export const formStatus = {
   sentBody: (email) => `Your message is on its way. We will write back to ${email}.`,
   sentScholarship: (email) => `Your application is in. We will write to ${email} about the next step.`,
   close: 'Close',
+  again: 'Send another message',
   failed: (email) => `That did not send. Please try again, or write to us at ${email}.`,
   closeLabel: 'Close form',
-};
-
-export const newsletterStatus = {
-  done: 'You are on the list. See you in your inbox.',
-  failed: 'That did not go through. Please try again.',
 };
 
 export const topicFor = (focus) => {
@@ -84,5 +94,5 @@ export const topicFor = (focus) => {
   return enquiry.topics.some((t) => t.id === id) ? id : 'general';
 };
 
-// Opens a form from code; links use the hashes above.
+// Opens the scholarship dialog from code; links use the hash above.
 export const openForm = (form, topic) => window.dispatchEvent(new CustomEvent('skz:form', { detail: { form, topic } }));

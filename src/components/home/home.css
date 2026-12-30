@@ -1,0 +1,1827 @@
+/* ---------------------------------------------------------------------------
+   Home page (HOME-PLAN.md): hero slider, numbers strip, Who we are, Imagine band, What we do,
+   Impact + Approach, Government band, Higher education + Talent Twin, Ecosystem, News, final CTA.
+   --------------------------------------------------------------------------- */
+
+/* Spacing follows the screen's height as well as its width, so on short laptop screens (MacBook,
+   Windows at 125%) sections tighten up and still fit the window instead of looking zoomed in.
+   Kept small so one section runs straight into the next, without a big empty band between. */
+:root {
+  --home-sy: clamp(40px, min(5vw, 7svh), 72px);
+}
+
+/* ---------- 1. Hero slider ---------- */
+.hh {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: max(560px, 100svh);
+  overflow: hidden;
+  background: var(--color-navy-950);
+  color: rgb(255 255 255 / 0.86);
+  touch-action: pan-y;
+}
+@media (min-width: 768px) {
+  .hh {
+    min-height: max(520px, min(100svh, 1000px));
+  }
+}
+.hh-slides,
+.hh-slide {
+  position: absolute;
+  inset: 0;
+}
+.hh-slides {
+  z-index: -2;
+}
+.hh-slide {
+  opacity: 0;
+  transition: opacity 1.2s var(--ease-in-out-quart);
+}
+.hh-slide[data-state='prev'] {
+  z-index: 1;
+  opacity: 1;
+  transition: none;
+}
+.hh-slide[data-state='active'] {
+  z-index: 2;
+  opacity: 1;
+}
+/* Ken Burns: a slow push-in that keeps going while the next photo fades in over it. */
+.hh-slide[data-state] img {
+  animation: hh-zoom 9s ease-out forwards;
+  animation-play-state: paused;
+}
+.hh[data-running] .hh-slide[data-state] img {
+  animation-play-state: running;
+}
+@keyframes hh-zoom {
+  from {
+    scale: 1;
+  }
+  to {
+    scale: 1.08;
+  }
+}
+/* Scrim: dark at the left and bottom where the text sits, clear over the faces on the right,
+   plus a soft band at the top so the white navbar always reads. */
+.hh::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  /* phones and tablets: the text covers most of the photo, so the whole frame is dimmed */
+  background:
+    linear-gradient(180deg, rgb(6 22 56 / 0.6) 0%, rgb(6 22 56 / 0.1) 32%),
+    linear-gradient(0deg, rgb(6 22 56 / 0.92) 0%, rgb(6 22 56 / 0.55) 45%, rgb(6 22 56 / 0.3) 100%);
+  pointer-events: none;
+}
+@media (min-width: 1024px) {
+  .hh::after {
+    background:
+      linear-gradient(180deg, rgb(6 22 56 / 0.5) 0%, rgb(6 22 56 / 0) 20%),
+      linear-gradient(90deg, rgb(6 22 56 / 0.86) 0%, rgb(6 22 56 / 0.6) 38%, rgb(6 22 56 / 0) 68%),
+      linear-gradient(0deg, rgb(6 22 56 / 0.7) 0%, rgb(6 22 56 / 0) 40%);
+  }
+}
+
+.hh-inner {
+  position: relative;
+  width: 100%;
+  /* clears the navbar, plus a little air that grows with the screen's height */
+  padding-top: calc(var(--nav-offset) + clamp(0px, 5svh - 28px, 56px));
+  padding-bottom: clamp(14px, 3svh, 40px);
+}
+.hh-copy {
+  max-width: 44rem;
+}
+.hh-eyebrow {
+  margin-bottom: clamp(0.7rem, 2svh, 1.1rem);
+  font: 700 0.8125rem/1.3 var(--font-display);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+.hh-title {
+  font-size: var(--text-h1);
+  line-height: var(--text-h1--line-height);
+  letter-spacing: var(--text-h1--letter-spacing);
+  font-weight: 800;
+  color: #fff;
+  max-width: 16ch;
+}
+.hh-body {
+  margin-top: clamp(0.6rem, 1.8svh, 1.25rem);
+  max-width: 36rem;
+  font-size: var(--text-lead);
+  line-height: 1.6;
+  color: rgb(255 255 255 / 0.88);
+}
+.hh-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: clamp(1rem, 3svh, 2rem);
+}
+.hh-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: clamp(1rem, 3svh, 2.5rem);
+}
+@media (min-width: 768px) {
+  .hh-foot {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: clamp(1rem, 4.5svh, 3.5rem);
+  }
+}
+.hh-note {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  color: rgb(255 255 255 / 0.75);
+}
+.hh-note::before {
+  content: '';
+  flex: none;
+  width: 28px;
+  height: 1.5px;
+  background: currentColor;
+  opacity: 0.6;
+}
+
+/* Entrance: once the intro is done, lines rise in turn (the title words use .split-word). */
+.hh-step {
+  opacity: 0;
+  translate: 0 18px;
+  transition:
+    opacity 0.9s var(--ease-out-expo),
+    translate 1.1s var(--ease-out-expo);
+  transition-delay: calc(var(--s, 0) * 110ms + 150ms);
+}
+.hh-inner.is-in .hh-step {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* Slider controls: three lines (the active one fills over the slide's time) and pause/play. */
+.hh-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.hh-dot {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.hh-dot::before,
+.hh-dot-fill {
+  content: '';
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  top: 50%;
+  height: 3px;
+  margin-top: -1.5px;
+  border-radius: 3px;
+}
+.hh-dot::before {
+  background: rgb(255 255 255 / 0.32);
+  transition: background-color var(--dur-fast);
+}
+.hh-dot:hover::before {
+  background: rgb(255 255 255 / 0.6);
+}
+.hh-dot-fill {
+  background: #fff;
+  transform-origin: left center;
+  animation: hh-fill var(--slide-ms, 6s) linear forwards;
+  animation-play-state: paused;
+}
+.hh[data-running] .hh-dot-fill {
+  animation-play-state: running;
+}
+@keyframes hh-fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+.hh-toggle {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-left: 6px;
+  border-radius: 999px;
+  border: 1.5px solid rgb(255 255 255 / 0.4);
+  background: rgb(6 22 56 / 0.25);
+  color: #fff;
+  font-size: 15px;
+  transition:
+    border-color var(--dur-fast),
+    background-color var(--dur-fast);
+}
+.hh-toggle:hover {
+  border-color: #fff;
+  background: rgb(255 255 255 / 0.1);
+}
+
+/* ---------- Numbers strip: the last row of the hero, always inside the first screen ---------- */
+.hn-wrap {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  padding-bottom: clamp(12px, 2.4svh, 32px);
+}
+.hn {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-radius: var(--radius-panel);
+  background: #fff;
+  box-shadow: var(--shadow-float);
+  overflow: hidden;
+}
+/* Rises into place with the hero's entrance. */
+@media (prefers-reduced-motion: no-preference) {
+  .hn {
+    opacity: 0;
+    translate: 0 56px;
+    transition:
+      opacity 0.9s var(--ease-out-expo) 0.75s,
+      translate 1.2s var(--ease-out-expo) 0.75s;
+  }
+  .hn.is-in {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@media (min-width: 900px) {
+  .hn {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+.hn-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 16px;
+}
+.hn-item:nth-child(odd) {
+  border-right: 1px solid var(--color-line);
+}
+.hn-item:nth-child(-n + 2) {
+  border-bottom: 1px solid var(--color-line);
+}
+@media (min-width: 900px) {
+  .hn-item {
+    padding: clamp(12px, 2.4svh, 28px) clamp(20px, 2.4vw, 34px);
+  }
+  .hn-item:not(:last-child) {
+    border-right: 1px solid var(--color-line);
+  }
+  .hn-item:nth-child(-n + 2) {
+    border-bottom: 0;
+  }
+}
+.hn-value {
+  font: 800 clamp(1.5rem, min(1.2rem + 2.1vw, 0.4rem + 4.4svh), 2.75rem) / 1 var(--font-display);
+  letter-spacing: -0.03em;
+  color: var(--color-navy);
+}
+.hn-label {
+  font-size: clamp(0.8125rem, 0.75rem + 0.3vw, 0.9375rem);
+  line-height: 1.35;
+  color: var(--color-muted);
+}
+
+/* ---------- 2. Who we are ---------- */
+.hw {
+  padding-block: var(--home-sy);
+}
+.hw-grid {
+  display: grid;
+  gap: 40px;
+}
+@media (min-width: 1024px) {
+  .hw-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: clamp(40px, 5vw, 80px);
+    align-items: center;
+  }
+}
+/* Three prints on a 24-column grid: the first top left, the tall one on the right spanning both
+   rows, the third bottom left, pulled up so it overlaps the first. Each has a white border and a
+   slight tilt, like photos laid on a table. */
+.hw-media {
+  display: grid;
+  grid-template-columns: repeat(24, minmax(0, 1fr));
+  align-items: start;
+  padding: clamp(8px, 1.4vw, 20px) clamp(4px, 1vw, 16px) clamp(16px, 2vw, 32px);
+}
+.hw-shot-1 {
+  grid-column: 1 / 16;
+  grid-row: 1;
+  z-index: 1;
+  rotate: -3deg;
+}
+.hw-shot-2 {
+  grid-column: 13 / 25;
+  grid-row: 1 / 3;
+  z-index: 2;
+  align-self: center;
+  margin-top: clamp(40px, 6vw, 96px);
+  rotate: 2.5deg;
+}
+.hw-shot-3 {
+  grid-column: 1 / 16;
+  grid-row: 2;
+  z-index: 3;
+  margin-top: calc(-1 * clamp(34px, 5.2vw, 90px));
+  margin-left: clamp(8px, 2vw, 32px);
+  rotate: -1deg;
+}
+.hw-print {
+  padding: clamp(6px, 0.7vw, 11px);
+  border-radius: 6px;
+  background: #fff;
+  box-shadow:
+    0 1px 2px rgb(11 34 84 / 0.08),
+    0 14px 34px -10px rgb(11 34 84 / 0.3);
+}
+.hw-pic {
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--color-navy-100);
+}
+.hw-pic picture,
+.hw-pic img {
+  width: 100%;
+  height: 100%;
+}
+/* The photo opens downward from the top edge: a white cover slides off it. (A cover, not
+   clip-path on the photo itself: a fully clipped element never counts as on screen, so its
+   reveal would never start.) */
+[data-reveal='clip'] {
+  opacity: 1;
+  transform: none;
+}
+.he-photo::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  z-index: 2;
+  background: #fff;
+  transform-origin: bottom center;
+  transition: transform 1.4s var(--ease-in-out-quart);
+}
+.hw-title {
+  margin-top: 1.1rem;
+  font-size: var(--text-h2);
+  line-height: var(--text-h2--line-height);
+  letter-spacing: var(--text-h2--letter-spacing);
+  font-weight: 800;
+}
+.hw-body {
+  margin-top: clamp(0.85rem, 2.2svh, 1.25rem);
+  max-width: 38rem;
+}
+.hw-body:first-of-type {
+  font-size: var(--text-lead);
+  line-height: 1.6;
+  color: var(--color-navy);
+}
+.hw-pillars {
+  display: grid;
+  gap: clamp(14px, 2.6svh, 22px) 32px;
+  margin-top: clamp(1.5rem, 4svh, 2.5rem);
+}
+@media (min-width: 560px) {
+  .hw-pillars {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.hw-pillar {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 16px;
+}
+/* The thin rule draws across as the line arrives. */
+.hw-pillar::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 1.5px;
+  background: var(--color-line);
+}
+.hw-pillar::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 44px;
+  height: 1.5px;
+  background: var(--color-red);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.9s var(--ease-out-expo) 0.35s;
+}
+.hw-pillar.is-in::after {
+  transform: none;
+}
+.hw-pillar-label {
+  font: 800 1.0625rem/1.3 var(--font-display);
+  color: var(--color-navy);
+}
+.hw-pillar-text {
+  font-size: 0.9875rem;
+  line-height: 1.5;
+  color: var(--color-muted);
+}
+
+/* ---------- 3. Imagine. Learn. Create. ---------- */
+/* A short full-width banner. Phones: the photo on top, fading into the navy text below. Larger
+   screens: the text on the left, the photo filling the right side and fading in from the left. */
+.hi {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--color-navy-950);
+}
+.hi-media {
+  position: relative;
+  overflow: hidden;
+  /* phones: the photo's own shape, so nothing is cut */
+  aspect-ratio: var(--ratio);
+  -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 55%, transparent 100%);
+}
+@media (min-width: 768px) {
+  .hi-media {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: -1;
+    /* the right 40%, as tall as the banner (the photo loses only a sliver of wall and desk
+       above and below the children) */
+    height: 100%;
+    width: 40%;
+    aspect-ratio: auto;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 26%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 26%);
+  }
+}
+.hi-inner {
+  position: relative;
+  margin-top: -40px;
+  padding-bottom: 44px;
+}
+@media (min-width: 768px) {
+  .hi-inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: clamp(230px, min(18vw, 34svh), 320px);
+    margin-top: 0;
+    padding-block: clamp(26px, min(3.2vw, 5svh), 44px);
+  }
+  /* the text keeps to the left part of the container, clear of the photo */
+  .hi-inner > * {
+    width: min(58%, 44rem);
+  }
+}
+.hi-eyebrow {
+  color: var(--color-gold);
+}
+.hi-title {
+  margin-top: 0.7rem;
+  font-size: clamp(2rem, min(0.9rem + 2.8vw, 0.4rem + 6svh), 3.375rem);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  font-weight: 800;
+  color: #fff;
+}
+.hi-word:nth-child(2) {
+  color: var(--color-gold);
+}
+.hi-word:nth-child(3) {
+  background: var(--gradient-brand-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  /* room for descenders inside the clipped gradient */
+  padding-bottom: 0.08em;
+}
+.hi-text {
+  margin-top: clamp(0.75rem, 2svh, 1.1rem);
+  max-width: 34rem;
+  line-height: 1.55;
+  color: rgb(255 255 255 / 0.8);
+}
+.hi-lead {
+  font-family: var(--font-display);
+  font-weight: 800;
+  color: #fff;
+}
+.hi-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: clamp(1rem, 2.6svh, 1.5rem);
+}
+.hi-skills li {
+  padding: 6px 14px;
+  border: 1px solid rgb(255 255 255 / 0.22);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.06);
+  font: 700 0.85rem/1.2 var(--font-display);
+  color: #fff;
+}
+
+/* ---------- 4. What we do ---------- */
+/* A soft rounded board holding the centred heading, a row of pill tabs and one white card. */
+.wd {
+  padding-block: var(--home-sy);
+}
+.wd-board {
+  /* the heading sizes itself to the board's width (see .wd-title) */
+  container-type: inline-size;
+  padding: clamp(24px, min(3.4vw, 5svh), 48px) clamp(14px, 3vw, 40px) clamp(14px, 2.6vw, 40px);
+  border-radius: clamp(24px, 3vw, 40px);
+  background: var(--color-mist);
+}
+.wd-head {
+  display: grid;
+  justify-items: center;
+  gap: 0.7rem;
+  margin-inline: auto;
+  text-align: center;
+}
+.wd-title {
+  font-size: var(--text-h2);
+  line-height: var(--text-h2--line-height);
+  letter-spacing: var(--text-h2--letter-spacing);
+  font-weight: 800;
+  text-wrap: balance;
+}
+.wd-title-soft {
+  display: block;
+  color: var(--color-blue);
+}
+/* Two lines, always split the same way: "Creating opportunities." then "Building capabilities.
+   Transforming futures." From tablets up the second line never wraps: the type shrinks to fit
+   the board (that line is about 20.6 times as wide as the type size). On phones that would make
+   the type too small, so the first line is fitted instead and the second breaks once, after
+   "capabilities.". */
+@media (max-width: 639px) {
+  .wd-title {
+    font-size: min(var(--text-h2), 100cqi / 11.2);
+  }
+}
+@media (min-width: 640px) {
+  .wd-title {
+    font-size: min(var(--text-h2), 100cqi / 20.6);
+  }
+  .wd-title-soft {
+    white-space: nowrap;
+  }
+}
+.wd-intro {
+  max-width: 46rem;
+  line-height: 1.6;
+}
+
+/* ---------- Tabs ---------- */
+.wd-tabs {
+  position: relative;
+  display: flex;
+  gap: 10px;
+  margin: clamp(16px, min(2.4vw, 3.4svh), 30px) calc(-1 * clamp(14px, 3vw, 40px)) 0;
+  padding: 6px clamp(14px, 3vw, 40px) 12px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+.wd-tabs::-webkit-scrollbar {
+  display: none;
+}
+@media (min-width: 1280px) {
+  .wd-tabs {
+    flex-wrap: wrap;
+    justify-content: center;
+    overflow: visible;
+  }
+}
+.wd-tab {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgb(255 255 255 / 0.6);
+  font: 700 clamp(0.8rem, 0.55rem + 0.3vw, 0.84rem) / 1.2 var(--font-display);
+  color: var(--color-body);
+  scroll-snap-align: center;
+  transition:
+    border-color 0.25s ease,
+    background 0.25s ease,
+    color 0.25s ease;
+}
+.wd-tab:hover {
+  color: var(--color-navy);
+  border-color: var(--color-line);
+}
+.wd-tab[aria-selected='true'] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--color-navy);
+}
+.wd-tab-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+/* ---------- Card ---------- */
+.wd-cards {
+  display: grid;
+  margin-top: clamp(8px, 1vw, 14px);
+}
+.wd-card {
+  position: relative;
+  grid-area: 1 / 1;
+  display: grid;
+  gap: 24px;
+  align-items: center;
+  overflow: hidden;
+  padding: clamp(20px, min(3vw, 4.6svh), 44px);
+  border-radius: clamp(20px, 2.4vw, 32px);
+  background: #fff;
+  box-shadow: var(--shadow-soft);
+  visibility: hidden;
+  opacity: 0;
+  transition:
+    opacity 0.45s ease,
+    visibility 0s linear 0.45s;
+}
+.wd-card[data-active] {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 0.45s ease;
+}
+/* a band of stripes along the top-right edge, in the initiative's colour */
+.wd-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: clamp(24px, 6vw, 110px);
+  width: clamp(90px, 10vw, 140px);
+  height: 10px;
+  background: repeating-linear-gradient(-55deg, var(--accent-soft) 0 8px, transparent 8px 15px);
+}
+@media (min-width: 768px) {
+  .wd-card {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(28px, 4vw, 64px);
+  }
+}
+.wd-card-body {
+  display: grid;
+  justify-items: start;
+}
+.wd-card-title {
+  font-size: var(--text-h3);
+  line-height: var(--text-h3--line-height);
+  letter-spacing: var(--text-h3--letter-spacing);
+  font-weight: 800;
+  color: var(--color-navy);
+}
+.wd-card-text {
+  margin-top: 10px;
+  max-width: 34rem;
+  line-height: 1.65;
+}
+.wd-card-cta {
+  margin-top: clamp(18px, 3svh, 28px);
+}
+/* The photo in its own shape, no taller than the space allows, over a soft ring in the
+   initiative's colour. */
+.wd-card-media {
+  position: relative;
+  display: grid;
+  place-items: center;
+  order: -1;
+}
+@media (min-width: 768px) {
+  .wd-card-media {
+    order: 0;
+  }
+}
+.wd-card-media::before {
+  content: '';
+  position: absolute;
+  width: 78%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--accent-soft) 0 58%, transparent 70%);
+  box-shadow: 0 0 0 1px var(--accent-soft);
+}
+.wd-card-photo {
+  position: relative;
+  width: min(100%, calc(var(--photo-h, 380px) * var(--r)));
+  aspect-ratio: var(--r);
+  overflow: hidden;
+  border-radius: clamp(14px, 1.6vw, 22px);
+  background: var(--color-navy-100);
+  box-shadow: var(--shadow-lift);
+}
+.wd-card-photo {
+  --photo-h: clamp(190px, min(22vw, 36svh), 340px);
+}
+.wd-card-photo picture,
+.wd-card-photo img {
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------- 5. Our impact + Our approach ---------- */
+.im {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: var(--home-sy);
+  background:
+    radial-gradient(38% 46% at 100% 0%, rgb(30 136 229 / 0.07), transparent 70%),
+    radial-gradient(34% 40% at 0% 100%, rgb(245 124 0 / 0.07), transparent 70%), var(--color-mist);
+}
+/* Quiet background: a field of dots behind the heading that fades out, and (on .im-map) rings
+   spreading from the map, for the idea of reach. Nothing moves. */
+.im::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  width: min(54%, 720px);
+  height: min(70%, 620px);
+  background-image: radial-gradient(rgb(11 34 84 / 0.24) 1.3px, transparent 1.8px);
+  background-size: 22px 22px;
+  -webkit-mask-image: radial-gradient(closest-side at 30% 35%, #000 35%, transparent 100%);
+  mask-image: radial-gradient(closest-side at 30% 35%, #000 35%, transparent 100%);
+}
+.im-grid {
+  display: grid;
+  gap: 40px;
+  align-items: center;
+}
+@media (min-width: 1024px) {
+  .im-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(48px, 6vw, 96px);
+  }
+}
+.im-title {
+  margin-top: 1.1rem;
+  font-size: var(--text-h2);
+  line-height: var(--text-h2--line-height);
+  letter-spacing: var(--text-h2--letter-spacing);
+  font-weight: 800;
+}
+.im-body {
+  margin-top: 1.25rem;
+  max-width: 34rem;
+  font-size: var(--text-lead);
+  line-height: 1.6;
+}
+.im-states-label {
+  margin-top: clamp(1.25rem, 4svh, 2.25rem);
+  font: 700 0.8125rem/1.3 var(--font-display);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+.im-states {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 1rem;
+}
+.im-state-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid var(--color-line);
+  font: 700 0.9375rem/1.2 var(--font-display);
+  color: var(--color-navy);
+  cursor: default;
+  transition:
+    border-color var(--dur-fast),
+    background-color var(--dur-fast),
+    color var(--dur-fast);
+}
+.im-state-name::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--color-red);
+}
+.im-state-name[data-hot] {
+  background: var(--color-navy);
+  border-color: var(--color-navy);
+  color: #fff;
+}
+
+.im-map {
+  position: relative;
+  width: min(100%, 460px, 60svh);
+  max-width: 82%;
+  margin-inline: auto;
+}
+.im-map::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 50% auto auto 50%;
+  width: 150%;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  border-radius: 50%;
+  background: repeating-radial-gradient(circle, transparent 0 46px, rgb(11 34 84 / 0.07) 47px 48px);
+  -webkit-mask-image: radial-gradient(closest-side, #000 45%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 45%, transparent 100%);
+  pointer-events: none;
+}
+@media (min-width: 1024px) {
+  .im-map {
+    max-width: none;
+  }
+}
+.im-map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.im-country {
+  fill: #dfe5f1;
+  stroke: #fff;
+  stroke-width: 1.2;
+}
+.im-state {
+  fill: #dfe5f1;
+  stroke: #fff;
+  stroke-width: 1.2;
+  transition: fill 0.7s var(--ease-out-expo);
+  transition-delay: calc(var(--n, 0) * 160ms + 300ms);
+}
+.im-map.is-in .im-state {
+  fill: var(--color-navy-700);
+}
+.im-map.is-in .im-state[data-hot] {
+  fill: var(--color-red);
+  transition-delay: 0s;
+}
+.im-dot {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  transition-delay: calc(var(--n, 0) * 160ms + 600ms);
+  pointer-events: none;
+}
+.im-map.is-in .im-dot {
+  opacity: 1;
+}
+.im-dot-core {
+  fill: var(--color-gold);
+  stroke: var(--color-navy);
+  stroke-width: 1.5;
+}
+.im-dot-pulse {
+  fill: var(--color-gold);
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.im-map.is-in .im-dot-pulse {
+  animation: im-pulse 2.6s ease-out infinite;
+  animation-delay: calc(var(--n, 0) * 160ms + 900ms);
+}
+@keyframes im-pulse {
+  0% {
+    opacity: 0.55;
+    scale: 0.5;
+  }
+  100% {
+    opacity: 0;
+    scale: 2.2;
+  }
+}
+
+.im-approach {
+  display: grid;
+  gap: 32px;
+  margin-top: clamp(40px, min(5vw, 7svh), 72px);
+  padding-top: clamp(32px, min(4.5vw, 6svh), 56px);
+  border-top: 1px solid #d9dfeb;
+}
+@media (min-width: 1024px) {
+  .im-approach {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: clamp(40px, 5vw, 80px);
+  }
+}
+.im-approach-title {
+  margin-top: 1rem;
+  font-size: var(--text-h3);
+  line-height: var(--text-h3--line-height);
+  letter-spacing: var(--text-h3--letter-spacing);
+  font-weight: 800;
+}
+@media (min-width: 1024px) {
+  .im-approach-title {
+    font-size: clamp(1.75rem, 1rem + 1.4vw, 2.5rem);
+    line-height: 1.12;
+  }
+}
+.im-approach-body {
+  margin-top: 1rem;
+  max-width: 32rem;
+}
+.im-approach-head .link-arrow {
+  margin-top: 1.5rem;
+}
+/* Outlined cards in two columns (the last one spans both), each with a large icon in its own
+   colour and the point beside it. */
+.im-points {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+@media (min-width: 640px) {
+  .im-points {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .im-point:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+.im-point {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: clamp(14px, 1.6vw, 20px) clamp(16px, 1.8vw, 22px);
+  border: 1px solid #cfd7e6;
+  border-radius: 18px;
+  background: #fff;
+  font: 700 clamp(1rem, 0.94rem + 0.25vw, 1.125rem) / 1.35 var(--font-display);
+  color: var(--color-navy);
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+.im-point:hover {
+  border-color: var(--accent);
+  box-shadow: 0 10px 24px -16px rgb(11 34 84 / 0.35);
+}
+.im-point-icon {
+  flex: none;
+  width: clamp(36px, 3vw, 44px);
+  height: clamp(36px, 3vw, 44px);
+  color: var(--accent);
+}
+
+/* ---------- 6. Government partnerships ----------
+   Top row: "Scale the impact." beside the classroom photo, shown whole at its own shape
+   and bled off the right edge, its left side fading into the navy. Bottom row: "Working
+   together" and its points on a frosted panel. Phones: the photo sits on top and fades
+   down into the navy. */
+.gv {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: radial-gradient(50% 60% at 0% 100%, rgb(255 176 0 / 0.08), transparent 60%), var(--color-navy-950);
+}
+.gv-top {
+  position: relative;
+}
+.gv-bg {
+  position: relative;
+  aspect-ratio: var(--ratio);
+  mask-image: linear-gradient(#000 55%, transparent);
+}
+.gv-lead-wrap {
+  margin-top: calc(-1 * clamp(20px, 8vw, 72px));
+}
+@media (min-width: 1024px) {
+  .gv-top {
+    display: flex;
+    align-items: center;
+    min-height: clamp(340px, min(26vw, 52svh), 470px);
+  }
+  .gv-bg {
+    /* the whole photo: as tall as the row, as wide as its shape makes it */
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    max-width: 72%;
+    mask-image: linear-gradient(90deg, transparent 0%, #000 34%), linear-gradient(0deg, transparent 0%, #000 14%);
+    mask-composite: intersect;
+  }
+  .gv-lead-wrap {
+    position: relative;
+    width: 100%;
+    margin-top: 0;
+    padding-block: clamp(36px, 5svh, 56px) clamp(20px, 3svh, 32px);
+  }
+  .gv-lead {
+    max-width: min(46%, 36rem);
+  }
+}
+.gv-bottom {
+  padding-top: 32px;
+  padding-bottom: var(--home-sy);
+}
+@media (min-width: 1024px) {
+  .gv-bottom {
+    padding-top: 0;
+  }
+}
+.gv-panel {
+  display: grid;
+  gap: 28px;
+  padding: clamp(20px, 2vw, 28px) clamp(22px, 2.4vw, 34px);
+  border: 1px solid rgb(255 255 255 / 0.16);
+  border-radius: 24px;
+  background: rgb(255 255 255 / 0.04);
+}
+@media (min-width: 1024px) {
+  .gv-panel {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: clamp(40px, 5vw, 88px);
+    align-items: start;
+  }
+}
+.gv-eyebrow {
+  color: var(--color-gold);
+}
+.gv-title {
+  margin-top: 1rem;
+  font-size: clamp(2.5rem, min(1.2rem + 3.6vw, 0.5rem + 7.5svh), 4.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+  font-weight: 800;
+  color: #fff;
+}
+.gv-title-line {
+  display: block;
+}
+.gv-title-accent {
+  color: var(--color-gold);
+}
+.gv-body {
+  margin-top: clamp(0.9rem, 2.4svh, 1.5rem);
+  max-width: 30rem;
+  font-size: var(--text-lead);
+  line-height: 1.6;
+  color: rgb(255 255 255 / 0.84);
+}
+.gv-states {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: clamp(1.1rem, 3svh, 2rem);
+  color: rgb(255 255 255 / 0.4);
+}
+.gv-states span {
+  padding: 0.55rem 1.05rem;
+  border-radius: 999px;
+  border: 1.5px solid rgb(255 255 255 / 0.32);
+  font: 700 0.9375rem/1.2 var(--font-display);
+  color: #fff;
+}
+.gv-work {
+  align-self: start;
+}
+.gv-sub-title {
+  margin-top: 0.9rem;
+  font-size: var(--text-h3);
+  line-height: var(--text-h3--line-height);
+  letter-spacing: var(--text-h3--letter-spacing);
+  font-weight: 800;
+}
+.gv-sub-body {
+  margin-top: 0.8rem;
+  color: rgb(255 255 255 / 0.8);
+}
+.gv-points {
+  display: grid;
+}
+.gv-point {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding-block: clamp(10px, 1.8svh, 14px);
+  border-top: 1px solid rgb(255 255 255 / 0.14);
+}
+@media (min-width: 1024px) {
+  .gv-point {
+    padding-block: 9px;
+  }
+  .gv-sub-title {
+    font-size: clamp(1.3rem, 1rem + 0.6vw, 1.6rem);
+  }
+  .gv-sub-body {
+    margin-top: 0.6rem;
+  }
+}
+.gv-point:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+.gv-point-title {
+  font: 700 1.0625rem/1.3 var(--font-display);
+  color: #fff;
+}
+.gv-point-text {
+  font-size: 0.9625rem;
+  line-height: 1.5;
+  color: rgb(255 255 255 / 0.78);
+}
+
+/* ---------- 7. Higher education + Talent Twin ---------- */
+.he {
+  padding-block: var(--home-sy);
+  overflow-x: clip;
+}
+.he-grid {
+  display: grid;
+  gap: 48px;
+}
+@media (min-width: 1024px) {
+  .he-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: clamp(48px, 6vw, 96px);
+    align-items: center;
+  }
+}
+.he-title {
+  margin-top: 1.1rem;
+  font-size: var(--text-h2);
+  line-height: var(--text-h2--line-height);
+  letter-spacing: var(--text-h2--letter-spacing);
+  font-weight: 800;
+}
+.he-title-soft {
+  color: #717d96;
+}
+.he-body {
+  margin-top: clamp(0.85rem, 2.2svh, 1.25rem);
+  max-width: 34rem;
+  font-size: var(--text-lead);
+  line-height: 1.6;
+}
+.he-topics {
+  display: grid;
+  margin-top: clamp(1.1rem, 3svh, 1.75rem);
+  border-top: 1px solid var(--color-line);
+}
+.he-topic {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding-block: clamp(9px, 1.6svh, 12px);
+  border-bottom: 1px solid var(--color-line);
+  font: 700 1rem/1.35 var(--font-display);
+  color: var(--color-navy);
+}
+.he-topic::before {
+  content: '';
+  flex: none;
+  width: 18px;
+  height: 2px;
+  background: var(--color-violet);
+}
+.he-link {
+  margin-top: clamp(1.1rem, 3svh, 1.75rem);
+  --accent-ink: #5b32a8;
+}
+
+.he-visual {
+  position: relative;
+}
+@media (min-width: 640px) {
+  .he-visual {
+    padding-left: clamp(0px, 12vw, 160px);
+    padding-bottom: 56px;
+  }
+}
+/* Desktop: the photo fills the column at its own shape, the logo's leaves peek out behind its
+   top-right corner and the wide Talent Twin card overlaps its bottom edge. */
+@media (min-width: 1024px) {
+  .he-grid {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr);
+  }
+  .he-visual {
+    isolation: isolate;
+    padding: 0;
+  }
+}
+/* The logo's four leaves on the photo's top-right corner (desktop only). Each opens out
+   from the centre of the mark in turn when the section arrives, then sways a little. */
+.he-leaves {
+  display: none;
+}
+@media (min-width: 1024px) {
+  .he-leaves {
+    display: block;
+    position: absolute;
+    z-index: 2;
+    /* in front of the photo's top-right corner, over the sky, so all four leaves show */
+    top: calc(-1 * clamp(70px, 6.4vw, 112px));
+    right: calc(-1 * clamp(12px, 5vw - 26px, 72px));
+    width: clamp(160px, 13vw, 220px);
+    aspect-ratio: 292 / 322;
+    filter: drop-shadow(0 14px 22px rgb(11 34 84 / 0.18));
+    pointer-events: none;
+    /* the wrapper only gates the leaves: no slide of its own */
+    transform: none;
+  }
+}
+.he-leaf,
+.he-leaf img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform-origin: 50% 50%;
+}
+.he-leaf {
+  opacity: 0;
+  /* the whole mark sits turned 90deg clockwise, so the leaves fan out of the photo's corner */
+  transform: rotate(55deg) scale(0.35);
+  transition:
+    opacity 0.6s ease,
+    transform 1.3s var(--ease-out-expo);
+  transition-delay: calc(var(--i) * 160ms + 250ms);
+}
+.he-leaves.is-in .he-leaf {
+  opacity: 1;
+  transform: rotate(90deg);
+}
+.he-leaves.is-in .he-leaf img {
+  animation: he-sway calc(6s + var(--i) * 0.9s) ease-in-out calc(1.6s + var(--i) * 0.3s) infinite alternate;
+}
+@keyframes he-sway {
+  from {
+    transform: rotate(-3deg) scale(1);
+  }
+  to {
+    transform: rotate(3deg) scale(1.03);
+  }
+}
+.he-photo {
+  position: relative;
+  border-radius: var(--radius-feature);
+  overflow: hidden;
+  background: var(--color-navy-100);
+}
+/* opens from the right edge: the white cover shrinks toward the left */
+.he-photo::after {
+  transform-origin: left center;
+  transition-duration: 1.3s;
+}
+.he-photo.is-in::after {
+  transform: scaleX(0);
+}
+/* Phones: the card rides up over the photo's bottom edge. Wider: it hangs over the lower-left corner. */
+.he-card-wrap {
+  position: relative;
+  margin: -36px 14px 0;
+  perspective: 900px;
+}
+@media (min-width: 640px) {
+  .he-card-wrap {
+    position: absolute;
+    margin: 0;
+    left: 0;
+    right: auto;
+    bottom: 0;
+    width: min(330px, 52%);
+  }
+}
+/* Desktop: a wide card right under the photo, text on the left and the four features on the
+   right, so the column ends level with the text beside it. */
+@media (min-width: 1024px) {
+  .he-card-wrap {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    width: 100%;
+    margin: clamp(14px, 1.4vw, 20px) 0 0;
+  }
+  .he-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 28px;
+    padding: 24px 26px 22px;
+  }
+  .he-card > :not(.he-card-features) {
+    grid-column: 1;
+  }
+  .he-card-features {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+    align-self: center;
+    margin-top: 0;
+  }
+}
+.he-card {
+  position: relative;
+  padding: 22px 22px 20px;
+  border-radius: var(--radius-panel);
+  background: #fff;
+  box-shadow: var(--shadow-float);
+  overflow: hidden;
+}
+.he-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: var(--gradient-brand);
+}
+.he-card-kicker {
+  font: 700 0.6875rem/1.2 var(--font-display);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-red);
+}
+.he-card-title {
+  margin-top: 0.35rem;
+  font-size: 1.625rem;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+}
+.he-card-lead {
+  margin-top: 0.4rem;
+  font: 700 0.9375rem/1.35 var(--font-display);
+  color: var(--color-navy);
+}
+.he-card-body {
+  margin-top: 0.35rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--color-muted);
+}
+.he-card-features {
+  display: grid;
+  gap: 10px;
+  margin-top: 1rem;
+}
+.he-card-features li {
+  display: grid;
+  gap: 5px;
+  font: 600 0.8125rem/1.3 var(--font-display);
+  color: var(--color-navy);
+}
+.he-card-bar {
+  position: relative;
+  height: 5px;
+  border-radius: 5px;
+  background: var(--color-navy-100);
+  overflow: hidden;
+}
+.he-card-bar::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--color-violet), var(--color-blue));
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 1.4s var(--ease-out-expo);
+  transition-delay: calc(var(--i, 0) * 140ms + 500ms);
+}
+.he-card-wrap.is-in .he-card-bar::after {
+  transform: scaleX(var(--w, 0.7));
+}
+
+/* ---------- 8. Our ecosystem ---------- */
+.ec {
+  padding-block: clamp(36px, min(4.5vw, 6.5svh), 64px);
+  background: var(--color-mist);
+  border-block: 1px solid var(--color-line);
+}
+.ec-head {
+  display: grid;
+  gap: 20px;
+}
+@media (min-width: 1024px) {
+  .ec-head {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: clamp(48px, 6vw, 96px);
+    align-items: end;
+  }
+}
+.ec-title {
+  margin-top: 1rem;
+  font-size: clamp(1.75rem, 1.1rem + 2vw, 2.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+}
+.ec-side {
+  display: flex;
+  align-items: flex-end;
+  gap: 20px;
+}
+.ec-body {
+  flex: 1;
+  max-width: 34rem;
+}
+.ec-toggle {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1.5px solid rgb(11 34 84 / 0.22);
+  background: #fff;
+  color: var(--color-navy);
+  font-size: 14px;
+  transition: border-color var(--dur-fast);
+}
+.ec-toggle:hover {
+  border-color: var(--color-navy);
+}
+.ec-rows {
+  display: grid;
+  gap: 14px;
+  margin-top: clamp(28px, 4vw, 44px);
+}
+/* Two rows of partner cards drifting in opposite directions, faded at both edges. */
+.ec-strip {
+  --gap: 14px;
+  padding-block: 6px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+}
+.ec-strip.is-paused .marquee-track {
+  animation-play-state: paused;
+}
+.ec-partner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 26px 14px 14px;
+  border: 1px solid #e3e8f1;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgb(11 34 84 / 0.04);
+  white-space: nowrap;
+  transition:
+    transform 0.4s var(--ease-out-expo),
+    border-color 0.3s,
+    box-shadow 0.4s;
+}
+/* A monogram tile in the partner's brand colour (no logos until ma'am confirms which we may show). */
+.ec-partner[data-mark]::before {
+  content: attr(data-mark) / '';
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font: 800 1.125rem/1 var(--font-display);
+  letter-spacing: -0.02em;
+}
+.ec-partner:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  box-shadow: 0 12px 28px -14px rgb(11 34 84 / 0.28);
+}
+.ec-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+/* Full logos (wordmarks): the logo on top, what they bring underneath. */
+.ec-partner.has-wordmark {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  min-height: 76px;
+  padding: 14px 26px;
+}
+.ec-logo {
+  display: block;
+  width: auto;
+  height: 26px;
+  max-width: 132px;
+  object-fit: contain;
+}
+/* Symbol-only logos sit in a tile, with the name beside them. */
+.ec-symbol {
+  flex: none;
+  width: 46px;
+  height: 46px;
+  padding: 11px;
+  border-radius: 13px;
+  background: var(--color-mist);
+  object-fit: contain;
+}
+.ec-icon {
+  color: #000;
+}
+.ec-icon-cap {
+  padding: 10px;
+  background: #efe8fb;
+  color: var(--color-violet);
+}
+.ec-name {
+  font: 800 1.1875rem/1.1 var(--font-display);
+  letter-spacing: -0.02em;
+  color: var(--color-navy);
+}
+.ec-category {
+  font: 700 0.6875rem/1.2 var(--font-display);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+/* ---------- 9. News & recognition ---------- */
+.nw {
+  padding-block: var(--home-sy);
+}
+.nw-head,
+.nw-foot {
+  display: grid;
+  gap: 20px;
+}
+@media (min-width: 1024px) {
+  .nw-head,
+  .nw-foot {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: clamp(48px, 6vw, 96px);
+    align-items: end;
+  }
+}
+.nw-title {
+  margin-top: 1rem;
+  font-size: var(--text-h2);
+  line-height: var(--text-h2--line-height);
+  letter-spacing: var(--text-h2--letter-spacing);
+  font-weight: 800;
+}
+.nw-body {
+  max-width: 34rem;
+}
+.nw-ticker {
+  margin-top: clamp(24px, min(4vw, 5svh), 52px);
+  padding-block: 0;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+.nw-group {
+  --nw-h: clamp(220px, min(26vw, 35svh), 380px);
+  --ticker-gap: clamp(14px, 1.6vw, 22px);
+  display: flex;
+  align-items: flex-end;
+  gap: var(--ticker-gap);
+  padding-right: var(--ticker-gap);
+}
+.nw-item {
+  flex: none;
+  height: var(--nw-h);
+  border-radius: var(--radius-panel);
+  overflow: hidden;
+  background: var(--color-navy-100);
+}
+.nw-wide {
+  height: calc(var(--nw-h) * 0.82);
+}
+.nw-square {
+  height: calc(var(--nw-h) * 0.9);
+}
+.nw-caption {
+  aspect-ratio: 4 / 5;
+  height: calc(var(--nw-h) * 0.82);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(20px, 2.2vw, 30px);
+  background: var(--color-navy);
+  color: #fff;
+}
+.nw-caption-kicker {
+  font: 700 0.75rem/1.2 var(--font-display);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+.nw-caption-lines {
+  display: flex;
+  flex-direction: column;
+  font: 800 clamp(1.5rem, 1rem + 1.4vw, 2.25rem) / 1.05 var(--font-display);
+  letter-spacing: -0.03em;
+}
+.nw-caption-lines span:last-child {
+  color: var(--color-gold);
+}
+.nw-foot {
+  margin-top: clamp(28px, min(4vw, 5svh), 56px);
+}
+.nw-foot-title {
+  margin-top: 0.9rem;
+  font-size: var(--text-h3);
+  line-height: var(--text-h3--line-height);
+  letter-spacing: var(--text-h3--letter-spacing);
+  font-weight: 800;
+}
+.nw-foot-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 1.25rem;
+}
+.nw-arrows {
+  display: flex;
+  gap: 8px;
+}
+.nw-arrow {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  border: 1.5px solid rgb(11 34 84 / 0.22);
+  background: #fff;
+  color: var(--color-navy);
+  font-size: 16px;
+  transition:
+    border-color var(--dur-fast),
+    background-color var(--dur-fast),
+    color var(--dur-fast);
+}
+.nw-arrow:hover {
+  border-color: var(--color-navy);
+  background: var(--color-navy);
+  color: #fff;
+}
+
+/* ---------- Final call to action: a short full-width banner ----------
+   Warm cream, so it stands apart from the navy footer below. Desktop: the text sits on plain cream
+   at the left; the photo, in its own shape, fills the right side and melts into the cream at its
+   left edge, so the two read as one banner. Phones: the photo sits on top and fades into the text. */
+.ct {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #fbf3e4;
+}
+.ct-media {
+  position: relative;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 60%, transparent 100%);
+}
+@media (min-width: 768px) {
+  .ct-media {
+    position: absolute;
+    inset: 0 0 0 auto;
+    z-index: -1;
+    /* the right half of the banner, filled edge to edge */
+    width: 50%;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 26%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 26%);
+  }
+}
+.ct-inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-block: clamp(40px, min(5vw, 7svh), 64px);
+}
+/* Desktop: a short banner. The photo covers the right half; the text may run into the faded
+   edge of the photo, so the title fits on two lines and the body on two. */
+@media (min-width: 768px) {
+  .ct-inner {
+    min-height: clamp(260px, min(21vw, 42svh), 360px);
+    padding-right: 42%;
+  }
+}
+@media (max-width: 767px) {
+  .ct-inner {
+    min-height: 0;
+    margin-top: -48px;
+    padding-top: 0;
+  }
+}
+.ct-title {
+  font-size: clamp(1.75rem, min(1rem + 1.7vw, 0.4rem + 4.2svh), 2.75rem);
+  line-height: 1.12;
+  letter-spacing: var(--text-h2--letter-spacing);
+  font-weight: 800;
+  color: var(--color-navy);
+}
+.ct-body {
+  margin-top: 0.75rem;
+  max-width: 34rem;
+  font-size: var(--text-lead);
+  line-height: 1.6;
+  color: var(--color-body);
+}
+.ct-actions {
+  margin-top: 1.25rem;
+}
+
+/* ---------- Reduced motion: everything is simply there ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .he-leaf {
+    opacity: 1;
+    transform: rotate(90deg);
+    transition: none;
+  }
+  .he-leaves.is-in .he-leaf img {
+    animation: none;
+  }
+  .hh-slide,
+  .hh-step,
+  .hw-pillar::after {
+    transition: none !important;
+  }
+  .hh-slide[data-state] img {
+    animation: none;
+  }
+  /* The slider starts paused; if someone presses play, the timer still runs at its real pace. */
+  .hh .hh-dot-fill {
+    animation-duration: var(--slide-ms, 6s) !important;
+  }
+  .hh-step {
+    opacity: 1;
+    translate: none;
+  }
+  .he-photo::after {
+    display: none;
+  }
+  .hw-pillar::after {
+    transform: none;
+  }
+  .wd-card,
+  .im-state,
+  .im-dot {
+    transition: none !important;
+  }
+  .im-state {
+    fill: var(--color-navy-700);
+  }
+  .im-dot {
+    opacity: 1;
+  }
+  .im-dot-pulse {
+    animation: none !important;
+  }
+  .he-card-bar::after {
+    transition: none !important;
+  }
+  .he-card {
+    animation: none;
+  }
+  .he-card-bar::after {
+    transform: scaleX(var(--w, 0.7));
+  }
+}

@@ -1,4 +1,5 @@
-// Every visible word on the page, copied verbatim from content.txt.
+// The approved copy of the first home page (until Dec 2026). The new home reads src/data/home.js;
+// the inner pages still draw on these words, so they stay here.
 // Facts only ma'am can confirm (numbers, stories, partners, contacts) come from facts.js, which
 // shows the [bracket] placeholder, a demo value or the real value - see the note there.
 import { fact } from './facts';
@@ -372,14 +373,6 @@ export const donate = {
   secondaryCta: 'Give monthly',
 };
 
-export const newsletter = {
-  title: 'Stay close to the change',
-  body: 'Stories, impact reports and opportunities - once a month.',
-  label: 'Email address',
-  placeholder: 'you@example.com',
-  cta: 'Subscribe',
-};
-
 export const footer = {
   name: 'Skillzza Foundation',
   tagline: 'Learn. Earn. Lead.',
@@ -392,14 +385,14 @@ export const footer = {
     {
       title: 'Programmes',
       links: [
-        { label: 'Skillzza Schools', href: '#programmes', focus: 'skillzza-schools' },
-        { label: 'Padho Aage', href: '#programmes', focus: 'padho-aage' },
-        { label: 'SkillUp Bharat', href: '#programmes', focus: 'skillup-bharat' },
-        { label: 'Career-to-Campus', href: '#programmes', focus: 'career-to-campus' },
-        { label: 'Her Rise - Women in Leadership', href: '#programmes', focus: 'her-rise' },
-        { label: 'Young Founders', href: '#programmes', focus: 'young-founders' },
-        { label: 'Skillzza Labs', href: '#labs' },
-        { label: 'AI for Impact', href: '#ai-for-impact' },
+        { label: 'Skillzza Schools', href: '/programmes/skillzza-schools' },
+        { label: 'Padho Aage', href: '/programmes/padho-aage' },
+        { label: 'SkillUp Bharat', href: '/programmes/skillup-bharat' },
+        { label: 'Career-to-Campus', href: '/programmes/career-to-campus' },
+        { label: 'Her Rise - Women in Leadership', href: '/programmes/her-rise' },
+        { label: 'Young Founders', href: '/programmes/young-founders' },
+        { label: 'Skillzza Labs', href: '/programmes/skillzza-schools#labs' },
+        { label: 'AI for Impact', href: '/programmes/ai-for-good-fellowships' },
       ],
     },
     {

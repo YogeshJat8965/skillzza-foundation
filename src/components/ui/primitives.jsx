@@ -23,9 +23,9 @@ export function ArrowText({ children }) {
   );
 }
 
-export function Button({ href = '#', children, variant = 'primary', size, className = '', magnetic, sparkle, burst, ...rest }) {
+export function Button({ href = '#', children, variant = 'primary', size, className = '', sparkle, burst, ...rest }) {
   const cls = `btn btn-${variant} ${size === 'sm' ? 'btn-sm' : ''} ${className}`;
-  const extra = { 'data-magnetic': magnetic || undefined, 'data-burst': burst || undefined };
+  const extra = { 'data-burst': burst || undefined };
   const content = (
     <>
       <ArrowText>{children}</ArrowText>

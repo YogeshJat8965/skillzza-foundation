@@ -181,5 +181,5 @@ test('Programmes menu links open the built pages', async ({ page }) => {
     await expect(page.locator(`#mega-programmes a.mega-link[href="${p.path}"]`)).toHaveCount(1);
   }
   await page.goto('/programmes', { waitUntil: 'networkidle' });
-  await expect(page).toHaveURL(/\/#programmes$/);
+  await expect(page).toHaveURL(/\/#what-we-do$/);
 });

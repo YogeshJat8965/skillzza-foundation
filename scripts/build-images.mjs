@@ -10,6 +10,8 @@ const srcDir = path.join(root, 'assets-src/photos');
 const outDir = path.join(root, 'public/images');
 const manifestPath = path.join(root, 'src/data/images.generated.json');
 const WIDTHS = [480, 800, 1200, 1600];
+// Full-bleed photos ("wide": true) also get a 2400px file for large screens.
+const WIDE_WIDTHS = [...WIDTHS, 2400];
 const force = process.argv.includes('--force');
 
 const photos = JSON.parse(await fs.readFile(path.join(root, 'scripts/photos.json'), 'utf8'));
@@ -28,10 +30,7 @@ async function ensureSource({ key, pexelsId }) {
 
 // One shared grade so photos from different photographers read as a single, warm set.
 const graded = (file) =>
-  sharp(file)
-    .rotate()
-    .modulate({ saturation: 1.06, brightness: 1.01 })
-    .linear([1.03, 1, 0.96], [-1, 0, 3]);
+  sharp(file).rotate().modulate({ saturation: 1.06, brightness: 1.01 }).linear([1.03, 1, 0.96], [-1, 0, 3]);
 
 async function write(pipeline, name, srcStat) {
   const target = path.join(outDir, name);
@@ -50,7 +49,7 @@ for (const photo of photos) {
   const rotated = (meta.orientation ?? 1) >= 5;
   const width = rotated ? meta.height : meta.width;
   const height = rotated ? meta.width : meta.height;
-  const widths = WIDTHS.filter((w) => w <= width);
+  const widths = (photo.wide ? WIDE_WIDTHS : WIDTHS).filter((w) => w <= width);
 
   await Promise.all(
     widths.flatMap((w) => [
@@ -66,6 +65,7 @@ for (const photo of photos) {
     widths,
     alt: photo.alt,
     focus: photo.focus,
+    ...(photo.focusMobile && { focusMobile: photo.focusMobile }),
     lqip: `data:image/webp;base64,${lqip.toString('base64')}`,
   };
   console.log(`✓ ${photo.key} (${widths.join(', ')})`);
@@ -76,11 +76,11 @@ await fs.writeFile(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
 const credits = [
   '# Photo credits',
   '',
-  'All photographs are from [Pexels](https://www.pexels.com) and used under the [Pexels License](https://www.pexels.com/license/) (free to use and modify, no attribution required). Each link below opens the original photo and its photographer.',
+  'Photographs marked "Provided by Skillzza Foundation" were supplied by the foundation. All others are from [Pexels](https://www.pexels.com) and used under the [Pexels License](https://www.pexels.com/license/) (free to use and modify, no attribution required). Each link below opens the original photo and its photographer.',
   '',
-  '| Used as | Pexels photo |',
+  '| Used as | Source |',
   '|---|---|',
-  ...photos.map((p) => `| \`${p.key}\` | [${p.pexelsId}](${p.page}) |`),
+  ...photos.map((p) => `| \`${p.key}\` | ${p.pexelsId ? `[${p.pexelsId}](${p.page})` : p.source} |`),
   '',
   'These are stand-ins until Skillzza Foundation’s own programme photos are available - swap them by replacing entries in `scripts/photos.json` and running `npm run images`.',
   '',
