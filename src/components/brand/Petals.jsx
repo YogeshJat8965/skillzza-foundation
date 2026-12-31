@@ -18,7 +18,15 @@ export default function Petals({ className = '', petalClassName = '' }) {
     <svg className={className} viewBox="0 0 200 200" aria-hidden="true" focusable="false">
       <defs>
         {PETALS.map((p) => (
-          <linearGradient key={p.key} id={`${uid}-${p.key}`} gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="92" y2="-10">
+          <linearGradient
+            key={p.key}
+            id={`${uid}-${p.key}`}
+            gradientUnits="userSpaceOnUse"
+            x1="0"
+            y1="8"
+            x2="92"
+            y2="-10"
+          >
             <stop offset="0" stopColor={p.from} />
             <stop offset="1" stopColor={p.to} />
           </linearGradient>

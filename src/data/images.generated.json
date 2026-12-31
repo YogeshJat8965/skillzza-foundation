@@ -1,42 +1,40 @@
 {
   "home-about": {
-    "width": 2400,
-    "height": 1600,
+    "width": 1920,
+    "height": 1080,
     "widths": [
       480,
       800,
       1200,
       1600
     ],
-    "alt": "Smiling schoolchildren in uniform",
-    "focus": "50% 40%",
-    "lqip": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAAAQBQCdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdMoGvqjeBcBKWBzmd6vxmDQ9ifzeAAPulJ/Ti8YF5d1z0QT8dU+Jo3tJymm557zP4ZBirMLPrCb+Wg4LxTFWJ7NIgAZUialWdpfIHLMc0jfz41uhpgnVEkPPGmcE8PD3jk/B7gEeT88qhYKM1NNp3wnd+BvY8gq92vcwSs1eucFqpq5a5iVieJtOtvSaJis7xtA7dPn6bhXxHYV5mUY6bHjGsotVkOjYM2X2hNe78tiUHyWRQAAA="
+    "alt": "Students in a school computer lab smiling at the camera during a Skillzza session",
+    "focus": "50% 55%",
+    "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYwC7ACIKifrcgfzKaVKr/QDgAOGDHXibOGNFU23FTCBIfQ9heBihXeFq1KEvWMpFyM/qyEjDK3JrKYp4/eAE23Rr8Xq0sH/nwAlw0bC1/Md4Tyc4gaI/qJdQZq9vDeB9K+ZUD7v5s/mxyvsZ31P4OwlcIo41h7rVAqAA"
   },
   "home-about-2": {
-    "width": 2400,
-    "height": 1350,
+    "width": 1600,
+    "height": 1184,
     "widths": [
       480,
       800,
       1200,
       1600
     ],
-    "alt": "Two young children at their desks in a classroom",
+    "alt": "Schoolgirls working at computers in their school lab",
     "focus": "50% 50%",
-    "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAwBACdASoYAA0ALrV2u12jqampiYC0S2AFh27gW/NowGDhwiK3Hqfk6pgA/vG4ZnID711jl3MRAoMoAs/V/IwhABe2KJj2tw3dLohFAwICcZ0oRyXiusNz8Y1uHUhxn/87mVcucy4R602QGa6xT/zfR2wj/tGzwo0MhuqWs+2YoR/6WE9ijEtDUkrdbdJ8rCJh+iZTF7BBJx/R4D++9sokjeqpo/i/h591LfPj3dx7iYAA"
+    "lqip": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAACQBQCdASoYABIAPu1orlCppaQiqAqpMB2JYwC2yYxscDCTIytC5MD7+4QNCky0qEAghq9lgAD+5zpTmyVPn1fjAgmpm4vXldwAcrurSyxWL89GCjNPhVC1o1wnAGECZ7nvopjLy88W8rEvWjgNe5Pt/2CArILhUST699pgSuJQYIUPCPBTj+bF/GzKyWhliW3HOWMDqQjZnvzK8PX0pAddKnCWa1a2KiwpHLsNezje/6K1pgDBviw+3lCC/HGwJYdQ/s1pgAA="
   },
   "home-about-3": {
-    "width": 2400,
-    "height": 3600,
+    "width": 1000,
+    "height": 1800,
     "widths": [
       480,
-      800,
-      1200,
-      1600
+      800
     ],
-    "alt": "Children learning together in a decorated classroom",
-    "focus": "50% 50%",
-    "lqip": "data:image/webp;base64,UklGRlIBAABXRUJQVlA4IEYBAAAQBwCdASoYACQAPu1uslKppiSipWmZMB2JaACdMvbvirSYyx+ywwhXpIjhTdgJv6DeIVZDQlhnmvMUPj4qRobbwAD9TpcOKtz4DOHNrOqo7qB2IK8WpRj1kKxOcM2TdLYWEdzqyPeexkPkV8DMy0CiqhZYIqdqDbfRmR3G/nhdesf3OJze3Y0RyCQsKi2l4p6Xp9KZfFMAMoRAbvfNHEXuHA6DBzPLKSgmGz6GuK+WebbbuwgPGTZK5zDh1o8qql+tcSDC+oQBRVO+uh04a1b3ksUTF01I186kKYghLo+o2N1UM10euf+UJMI88GCXHSseqL3a9ICtkeRBqG1l8fhXxCeusr8jKWsSESqzUtzmlMPulA4EIRLDzjG5gFQujB1h/stA57wvnCAm+kC6dsYycipjEY70tenY+pw1LaFPW07ePNyAAA=="
+    "alt": "A schoolgirl smiling beside her computer in the lab",
+    "focus": "50% 40%",
+    "lqip": "data:image/webp;base64,UklGRm4BAABXRUJQVlA4IGIBAADwBwCdASoYACsAPu1ur1GppiQipWsxMB2JZgDCs76nLAAJWj3vZmAI9vn7A1aVVMB1SBbAtMkjie7U8Wez4JR23md88Dr8DgAA/vfpmlrSwMm163pQfFF/ksAJtK6N8KTwJD2pht6l8LTxYtWaChz3jKUdmniYix02Gyff2KH6S8TiPtDMblcAEexOM41RpcIEXsK/REQ9j+yHMsPYODuJyi/rc8WTo+nrBV+3TFmT5GPXTRBObdD7zuu6jVdVgrVLD9f80yh3qk6Dw7LR2SOfRR1dyMCiBJh2AFOs/j9vkgPQkOchdBsh+aVV7qzo8WGPsb3AgCWsPdsFqpvDWBIRMrXIE4Cjc4MD4Quj8Fzk4KuWyzy3oaftACqNaNlHpbs8d7Rz9FKK0F+Jqn/fZJmJTru5LJ+M6F39wcs+a59H++xdDyqpARrmzAi361ALVt9CrEUW8eMsRRn9ettIDFwAAAA="
   },
   "pathway-learn": {
     "width": 2400,
@@ -100,21 +98,8 @@
       1600
     ],
     "alt": "Schoolgirls in uniform listening closely in class",
-    "focus": "35% 50%",
+    "focus": "50% 45%",
     "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYgCdAYvqzrLiH2IZIJN6RiiMXAD9vfa9VLZ8v/6hQPTJp5KwCq/Ol1lec82X+orMJn7vxryZlHCj3bZIQf1+KsDNH4JqM0Qp2uDx5qZW/BzPSYj2a2E+vaDbNP1dQoaPqtkmbVLQjuD/aXbulCX9/D/DNWvTPDJjK/MTRQGbCT74izEQW7YdlpeK5vS+Ml1g87G1SxQM4PJI1A31eRcAAAA="
-  },
-  "home-higher-ed": {
-    "width": 2400,
-    "height": 1600,
-    "widths": [
-      480,
-      800,
-      1200,
-      1600
-    ],
-    "alt": "College students sharing a laptop and books on their campus lawn",
-    "focus": "50% 70%",
-    "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYgCdMoBugLUnZSkvcnwmhS1FiUQWQZAA/sXpO1MSTs0eQLkY9m94f9sb+SbLpoG3Fs2syUqnKJaP3K3Ke/RDs75TmXXrhmHjC2cbLKH3wnwL76cW+zX3zNhN/1q9MJvppqN++z0+iUMchbqxlczVwN6i4rM+8Ey1hIqoommn5+Rs15ByfxG5E30UgsHmlyHAMteULEe8DAFAhcV6XE2uuOWHZsiAGkAAAA=="
   },
   "home-wwd-teachers": {
     "width": 2400,
@@ -125,22 +110,204 @@
       1200,
       1600
     ],
-    "alt": "Teachers taking notes during a training workshop",
-    "focus": "62% 50%",
-    "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQAALkolEyOm5FtqyPfHbkbHAAP7v0YG+oMtLOaqX93dI8yaqhGDdfbSYPQRGHcxXXZn5pHgny7yS85pkYMVOWXQXlMCZ1q3QO2vjYIFJfrVHW2mB93RAPd2Cgg/KIbYIHhbEbT0tfDtCTftJ6WFd1Ojg29Z14yBfQYQ11bXapkDyGIfXyxFWc4ouAA=="
+    "alt": "A teacher at the blackboard in a government school classroom",
+    "focus": "50% 45%",
+    "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOgMYJdvDt54Cspc7g1FunC0joA/rXRA3lerd1RxbwOnZTnswIJFMW5+CU5d6MEZrHkwhsqATdTbLpBhuKX324SNc9I2q1q5Qy440te7cWXKpWBx4gs3gFTvBt6HUDHScG2P95DrIs7cju/p234cKwExP4hjNeaIOnm7uZXqh/Pgvm4k4sJpdj4h3fYHlplt5lDVB4LYIms0d640GNexvlgAA=="
   },
-  "home-news-2": {
-    "width": 2400,
-    "height": 1600,
+  "home-news-01": {
+    "width": 4160,
+    "height": 3120,
     "widths": [
       480,
       800,
       1200,
       1600
     ],
-    "alt": "Young people listening to a speaker at a workshop",
-    "focus": "55% 50%",
-    "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQAB8ujtEpbjR2GujapUmGkAA/u+gwgpb+aenILLAW7GFMFjZ7ERGckBkKnLMGnTHHVznp1WU/7vsgNDZJO9lLrFRZWTNUsZ1iIzoMf1q8olY3GqHV+iwd/Q0Jytz5T8RVf7Zmw/ncfu/LsgA4Hdctm7mwL8O8MaRfkHalckgzT+YNHFI60xa6V7MLWiBNS+u/hzySDAAAA=="
+    "alt": "Students and trainers at the Skillzza stall at a district education exhibition in Sarangarh-Bilaigarh, Chhattisgarh",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAABQBQCdASoYABIAPu1qrFCppaQiqAqpMB2JaACuPSGJtjejDc0mYdUtYWa+tau7OwZj1igA/sTtlh62kL6VZSiA9+r3gJJ4ENnRVz/yigT4w8dVM16igJn+NViUMd5ik16DnnYnufLct4EfliF8SCVmiP6gDj02NBQ7dzPwbhQNq2TMJ5BC3IFYpPxg3jw0frJUY90Xw9kNYbzrfo2JJ6WzbK87T48J/3RhsTce/BnR0zyQy88gOPlWbpvifDiekjbQlHmMpo6oHrBZPVQ3TQAA"
+  },
+  "home-news-02": {
+    "width": 4032,
+    "height": 3024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Students in uniform at an AI skills session in Sarangarh-Bilaigarh, Chhattisgarh",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAABwBQCdASoYABIAPu1srFEppaQiqAqpMB2JYgCdMoABqrp2xHC07MwHl44JK5ajgJ1+ragAAP62N49C/+sLhukRLrAt8Wm9KtdOPN4mW6EhhshYQVeXC3Kb9ECtEPjLUxbSHYOIaBf1G2rvy6PpiDwJfLhgn0d93LMVqF+b3wBcolMMzFJlsNeqD/w35lkQe2XhhcnnSF1IRTFMLGaFd/PiJeb9V2jK/0HlxM5GW42y+kqGpJC5UTX17uJ1EkMOXudhrViHPgBmLPRQlWpX0cvKkGXsIqNbrAAAAA=="
+  },
+  "home-news-03": {
+    "width": 3840,
+    "height": 2160,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A full classroom of students in a government school in Bilaigarh, Chhattisgarh",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADwAwCdASoYAA4APu1kqk4ppaQiMAgBMB2JQBadA3FucSU49bDfahUAAP7qkieTgx/3gvmaROVkYrwNo7eZspyPk62bvglHg7QPTUbdjHQ+kFItOME4csraCeBqFlOSZld39Btg8LYxQOjb1t/gA4a1zb34C7gibM0sQ70wCUowOkwnef1xrl92uksv/PGoAAA="
+  },
+  "home-news-04": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Students at an AI skills session in a government school in Jamchhapar, Chhattisgarh",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAAAwBQCdASoYABIAPu1usFIppiSiqAgBMB2JYwC+SdwAXcX5caBFHcr2LX6sRkLou5wiIAD8clrK/79PPIM38JLbkccNQ+F3EByVzeqxgZp3SKjRx9lQjLyKBZ1YVHKL6r4uprpnGR3120PVI6xZiVSljPjqL/eqILsFBJR+OmW8pH/bKGOsQhS2K56WJlmvPxP+zzsg+AY11DmkDII5Z+pOE+JrkIAAm0DufJbmRDMNfVGuyvSz4VYud+AAAA=="
+  },
+  "home-news-05": {
+    "width": 4160,
+    "height": 3119,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Visitors looking at student projects at the district education exhibition",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAACQBQCdASoYABIAPu1qr1CppaQiqAqpMB2JbACdMtyYAAQ20Pd37guoPqI/tPI/K58JebIFAAD+sB7W/cO387m56epka2SKUaNcbP7jeGsahsaamOCQ60FUG+RWtdneJhurwjKoDA6BcRiIAg+FZptgnXMO8oJXjrd6n/Y7O28cDiWMWALTJQsnb5HaD+DxRLBSATZ2EET0QWL46t9lGhYvyYhlqNmyRSeD+0xotCTsf3bHVTSQHJ83F6ad1qoae7ef3Lro8BGFHe8SdibFEtYBKSYpI7e8Dxa009O0gNTZcebgeCrhwxdWAAAAAA=="
+  },
+  "home-news-06": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Students seated on the floor for a session in Kudopali, Chhattisgarh",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABwBQCdASoYABIAPu1kpk4ppaMiMBgMATAdiWUAwcwPHxKOibNq0RyIY4jMrzSUCM/7k04gAPyyGRJHnZE9RrOR5Zo9b3Oolv/ROtylZAF5H4L5puUhqeeNVJu7ccxm/FwLNHxCJCBwdvvBHUV+qkOOcrIkVqpKtbjNuFMz8+N7MzNu2DHt0e2AWg8sZ2sCdEQUpa8v7n2iG7Pfh4XZxiAA"
+  },
+  "home-news-07": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Students listening at their desks in Dulampur, Chhattisgarh",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAADwBACdASoYABIAPu1ur1IppiQiqAgBMB2JYwC+SA8LGyye7bRAjD4UC9qfHUW6bAAA/pCji1VfXcCRABzb0QM309z4iQx+i471UWlvSW+Ty7trWbVZsdAltbxplQ0fz+qvj+29B6AUxVA0XxlIyhmFaS93iySQxe6N/RzquumOsuwQIChKjIDeqHI08HJ2TJnT7lDJiMBAFutwe9kF/10iBWy77hFxuK26xXjaAAA="
+  },
+  "home-news-08": {
+    "width": 4032,
+    "height": 3024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A government higher secondary school in Purgaon, Chhattisgarh",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAADQBQCdASoYABIAPu1qr1AppaSiqAqpMB2JQBOmZnEPAugzuJg/E/sk0/xkuDlJwZFOVNDVF6oAAP7qjMQBAaE2s0Ic6gVx8p5DWETnHaEJYmdAkuVsLwXgGDY9mpCKCUgOypStA0l087ayG4+hzOECwkP3wdbvCQtPvT1MxzqPxxflZ/EwI13r1jKKegsoBzPEBfIbiZDv8welptJrzxDuJfsjyyShMWBOZLkLAxlAAA=="
+  },
+  "home-news-09": {
+    "width": 4032,
+    "height": 3024,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A trainer at the board during an AI skills session in Sarangarh-Bilaigarh, Chhattisgarh",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAABwBQCdASoYABIAPu1ur1KppiQiqAgBMB2JQBYj3lDAPeKxFjOGN2MadTie4a0ShKH6PZdoAP7FFZwrC4tIkuf28VfaIGPbg1yS2ktFYPLHMCWm18dLcHcQu4qW2160cXZGC147Dnn5KWxWV1entCQFZiSz/w19+ev9dUN40/HC3DxO6tG4kea99+VbBFUXkYLIt7WcpnzwgMaKXdCYVnJbVTbiozEC44ywguzDj29lEStnBtV6OKsZbZkzF23pZIYT7v/BvVFXYbjb7HCOW6pGahI3bpNi3r21kKKEoEmJtppu8i0AAA=="
+  },
+  "home-news-10": {
+    "width": 4160,
+    "height": 3120,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Officials, trainers and students at the district education exhibition in Sarangarh-Bilaigarh",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAACQBQCdASoYABIAPu1orlCppaQiqAqpMB2JZACdMzBGAZ6Ad8xE1lPpYTNzb3rzUbEpQut0AAD+YLkfqgbn3FKwpcZzHwmyjOAzD8ZlXWSVq3ab6Ics3YuR+rYXKb2t/NQJpV1fEpryvGUJO1JuzE8jaK0pvzkAHBqlaIgCmwFUVn2wzSOKPfkNw206Qt14MeBcrf8uEUidq5RBoo5pHtNwm5In1aLSZUr6bwZS6MgHJNFG6z4ybgX1BmilYgow3u2PnxYtKMkvUJ7v0EWcKSJ3GS10P4wwAAA="
+  },
+  "home-news-11": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A trainer speaking to a classroom in Dulampur, Chhattisgarh",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAADQBQCdASoYABIAPu1sq1EppaOiqAqpMB2JYwC7ITugwgy3T66nqUvaM/OYZL7uvWrB2ZF0U3YAAMp5vmlEClfGtZqvTMlagJQ5ntXdaOf0J5gPa8TWWzY5hqC3wHho8w7szCLa/AK8OIm9v9Y9fUurs4IfxTULJL5Uft66RyUxu87bYA+nZ8uUL0gttiLJFUT2WI21gZDS76aRs43NlSJ2fwf2BNTn+as6oHnzCt/MESANSbX+VNhh/4XtjoOyBwdayxCFyjOSwAAA"
+  },
+  "home-news-12": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A trainer taking a session for students in Budeli, Chhattisgarh",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACQBQCdASoYABIAPu1qq1EppaOiqAqpMB2JZwDM0ywA2xqMlByN0QU8vyGXHi3fSySoEekoAAD8112nSaJIfmZVoaeQlDXLhlzYd4Wu5y8m3b/+B4aHkY6Hh1aQp1/9Vw0HuoXC32gagy0Zfz1uKaNKG+hPWgDuU9VLA42ImHHkwdzIo3bsM/piViy490CuBPYvF/6wSj39gAAAAAA="
+  },
+  "home-news-13": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A trainer speaking to students in Kudopali, Chhattisgarh",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADwBACdASoYABIAPu1qq1EppaOiqAqpMB2JZQDE2A2E97RcVHi57ix5+EYX9tUWr/gA/rAYS7Lh4GURGviuOAK3Em7nDLJmOpuN5iZVXjD17QSVeASvI1TPMFFap9vXNctqeX7NooYe/pRKp4lCE8E9V7zZoA+mH19fFU8RROOGc2KChoKUJhbNsDtKA7SA6mSZJpHvuEERbjUVwAA="
+  },
+  "home-news-14": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A trainer greeting students in Dulampur, Chhattisgarh",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JYwC3ud0YXcchttEmXthL2Lre8SwNkCb3gLAA/tTv93/3EIr7I/dv0k84KCYrp/PntNJ5FL5WK1ddbmVX1pMYl3zHnG4zEkf3b9HPuU5F7Yg3cW6mmcUlUQidz0pOdYxZbElP0+o0E3TtRiahJ23NUw9odq396oxnBHCCAAOmgDlxkXoHblyZ35cm8KJ4TWGJNQAcq7Fq8O/RmGltH6/AoOhKLBF5y5ZPSAAA"
+  },
+  "home-news-15": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Students watching a presentation in Dulampur, Chhattisgarh",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAADwBACdASoYABIAPu1sqlEppaOiqAqpMB2JZwC/OBDejOL4QSHe7pxlL+zTHAsPjCAA+DLQf10qubLJKcnwjl0/OU5Uq1kpIe5lnLJvXbZT2KfFVxP4hWeocu3n9hwuwMmNlE0r9M/SjfjGnsrh+gN54/t2O4QE437R6vPvtctdDttU1N8iDFoKvG3N/M3yzSNb92Qo1CSBJz1rUhGBBNSqvZdF7LAA"
   },
   "prog-founders": {
     "width": 2400,
@@ -154,19 +321,6 @@
     "alt": "Two young founders mapping out a startup idea on a whiteboard",
     "focus": "45% 55%",
     "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBWAA9LWnP5w4Q6udyeaOgD+0mRqHVbfU7C6vwIYWytLpsud3DvtN6+K/8XxIZjeS5hu511C1LY3/Apjh8olXA4dsYyR1CA2p6yGvEedDSBKBriwpVCwsV4NjLO/5aScTUsjPTfAOROe6X8XVb7iUxbnnZTMW1RKOkaaSAA="
-  },
-  "home-news-1": {
-    "width": 2400,
-    "height": 1600,
-    "widths": [
-      480,
-      800,
-      1200,
-      1600
-    ],
-    "alt": "Girls and women learning together in a colourful rural classroom",
-    "focus": "55% 55%",
-    "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdMoAvQTPoY5a8BJVSvZgA/l6iOrjscCgBlSri0snWafMPmqg0p4c7tVlYbQ8DxT254M3/1O41OV3K1DpIt5iQjb1SppXr0dmoZ5qVjfDKmHb9yjXjompaTDAC1EQ37fjOnmMMmeOg/NBQhBZ+Q2iqx6PyRh/apg8sqAIp2y4TsbfSyp70WDIxMo72EiwSgC7x5TCHpHAA"
   },
   "home-hero-2": {
     "width": 2400,
@@ -184,17 +338,17 @@
     "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZgCdAdwLhAXbLSnrIvLjBR6TmAD+h0npRJU+yfuT+1vP04xKu/FkKouer0K+52zIGiLirrPlPqWEh1027FjXONLPNMbxYNnSozfr1OWviKqlc7xFeEj2BUJzffSREfID9uSR3PHqzQjBK3QJrt9oCTrMgQt8t0WWZGskpqx5VjbU4gsdAoneL/N8/m53f93l4HjXF50n/m6RE5XIpMNZN7KA1dW/uAm/qnE/A/TSgjbZYUSQAA=="
   },
   "home-wwd-glow": {
-    "width": 2400,
-    "height": 1602,
+    "width": 2000,
+    "height": 1296,
     "widths": [
       480,
       800,
       1200,
       1600
     ],
-    "alt": "A young woman confidently presenting her ideas to a group",
-    "focus": "80% 45%",
-    "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAACQBACdASoYABAAPu1iqU2ppaQiMAgBMB2JZQDE2YwmtWdptyLaOpPEzUhjmQAA/gW9FYEBZ709myFvhbFzu75eJIE8bEEyOyBXEw+LmB/dQfvRZZ3qooxhaqa76c+fQcQOJ4m+4ZumctU2pFnDoZLRtymMSd4J3Y/oJRrQKlemYvqytea3sD2m8yGAYkOtxoUglzp+HANgAAAA"
+    "alt": "Schoolgirls in uniform at a workshop as their trainer presents to the class",
+    "focus": "50% 45%",
+    "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQACiA9zKHGoPceTmuMcd7WqKKBLvTAD+mFqNQR4zEbUbdBIUWOzwFv095vowX3XopYcsME4CYBWDqsdLWaT3e+iFV5p1C9a51tZiVcwCY9VIPgF53n6+RzKX1griThfdv7Hh3DwZTh4i233PPcSI3lU+NTSejdQQ0baRH/WuRz0fXzdRmnbXFCo6dZqWLsZoa3PSEZhj9c4Da/xChkPJZudQAA=="
   },
   "lab-ai": {
     "width": 2400,
@@ -208,19 +362,6 @@
     "alt": "Students learning in a modern lab classroom with an interactive display",
     "focus": "55% 60%",
     "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwC+SdwA9IefiO0BmYwrxJFpLwAA/rUH4zKAthLF0bsKllNo6rN+rH1cADSk4t8P5s8aBXkrIH/nplrrwGRMNw4WVYb5Pk5rMDxiF9IJqq5rxCrO/p7WssT0X2JMP7R0hTfSv0EmkJn5DBzT6J8ltL0YW1mwyONNPxRS1mpXwmzDlxrPOWcdQAA="
-  },
-  "home-news-4": {
-    "width": 2400,
-    "height": 3600,
-    "widths": [
-      480,
-      800,
-      1200,
-      1600
-    ],
-    "alt": "A young girl learning on a smartphone beside green fields",
-    "focus": "45% 42%",
-    "lqip": "data:image/webp;base64,UklGRhgBAABXRUJQVlA4IAwBAADwBgCdASoYACQAPu1oq1AppaOiqrgMATAdiWYAwOAIAFDiMbVFx2iy+9QgjXinQskFcJd/UXmjyTVQmtKsLSDAAP7trR8fbRd8lp7l6AD2DmBXDrtvKo++2CbFB3CPWRinLGErsQt0wRbpDWy4k+T/nOzhsSFK02srWbWokY+ur+8hU8P70QeySvNwtkTQglKexVs5I/YjecG+iJkQBTjq3fSKAk69t0vX7vVmeDc5N0nMFOmvsMEsO9V6hrc5woLrBrM7bbcShLfETDt1itrEihpeWvNVznd9VIY9USmduCsuqmEr23qhQJcog8MM9dkWlxHlG/f0kaDKTzELM/cfleZfqUbCYbBPoAAA"
   },
   "lab-innovation": {
     "width": 2400,
@@ -272,9 +413,9 @@
       1200,
       1600
     ],
-    "alt": "A young developer writing code at his desk",
-    "focus": "65% 45%",
-    "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwC7AYxY31fRXrligiw2zLebVAD+6yLtFx4ZSHjK1Cocnl876P1mZg+NmirMPvFrQko2x2XDsbki9Uz+30e7B5tq9WIdcMbCRZ59HtyFM5hwkTzsKghlco3jJf6qKYL3k78gkj4Qr0On7e9d7mQb2zanDj7txmT/VR/beIVApkusFFIziasS3fJISWlN7JqRRCdZVl1yXgAA"
+    "alt": "A young college student working on his laptop",
+    "focus": "55% 40%",
+    "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBYdgvFslj4msOCXzHB8HAAA/uIF8AJFCXtubvaJhqNXN1xTQ1xqLyH/1oh1mw9x6cGwRBtG775PBcC8rvbYGlKaGxU8RzSwvvp/I2r0gz0g4KvRAao6rMp92X8pQxyfOS1aWCVMMSRcGSqBOZbJHSmlbGxP8TkcMiDItzeyf0+NLEYwBcw9/gA="
   },
   "story-learn": {
     "width": 2400,
@@ -288,19 +429,6 @@
     "alt": "A young woman reading a book in a library",
     "focus": "72% 40%",
     "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOgMZoUhj+DNRc6Qe/d2N+4AAD+t4lVZdNZ6GqsxbKcKRd7yDmh3zK2yOqRAaEX9i3Xx7MGP0u0mnVviaNeTQO6J9ms5t9Xl1ck98qkjJn6Dh/jljp/ICh2uCt5jR32/fsDuQVd5Doz45lNFj1NunPTkeuJcKeE17uIYgJ/ocGpnElLKSeRQGLLkB/XXUUgE44ME7gYHaFXQ6uUXfs+0MAAAA=="
-  },
-  "home-news-3": {
-    "width": 2400,
-    "height": 1600,
-    "widths": [
-      480,
-      800,
-      1200,
-      1600
-    ],
-    "alt": "A young woman focused on her work at a computer",
-    "focus": "35% 40%",
-    "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbAC7ACPyclmz4+YqYR66zhBgAP7SVwpRh7VJtIE9hqDsNC/rxSLsjIDXwocVIuKHTv2vvU78ppHptyUb1j2nxI5vj1/Fslix2FKku49GiAXNJ7hvHEqY+N/q6XL7WzXIKKi9I8i9yk8ok+OO+KakiCXfv+04c877vyYQF2vkmeWY9IShZp0uEhue7RP+jEHUvgdeSb5h56J3VwAAAA=="
   },
   "story-lead": {
     "width": 2400,
@@ -1679,49 +1807,35 @@
       1600,
       2400
     ],
-    "alt": "Three schoolchildren in red hoodies working on a class activity together",
-    "focus": "58% 45%",
-    "focusMobile": "35% 55%",
-    "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAACwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JbACdMoEUoAY9m5ed/gv4Uxp8QVaAAP6EyCA0yEOWnrmVE2j/DaNiDfbpAL8nx+AM3R6Not75I1JTvRHxoH8+C51so9mP+lAUjvbSELYnjUbnOtN1QynKWkO69usRGUb9deqW9z3GHYYy9/abdw3DbJ220XQvRCPgfeRgB/ihAALQGJA1ldMHWRpe47Mo+uNKB6I/4cNffydgYAA="
+    "alt": "Government school children in uniform listening in their classroom",
+    "focus": "55% 50%",
+    "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JbACdAYx2ZU3xSOQkxplkAAD4tINrp6e+vfg5zdepWCteTZ3MHFoVMrOgW8FQtaQc4dgO85o+85GLWieG05perPNq7WYt0NoMaybpSCPGCFwpBFEx7ZWdv/Hc0XJaWwlu2+REw5/yuJ1P8rrW0wwej4O+9xqOCUelGP9ncd4WYGEddOoHx96eAt4rVAAA"
   },
   "home-wwd-creative": {
-    "width": 2400,
-    "height": 1600,
+    "width": 2000,
+    "height": 1232,
     "widths": [
       480,
       800,
       1200,
       1600
     ],
-    "alt": "A smiling girl with a headset learning on a laptop",
+    "alt": "Schoolgirls in uniform learning together on a laptop outside their school",
     "focus": "55% 40%",
-    "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdABZpteWRjA16+xm3CZAA/sRXX2ptdk/2ZqGdVIAF9JYoaJQX9e3/yOxkjlOwA9jJ96n+7QlSWG6IzE1QjkxOpltLDWMWmDDKHP7Lr2be59+PL0iyP8huzQLZZCUdl+XqmMwRNto/8zScufTFiHyssl311lI+62MSv9AeHe8bPNRCpCc1oL3srnmCoNIJ4yjAAAA="
+    "lqip": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAAAwBACdASoYAA8APu1iqU2ppaOiMAgBMB2JZAC7AYxscb2sta1Jf9GJd+AA/uJf+OIybU2T543x1JqiyzHlOXhqoXPh8VOBGFKozWwh9lJAVAR1k4BY6Sy1mVYVQHOwHidCxYniFlJqwjmfibMZpjL3JCT6Obo5l8ip0fu1SufA90Jp/a4SGsjemxgZs/9P/UrTH/Oj4DSiSIRig5PditCqZL5+cXYmnbJJ4+2dmDKLMZzirvbIJz1ozNhzX0lmmMWbpFrgAAA="
   },
   "home-wwd-playground": {
-    "width": 2400,
-    "height": 1839,
+    "width": 2000,
+    "height": 1141,
     "widths": [
       480,
       800,
       1200,
       1600
     ],
-    "alt": "Three young people trying out ideas together on a laptop",
-    "focus": "50% 45%",
-    "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACwBACdASoYABIAPu1mq08ppaOiKA1RMB2JQBYd5YAYk6aVZxZdV7m2tnKTjUEAAP7e6VfKQUDtaB6q77N1KTOz7qaGihzWeFTG4067Zengod7BttjhlfWKjJ1D/X9VZYOS51qbHDW/Oo4ON4FXFE94ZpieQZ7DyObWqZRlvou7jWwh4qgINwIs4NHWky8yu0yHEyubZ3VB/8je+04H95k3oxvfdL/nby3xhxmvLN9sUAAA"
-  },
-  "home-govt": {
-    "width": 2400,
-    "height": 1600,
-    "widths": [
-      480,
-      800,
-      1200,
-      1600
-    ],
-    "alt": "Smiling schoolchildren in uniform with their arms around each other",
-    "focus": "55% 30%",
-    "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdIHGJqi2J1Y6BMK73Q072xhgA/ra2BmwVkOKfENHkTAPTIE+4Kq6CsENdz/PO/hPBjfIxdjAlEzqdVBfqH5TokRcuwC/uYriOcW2CkITAcIKvjDcwbhy7UjyEBXgwbqr1eHYvRwizZ4zH+XVLbidUievt5eLmaHmOEG8h1m3tye60NgS3E5yWeK6ibxuBIIbbgsAe7cNhKZTV5P9cs13e9qr4kvMAAA=="
+    "alt": "A teacher guiding a schoolboy at a computer in the school lab as classmates work beside him",
+    "focus": "60% 45%",
+    "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBhmu4FvuKPbV57moap/dyYW/ASgAOJupckYv+JBcADRbrZ0cUNNY9M0m47LzzL7zktPLJmn22D1d1bLf5nAMEUmGguUQtRlvFZBPTRmqORgp9y8BNr7msbmZtLE7lXIAPVna0zFf7WRbwfBs7bCGoCZFjyC4fqdeJfSAskuPvIj1iuhg+I/TzT3cFBTnY38QGp/4EAAAA=="
   },
   "home-cta": {
     "width": 2400,
@@ -1736,5 +1850,44 @@
     "alt": "A group of smiling children standing together in their village",
     "focus": "50% 40%",
     "lqip": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAADQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JagC7Ef/2SARIAjMSJOboqxL5upA7IAD+quKTbApAZyIZ2XyJ4pe2cYPs8G4dYpqXGN0uJ7qYnNAyacfIW/T8FdIHoA33uQ8zJECVDBQDP0WUxxIoGb41nQxTpUHlJYNSfzG/HCw1NvlYeJvvy7zQfkT4/jx+aombvadYu+hq4Rv9oaS8Wlxd+i5eLX285WV/FFfQh/fYD/jgqxySOOdT1YFTIHiQTgpW8a9wkgA="
+  },
+  "nav-resources": {
+    "width": 2400,
+    "height": 1601,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Four schoolchildren in uniform jumping for joy on a bridge",
+    "focus": "50% 45%",
+    "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZQC2ydwLgYTT85Ftqeaaw9nz5JAA/s74KQWSh4dqPLhofUWUgJrX5tL3WufhStDqSGn6WPCQpMh94JzbSlYBU2uEkosJWB+MaV0/1EIN7IibO2M2NT7PoXS1fbVapHoq1tzxxnsPG8E5PtNvcg3CwYvQ7OoI7S2rBplQxq69OGreFJ+HMSd3REpRcAAA"
+  },
+  "nav-labs": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "Two schoolboys building a robotics project in their school lab",
+    "focus": "50% 50%",
+    "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAADwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JagCdICXqQBaHC121YzLaaBUGec7soOAA/rB90vGTyYeJ35uk+at1T/U66NbFWZ4iUVHz+6vQta3N/2YG9pnyj09bTZQJpIFmt+1wOAq9HlOUbN3gEbMy/3nRfIRzrfRm6hxOAtwYOPBAl5nBH7R5+omFTARUerd0T/4256LToVnZZECzc40N0Cnt3H5JKTfL3vKVYvaB09AA"
+  },
+  "nav-programmes": {
+    "width": 2400,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alt": "A smiling schoolgirl in uniform with her school bag in her village",
+    "focus": "50% 30%",
+    "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACsMoAltw511d6qmw1xtoAA/draj5GdxI8BfV3/NbXpR4iqgvxUV5wxgxlnJjR6CZ+sV4DCWVuENLCHsouWiYNrYh7br5awFSNn13k4LA/UQMvq0b6wy1P84azLIZH9qMNMtbj2ExvCaXPwtSzpV89ZVhJIe1tDwNnNaqELHrU3InGg+ObPtCciAAAA"
   }
 }

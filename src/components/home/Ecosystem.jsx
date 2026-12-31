@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { PiGraduationCapFill, PiPauseFill, PiPlayFill } from 'react-icons/pi';
+import { PiGraduationCapFill } from 'react-icons/pi';
 import { SiElevenlabs } from 'react-icons/si';
 import { ecosystem } from '../../data/home';
 import { prefersReducedMotion } from '../../lib/motion';
@@ -7,7 +7,7 @@ import Marquee from '../ui/Marquee';
 import { Eyebrow } from '../ui/primitives';
 
 // Partners as small cards on two slow rows drifting in opposite directions; each row stops on
-// hover and one button pauses both (WCAG 2.2.2). Each card shows the partner's own logo (files in
+// hover. Each card shows the partner's own logo (files in
 // public/logos, from the brands' official artwork) with what they bring underneath; a symbol-only
 // logo gets the name beside it. The university network has no single logo, so it gets a cap.
 const LOGOS = {
@@ -53,7 +53,8 @@ function Partner({ partner, accent }) {
 }
 
 export default function Ecosystem() {
-  const [paused, setPaused] = useState(prefersReducedMotion);
+  // reduced motion keeps the strips still; hovering one also stops it
+  const [paused] = useState(prefersReducedMotion);
 
   return (
     <section id={ecosystem.id} className="ec" aria-labelledby="ecosystem-title">
@@ -68,14 +69,6 @@ export default function Ecosystem() {
           <p className="ec-body" data-reveal style={{ '--i': 1 }}>
             {ecosystem.body}
           </p>
-          <button
-            type="button"
-            className="ec-toggle"
-            aria-label={paused ? 'Play the partner strip' : 'Pause the partner strip'}
-            onClick={() => setPaused((p) => !p)}
-          >
-            {paused ? <PiPlayFill aria-hidden="true" /> : <PiPauseFill aria-hidden="true" />}
-          </button>
         </div>
       </div>
 

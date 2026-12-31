@@ -37,7 +37,8 @@ export function startScroll() {
 export function scrollToId(id, { focus } = {}) {
   const el = document.getElementById(id);
   if (!el) return;
-  const offset = id === 'top' ? 0 : -parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-offset'));
+  const offset =
+    id === 'top' ? 0 : -parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-offset'));
   const done = () => {
     if (el.hasAttribute('tabindex')) el.focus({ preventScroll: true });
     window.dispatchEvent(new CustomEvent('skz:focus', { detail: { section: id, focus, arrived: true } }));

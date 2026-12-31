@@ -1,18 +1,11 @@
 import { higherEd } from '../../data/home';
-import { photoRatio } from '../../lib/photoRatio';
-import Photo from '../ui/Photo';
-import leafRed from '../../assets/brand/leaf-red.webp';
-import leafBlue from '../../assets/brand/leaf-blue.webp';
-import leafViolet from '../../assets/brand/leaf-violet.webp';
-import leafOrange from '../../assets/brand/leaf-orange.webp';
+import HeVideo from './HeVideo';
 import { ArrowLink, Eyebrow, SplitWords } from '../ui/primitives';
 
 // Bars on the Talent Twin card are decoration only (no numbers, no made-up results).
 const BARS = [0.82, 0.64, 0.74, 0.56];
-// The four leaves of the Skillzza logo, in the order they open.
-const LEAVES = [leafRed, leafBlue, leafViolet, leafOrange];
 
-// Campus photo with the Talent Twin card under it (over its bottom edge on phones), beside the
+// Campus video with the Talent Twin card under it (over its bottom edge on phones), beside the
 // higher-education story and its five bootcamp topics.
 export default function HigherEd() {
   const { talentTwin: tt } = higherEd;
@@ -44,16 +37,8 @@ export default function HigherEd() {
         </div>
 
         <div className="he-visual">
-          {/* the logo's leaves open one by one on the photo's corner, then sway gently */}
-          <div className="he-leaves" data-reveal="fade" aria-hidden="true">
-            {LEAVES.map((src, i) => (
-              <span key={src} className="he-leaf" style={{ '--i': i }}>
-                <img src={src} alt="" width="292" height="322" />
-              </span>
-            ))}
-          </div>
-          <figure className="he-photo" data-reveal="clip" style={{ aspectRatio: photoRatio(higherEd.photo) }}>
-            <Photo id={higherEd.photo} sizes="(min-width: 1024px) 44vw, 100vw" />
+          <figure className="he-photo" data-reveal="clip">
+            <HeVideo src={higherEd.video.src} poster={higherEd.video.poster} ratio="16 / 9" />
           </figure>
 
           <div className="he-card-wrap" data-reveal style={{ '--i': 2 }}>

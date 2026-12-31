@@ -55,7 +55,7 @@ function MenuSubNav({ menu, current }) {
 export default function HubPage({ id, meta, hero, actions, visual, closing, next, children }) {
   usePage(meta);
   const page = hubPages.find((p) => p.id === id);
-  const menu = navigation.find((m) => m.id === page.menu);
+  const menu = navigation.find((m) => m.id === (page.nav ?? page.menu));
   const { hash, state } = useLocation();
 
   // Opened at a section (e.g. a footer link to /impact/reports#transparency): go straight to it.
@@ -79,7 +79,7 @@ export default function HubPage({ id, meta, hero, actions, visual, closing, next
       </PageHero>
 
       <div className={`hub-page accent-${page.accent}`}>
-        <MenuSubNav menu={page.menu} current={page.path} />
+        <MenuSubNav menu={page.nav ?? page.menu} current={page.path} />
         {children}
         {closing && <PartnerBand {...closing} />}
         <NextPage next={next ?? nextHubPage(id)} />

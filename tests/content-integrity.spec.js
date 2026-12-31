@@ -75,7 +75,16 @@ test('every navigation menu shows its screenshot text verbatim', async ({ page }
     await page.getByRole('button', { name: item.label, exact: true }).click();
     const panel = page.locator(`#mega-${item.id}`);
     await expect(panel).toBeVisible();
-    const text = normalise(await panel.innerText());
+    let text = normalise(await panel.innerText());
+    // "tabs" menus show one group's links at a time: hover each option and collect them all
+    if (item.tabs) {
+      const tabs = panel.locator('.mega-tab');
+      for (let t = 0; t < (await tabs.count()); t++) {
+        await tabs.nth(t).hover();
+        await expect(panel.locator(`#mega-${item.id}-${t}`)).toBeVisible();
+        text += ` ${normalise(await panel.innerText())}`;
+      }
+    }
     const expected = [
       item.title,
       item.description,

@@ -4,6 +4,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { contact, enquiry, formStatus, scholarship } from '../src/data/forms.js';
+import { navigation } from '../src/data/navigation.js';
 
 const open = async (page, path = '/', viewport = { width: 1440, height: 900 }) => {
   await page.setViewportSize(viewport);
@@ -39,10 +40,12 @@ test('Contact Us goes to the contact page, whose form sends', async ({ page }) =
 
 test('each Get Involved menu link opens the enquiry page on its own topic', async ({ page }) => {
   await open(page);
-  for (const id of ['csr', 'government', 'employers', 'young-people', 'donate']) {
-    await click(page, `a.mega-link[data-focus="${id}"]`);
-    await expect(page).toHaveURL(new RegExp(`/enquiry\\?topic=${id}$`));
-    await expect(page.getByLabel(enquiry.topicLabel)).toHaveValue(id);
+  const links = navigation.find((m) => m.id === 'get-involved').groups.flatMap((g) => g.links);
+  for (const link of links) {
+    await click(page, `#mega-get-involved a.mega-link[data-focus="${link.focus}"]`);
+    const topic = enquiry.aliases[link.focus] ?? link.focus; // e.g. "sponsor" lands on Donating
+    await expect(page).toHaveURL(new RegExp(`/enquiry\\?topic=${topic}$`));
+    await expect(page.getByLabel(enquiry.topicLabel)).toHaveValue(topic);
   }
 
   const form = page.locator('form.cf-form');

@@ -24,7 +24,15 @@ export const hubPages = [
   },
   { id: 'community-projects', menu: 'impact', label: 'Community Projects', accent: 'gold', image: 'cp-hero' },
   { id: 'reports', menu: 'impact', label: 'Reports & Publications', accent: 'navy' },
-  { id: 'news-and-events', menu: 'impact', label: 'News & Events', accent: 'red', image: 'news-hero' },
+  // lives under Impact in the URL, but its sub-nav and crumbs follow the Resources menu (Events)
+  {
+    id: 'news-and-events',
+    menu: 'impact',
+    nav: 'resources',
+    label: 'News & Events',
+    accent: 'red',
+    image: 'news-hero',
+  },
 ].map((page) => ({ ...page, path: `/${page.menu}/${page.id}` }));
 
 export const hubPath = (id) => hubPages.find((p) => p.id === id).path;

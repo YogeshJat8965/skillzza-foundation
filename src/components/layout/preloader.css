@@ -6,9 +6,7 @@
 .pl-bg {
   position: absolute;
   inset: 0;
-  background:
-    radial-gradient(50% 40% at 50% 50%, rgb(255 176 0 / 0.08), transparent 70%),
-    #fff;
+  background: radial-gradient(50% 40% at 50% 50%, rgb(255 176 0 / 0.08), transparent 70%), #fff;
 }
 .pl-center {
   position: absolute;

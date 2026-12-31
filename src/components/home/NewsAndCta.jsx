@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { PiArrowLeftBold, PiArrowRightBold } from 'react-icons/pi';
 import { cta, news } from '../../data/home';
 import { useTicker } from '../../hooks/useTicker';
@@ -5,36 +6,60 @@ import { prefersReducedMotion } from '../../lib/motion';
 import { photoRatio } from '../../lib/photoRatio';
 import Photo from '../ui/Photo';
 import { ArrowLink, Button, Eyebrow, SplitWords } from '../ui/primitives';
+import images from '../../data/images.generated.json';
+import NewsLightbox from './NewsLightbox';
 
-// Photo heights vary along the strip, so it reads as a gallery rather than a row of identical
-// cards; each photo keeps its own shape, so none is cropped.
-const SIZES = ['tall', 'wide', 'square', 'wide'];
+// Every photo gets the same 4:3 frame. Most are 4:3, so they fill it exactly; one of another
+// shape is shown whole inside it, over a blurred copy of itself, so nothing is ever cropped.
+const CAPTION_AFTER = 7;
+const isFrameShape = (id) => Math.abs(images[id].width / images[id].height - 4 / 3) < 0.02;
 
-function Strip({ copy }) {
+function NewsPhoto({ id, i, copy, onOpen }) {
+  const fits = isFrameShape(id);
   return (
-    <div className="nw-group" aria-hidden={copy || undefined}>
-      {news.photos.map((id, i) => (
-        <figure key={id} className={`nw-item nw-${SIZES[i]}`} style={{ aspectRatio: photoRatio(id) }}>
-          <Photo id={id} sizes="(min-width: 768px) 480px, 70vw" alt={copy ? '' : undefined} />
-        </figure>
-      ))}
-      <div className="nw-item nw-caption">
-        <p className="nw-caption-kicker">{news.caption.kicker}</p>
-        <p className="nw-caption-lines">
-          {news.caption.lines.map((line) => (
-            <span key={line}>{line}</span>
-          ))}
-        </p>
-      </div>
+    <button
+      type="button"
+      className={`nw-item nw-photo${fits ? '' : ' nw-photo-fit'}`}
+      onClick={() => onOpen(i)}
+      tabIndex={copy ? -1 : undefined}
+      aria-label={copy ? undefined : `Open photo ${i + 1} of ${news.photos.length}`}
+    >
+      {!fits && <Photo id={id} sizes="200px" alt="" className="nw-photo-blur" />}
+      <Photo id={id} sizes="(min-width: 768px) 520px, 80vw" alt={copy ? '' : undefined} />
+    </button>
+  );
+}
+
+function Caption() {
+  return (
+    <div className="nw-item nw-caption">
+      <p className="nw-caption-kicker">{news.caption.kicker}</p>
+      <p className="nw-caption-lines">
+        {news.caption.lines.map((line) => (
+          <span key={line}>{line}</span>
+        ))}
+      </p>
     </div>
   );
 }
 
-// "News & recognition": a gallery strip that drifts on its own and can be dragged or stepped
-// with the arrows, then the closing call to action over a full-bleed photo that zooms out.
+function Strip({ copy, onOpen }) {
+  return (
+    <div className="nw-group" aria-hidden={copy || undefined}>
+      {news.photos.map((id, i) => [
+        i === CAPTION_AFTER && <Caption key="caption" />,
+        <NewsPhoto key={id} id={id} i={i} copy={copy} onOpen={onOpen} />,
+      ])}
+    </div>
+  );
+}
+
+// "News & recognition": a strip of field photos that drifts right to left on its own, can be
+// dragged or stepped with the arrows, and opens any photo full screen on a click, then the closing call to action over a full-bleed photo that zooms out.
 export default function NewsAndCta() {
   const { viewportRef, trackRef, nudge } = useTicker({ speed: 38, still: prefersReducedMotion() });
   const n = news.inTheNews;
+  const [shown, setShown] = useState(null);
 
   return (
     <>
@@ -53,8 +78,8 @@ export default function NewsAndCta() {
 
         <div ref={viewportRef} className="ticker nw-ticker" role="region" aria-label={news.eyebrow}>
           <div ref={trackRef} className="ticker-track">
-            <Strip />
-            <Strip copy />
+            <Strip onOpen={setShown} />
+            <Strip copy onOpen={setShown} />
           </div>
         </div>
 
@@ -82,6 +107,7 @@ export default function NewsAndCta() {
             </div>
           </div>
         </div>
+        <NewsLightbox photos={news.photos} index={shown} onChange={setShown} onClose={() => setShown(null)} />
       </section>
 
       <section id={cta.id} className="ct" aria-labelledby="cta-title">

@@ -23,7 +23,7 @@ export const aboutPages = [
   },
   {
     id: 'mission-2030',
-    label: 'Mission 2030',
+    label: 'Our Mission 2030',
     path: '/about/mission-2030',
     accent: 'gold',
     image: 'm30-hero',
@@ -32,7 +32,7 @@ export const aboutPages = [
   },
   {
     id: 'leadership',
-    label: 'Leadership & Governance',
+    label: 'Leadership',
     path: '/about/leadership',
     accent: 'navy',
     image: null, // no team photos yet: the next-page card shows the logo's petals instead
@@ -41,7 +41,7 @@ export const aboutPages = [
   },
   {
     id: 'partners',
-    label: 'Our Partners',
+    label: 'Partners',
     path: '/about/partners',
     accent: 'orange',
     image: 'partners-hero',
@@ -50,7 +50,7 @@ export const aboutPages = [
   },
   {
     id: 'careers',
-    label: 'Join Our Movement',
+    label: 'Join the Movement',
     path: '/about/careers',
     accent: 'violet',
     image: 'careers-hero',

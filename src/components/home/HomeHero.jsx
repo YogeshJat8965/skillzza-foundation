@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'react';
-import { PiPauseFill, PiPlayFill } from 'react-icons/pi';
 import { hero, numbers } from '../../data/home';
 import { prefersReducedMotion } from '../../lib/motion';
 import { onReady } from '../../lib/ready';
@@ -12,13 +11,14 @@ const SLIDE_MS = 6000;
 // Full-screen hero: three photos crossfade behind fixed text. The active dot's fill line is the
 // timer (its CSS animation ends → next slide), so pausing the animation pauses the slider.
 // Pauses while the text or controls are hovered or focused, the tab is hidden or the hero is off
-// screen. With reduced motion it starts paused; the button always lets people stop or restart it.
+// screen. With reduced motion it stays paused.
 // The numbers strip sits inside the hero, so photo, text and numbers fit one screen on any laptop.
 export default function HomeHero() {
   const { slides } = hero;
   const [index, setIndex] = useState(0);
   const [prev, setPrev] = useState(null);
-  const [userPaused, setUserPaused] = useState(prefersReducedMotion);
+  // with reduced motion the slider stays on its first photo (no pause button, at the client's request)
+  const [userPaused] = useState(prefersReducedMotion);
   const [held, setHeld] = useState(false);
   const [onScreen, setOnScreen] = useState(true);
   const [pageVisible, setPageVisible] = useState(true);
@@ -132,14 +132,6 @@ export default function HomeHero() {
                 )}
               </button>
             ))}
-            <button
-              type="button"
-              className="hh-toggle"
-              aria-label={userPaused ? 'Play the photo slider' : 'Pause the photo slider'}
-              onClick={() => setUserPaused((p) => !p)}
-            >
-              {userPaused ? <PiPlayFill aria-hidden="true" /> : <PiPauseFill aria-hidden="true" />}
-            </button>
           </div>
         </div>
       </div>

@@ -193,11 +193,11 @@ export default function Navbar() {
                 id="nav-logo"
                 className="logo-light"
                 {...logoFull}
-                sizes="170px"
+                sizes="190px"
                 alt="Skillzza Foundation"
                 fetchPriority="high"
               />
-              <img className="logo-dark" {...logoFullDark} sizes="170px" alt="" />
+              <img className="logo-dark" {...logoFullDark} sizes="190px" alt="" />
             </a>
 
             <div className="nav-list-wrap" onMouseLeave={() => setHover(null)}>

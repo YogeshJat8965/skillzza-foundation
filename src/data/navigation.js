@@ -1,9 +1,10 @@
 import {
-  PiBankDuotone,
   PiBookBookmarkDuotone,
   PiBookOpenTextDuotone,
   PiBrainDuotone,
   PiBriefcaseDuotone,
+  PiBuildingsDuotone,
+  PiCalendarDotsDuotone,
   PiCertificateDuotone,
   PiChalkboardTeacherDuotone,
   PiChartLineUpDuotone,
@@ -12,24 +13,25 @@ import {
   PiCompassDuotone,
   PiCpuDuotone,
   PiDeviceMobileDuotone,
+  PiEnvelopeSimpleDuotone,
   PiFileTextDuotone,
   PiFlowerLotusDuotone,
   PiGlobeHemisphereEastDuotone,
   PiGraduationCapDuotone,
+  PiHandCoinsDuotone,
   PiHandHeartDuotone,
   PiHandshakeDuotone,
+  PiHeartDuotone,
   PiHeartbeatDuotone,
-  PiIdentificationBadgeDuotone,
+  PiImagesDuotone,
   PiLightbulbFilamentDuotone,
-  PiMapPinDuotone,
   PiMedalDuotone,
-  PiNewspaperDuotone,
   PiPlantDuotone,
-  PiQuotesDuotone,
   PiRocketLaunchDuotone,
   PiSparkleDuotone,
   PiStudentDuotone,
   PiTargetDuotone,
+  PiTrophyDuotone,
   PiUsersFourDuotone,
   PiUsersThreeDuotone,
 } from 'react-icons/pi';
@@ -37,10 +39,10 @@ import { aboutHref } from './about/pages';
 import { hubPath } from './hub';
 import { programmeLink } from './programmes';
 
-// Menu text is verbatim from the navigation screenshots, with the client's later renames
-// (Innovation Labs, Our Vision, Leadership & Governance, Join Our Movement; About Us has no group headings). `href` is an inner page once it is
-// built (see data/about/pages.js), otherwise the landing-page section that covers the link (`focus` tells that section what to highlight). Links with
-// no home section have their own page (data/hub.js).
+// Menu labels follow the client's navbar sheet (31 Dec 2026). `href` is an inner page once it is
+// built (see data/about/pages.js), otherwise the landing-page section that covers the link (`focus`
+// tells that section what to highlight). Links with no home section have their own page (data/hub.js).
+// `tabs` menus show their groups as options; hovering one opens its links.
 // `spy` lists the sections that mark the item active while scrolling.
 export const navigation = [
   {
@@ -58,14 +60,14 @@ export const navigation = [
         links: [
           { label: 'Our Story', icon: PiBookOpenTextDuotone, href: aboutHref('our-story') },
           { label: 'Our Vision', icon: PiCompassDuotone, href: aboutHref('vision') },
-          { label: 'Mission 2030', icon: PiTargetDuotone, href: aboutHref('mission-2030') },
+          { label: 'Our Mission 2030', icon: PiTargetDuotone, href: aboutHref('mission-2030') },
         ],
       },
       {
         links: [
-          { label: 'Leadership & Governance', icon: PiUsersThreeDuotone, href: aboutHref('leadership') },
-          { label: 'Our Partners', icon: PiHandshakeDuotone, href: aboutHref('partners') },
-          { label: 'Join Our Movement', icon: PiBriefcaseDuotone, href: aboutHref('careers') },
+          { label: 'Leadership', icon: PiUsersThreeDuotone, href: aboutHref('leadership') },
+          { label: 'Partners', icon: PiHandshakeDuotone, href: aboutHref('partners') },
+          { label: 'Join the Movement', icon: PiBriefcaseDuotone, href: aboutHref('careers') },
         ].filter((link) => link.href), // unbuilt pages with nowhere to go stay hidden
       },
     ],
@@ -74,16 +76,19 @@ export const navigation = [
     id: 'programmes',
     label: 'Programmes',
     accent: 'blue',
-    width: 1240,
+    width: 940,
     title: 'Programmes',
     description: 'One connected journey for India’s youth: Learn. Earn. Lead.',
     cta: { label: 'See all programmes →', href: '#what-we-do' },
-    image: 'pathway-learn',
+    image: 'nav-programmes',
     spy: ['what-we-do'],
+    // four options; hovering (or focusing) one shows its programmes beside it
+    tabs: true,
     groups: [
       {
-        label: 'EDUCATION & UPSKILLING',
+        label: 'Upskilling Bharat',
         accent: 'blue',
+        icon: PiCertificateDuotone,
         links: [
           { label: 'Skillzza Schools', icon: PiChalkboardTeacherDuotone, ...programmeLink('skillzza-schools') },
           { label: 'Padho Aage - Girl Education', icon: PiStudentDuotone, ...programmeLink('padho-aage') },
@@ -91,24 +96,27 @@ export const navigation = [
         ],
       },
       {
-        label: 'EMPLOYABILITY & CAREERS',
+        label: 'Employability & Career',
         accent: 'orange',
+        icon: PiBriefcaseDuotone,
         links: [
           { label: 'Career-to-Campus', icon: PiGraduationCapDuotone, ...programmeLink('career-to-campus') },
           { label: 'Her Rise - Women in Leadership', icon: PiFlowerLotusDuotone, ...programmeLink('her-rise') },
         ],
       },
       {
-        label: 'ENTREPRENEURSHIP & INNOVATION',
+        label: 'Entrepreneurship & Innovation',
         accent: 'red',
+        icon: PiRocketLaunchDuotone,
         links: [
           { label: 'Young Founders', icon: PiRocketLaunchDuotone, ...programmeLink('young-founders') },
           { label: 'Changemaker Fellowship', icon: PiSparkleDuotone, ...programmeLink('changemaker-fellowship') },
         ],
       },
       {
-        label: 'AI FOR IMPACT',
+        label: 'AI for Impact',
         accent: 'navy',
+        icon: PiBrainDuotone,
         links: [
           {
             label: 'AI for Sustainable Development',
@@ -124,42 +132,39 @@ export const navigation = [
   },
   {
     id: 'labs',
-    label: 'Innovation Labs',
+    label: 'Innovation Lab',
     accent: 'orange',
     width: 760,
-    title: 'Innovation Labs',
+    title: 'Innovation Lab',
     description: 'Hands-on and virtual labs where young India learns by building.',
     cta: { label: 'Set up a lab →', href: '/programmes/skillzza-schools#labs' },
-    image: 'lab-innovation',
+    image: 'nav-labs',
     spy: [],
     groups: [
       {
-        label: 'OUR LABS',
         links: [
-          { label: 'AI Learning Labs', icon: PiCpuDuotone, href: '/programmes/skillzza-schools#labs' },
+          { label: 'AI Learning', icon: PiCpuDuotone, href: '/programmes/skillzza-schools#labs' },
           { label: 'Virtual Labs', icon: PiDeviceMobileDuotone, href: '/programmes/skillzza-schools#labs' },
-          { label: 'Innovation Labs', icon: PiLightbulbFilamentDuotone, href: '/programmes/skillzza-schools#labs' },
+          { label: 'Innovation Hub', icon: PiLightbulbFilamentDuotone, href: '/programmes/skillzza-schools#labs' },
         ],
       },
     ],
   },
   {
     id: 'scholarships',
-    label: 'Scholarships',
+    label: 'Scholarship',
     accent: 'violet',
-    width: 780,
-    title: 'Scholarships',
+    width: 760,
+    title: 'Scholarship',
     description: 'Up to 90% scholarship on JEE & NEET preparation for deserving students.',
     cta: { label: 'Apply now →', href: '#apply-scholarship' },
     image: 'scholar',
     spy: [],
     groups: [
       {
-        label: 'SKILLZZA SCHOLARSHIP',
         links: [
           { label: 'About the Scholarship', icon: PiMedalDuotone, href: '/programmes/padho-aage' },
-          { label: 'Eligibility & How to Apply', icon: PiClipboardTextDuotone, href: hubPath('how-to-apply') },
-          { label: 'Scholar Stories', icon: PiQuotesDuotone, href: '#news' },
+          { label: 'Eligibility & Apply', icon: PiClipboardTextDuotone, href: hubPath('how-to-apply') },
         ],
       },
     ],
@@ -168,7 +173,7 @@ export const navigation = [
     id: 'impact',
     label: 'Impact',
     accent: 'gold',
-    width: 880,
+    width: 780,
     title: 'Impact',
     description: 'The lives, campuses and districts moving forward with us.',
     cta: { label: 'View impact →', href: '#impact' },
@@ -176,19 +181,11 @@ export const navigation = [
     spy: ['impact', 'news'],
     groups: [
       {
-        label: 'OUR IMPACT',
         links: [
-          { label: 'Impact Dashboard', icon: PiChartLineUpDuotone, href: '#impact' },
-          { label: 'Where We Work', icon: PiMapPinDuotone, href: '#impact' },
+          { label: 'Dashboard', icon: PiChartLineUpDuotone, href: '#impact' },
           { label: 'Community Projects', icon: PiUsersFourDuotone, href: hubPath('community-projects') },
-          { label: 'Reports & Publications', icon: PiFileTextDuotone, href: hubPath('reports') },
-        ],
-      },
-      {
-        label: 'STORIES & NEWS',
-        links: [
+          { label: 'Reports and Publications', icon: PiFileTextDuotone, href: hubPath('reports') },
           { label: 'Stories of Change', icon: PiBookBookmarkDuotone, href: '#news' },
-          { label: 'News & Events', icon: PiNewspaperDuotone, href: hubPath('news-and-events') },
         ],
       },
     ],
@@ -205,24 +202,38 @@ export const navigation = [
     spy: ['government', 'partner'],
     groups: [
       {
-        label: 'PARTNER',
         links: [
-          { label: 'CSR Partnerships', icon: PiHandshakeDuotone, href: '/enquiry', focus: 'csr' },
-          { label: 'Government & Institutions', icon: PiBankDuotone, href: '/enquiry', focus: 'government' },
-          {
-            label: 'Employers & Mentors',
-            icon: PiIdentificationBadgeDuotone,
-            href: '/enquiry',
-            focus: 'employers',
-          },
+          { label: 'Be a Volunteer', icon: PiHandHeartDuotone, href: '/enquiry', focus: 'young-people' },
+          { label: 'Be a Sponsor', icon: PiHandCoinsDuotone, href: '/enquiry', focus: 'sponsor' },
+          { label: 'Be a Donor', icon: PiCoinsDuotone, href: '/enquiry', focus: 'donate' },
         ],
       },
       {
-        label: 'JOIN',
         links: [
-          { label: 'Volunteer', icon: PiHandHeartDuotone, href: '/enquiry', focus: 'young-people' },
-          { label: 'Campus Chapters', icon: PiGraduationCapDuotone, href: '/enquiry', focus: 'young-people' },
-          { label: 'Fundraise for Us', icon: PiCoinsDuotone, href: '/enquiry', focus: 'donate' },
+          { label: 'Corporate Partnership', icon: PiBuildingsDuotone, href: '/enquiry', focus: 'csr' },
+          { label: 'Donate and Support', icon: PiHeartDuotone, href: '/enquiry', focus: 'donate' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'resources',
+    label: 'Resources',
+    accent: 'navy',
+    width: 760,
+    title: 'Resources',
+    // placeholder line, waiting for ma'am's copy
+    description: 'Events, videos and stories from our classrooms.',
+    cta: { label: 'Get in touch →', href: '/contact' },
+    image: 'nav-resources',
+    spy: [],
+    groups: [
+      {
+        links: [
+          { label: 'Events', icon: PiCalendarDotsDuotone, href: hubPath('news-and-events') },
+          { label: 'Video & Gallery', icon: PiImagesDuotone, href: '#news' },
+          { label: 'Success Stories', icon: PiTrophyDuotone, href: '#news' },
+          { label: 'Contact Us', icon: PiEnvelopeSimpleDuotone, href: '/contact' },
         ],
       },
     ],

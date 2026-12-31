@@ -153,7 +153,6 @@ export const government = {
       text: 'Practical skills and confidence for technology-enabled teaching.',
     },
   ],
-  photo: 'home-govt',
 };
 
 export const higherEd = {
@@ -169,7 +168,8 @@ export const higherEd = {
     'AI-powered learning and career readiness',
   ],
   link: { label: 'Explore collaboration', href: '/enquiry', focus: 'employers' },
-  photo: 'home-higher-ed',
+  // looping clip (starts muted, sound button) in place of a photo, compressed from the clip in assets-src (provided by Skillzza Foundation)
+  video: { src: '/videos/higher-ed.mp4', poster: '/videos/higher-ed-poster.webp' },
   talentTwin: {
     eyebrow: 'Powered by Skillzza',
     title: 'Talent Twin',
@@ -216,7 +216,24 @@ export const news = {
     body: 'Discover stories from our school programmes, teacher workshops, government collaborations and higher education initiatives.',
     link: { label: 'View media coverage', href: '/impact/news-and-events' },
   },
-  photos: ['home-news-1', 'home-news-2', 'home-news-3', 'home-news-4'],
+  // Skillzza field photos (Chhattisgarh, Nov 2026); the caption tile sits after the seventh
+  photos: [
+    'home-news-01',
+    'home-news-02',
+    'home-news-03',
+    'home-news-04',
+    'home-news-05',
+    'home-news-06',
+    'home-news-07',
+    'home-news-08',
+    'home-news-09',
+    'home-news-10',
+    'home-news-11',
+    'home-news-12',
+    'home-news-13',
+    'home-news-14',
+    'home-news-15',
+  ],
 };
 
 export const cta = {

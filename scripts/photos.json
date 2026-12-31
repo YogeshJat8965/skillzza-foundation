@@ -1,24 +1,27 @@
 [
   {
     "key": "home-about",
-    "pexelsId": 31447794,
-    "page": "https://www.pexels.com/photo/group-of-school-children-in-uniforms-smiling-31447794/",
-    "alt": "Smiling schoolchildren in uniform",
-    "focus": "50% 40%"
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "Students in a school computer lab smiling at the camera during a Skillzza session",
+    "focus": "50% 55%"
   },
   {
     "key": "home-about-2",
-    "pexelsId": 18012457,
-    "page": "https://www.pexels.com/photo/two-children-sitting-at-desks-in-a-classroom-18012457/",
-    "alt": "Two young children at their desks in a classroom",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "Schoolgirls working at computers in their school lab",
     "focus": "50% 50%"
   },
   {
     "key": "home-about-3",
-    "pexelsId": 15119089,
-    "page": "https://www.pexels.com/photo/15119089/",
-    "alt": "Children learning together in a decorated classroom",
-    "focus": "50% 50%"
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "A schoolgirl smiling beside her computer in the lab",
+    "focus": "50% 40%"
   },
   {
     "key": "pathway-learn",
@@ -53,28 +56,134 @@
     "pexelsId": 3231358,
     "page": "https://www.pexels.com/photo/photograph-of-girls-in-a-classroom-3231358/",
     "alt": "Schoolgirls in uniform listening closely in class",
-    "focus": "35% 50%"
-  },
-  {
-    "key": "home-higher-ed",
-    "pexelsId": 4622108,
-    "page": "https://www.pexels.com/photo/indian-students-doing-homework-in-campus-meadow-4622108/",
-    "alt": "College students sharing a laptop and books on their campus lawn",
-    "focus": "50% 70%"
+    "focus": "50% 45%"
   },
   {
     "key": "home-wwd-teachers",
-    "pexelsId": 34947115,
-    "page": "https://www.pexels.com/photo/engaged-students-in-a-seminar-setting-34947115/",
-    "alt": "Teachers taking notes during a training workshop",
-    "focus": "62% 50%"
+    "pexelsId": 12714642,
+    "page": "https://www.pexels.com/photo/12714642/",
+    "alt": "A teacher at the blackboard in a government school classroom",
+    "focus": "50% 45%"
   },
   {
-    "key": "home-news-2",
-    "pexelsId": 39951328,
-    "page": "https://www.pexels.com/photo/business-workshop-with-attentive-participants-39951328/",
-    "alt": "Young people listening to a speaker at a workshop",
-    "focus": "55% 50%"
+    "key": "home-news-01",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "Students and trainers at the Skillzza stall at a district education exhibition in Sarangarh-Bilaigarh, Chhattisgarh",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "home-news-02",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "Students in uniform at an AI skills session in Sarangarh-Bilaigarh, Chhattisgarh",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "home-news-03",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "A full classroom of students in a government school in Bilaigarh, Chhattisgarh",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "home-news-04",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "Students at an AI skills session in a government school in Jamchhapar, Chhattisgarh",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "home-news-05",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "Visitors looking at student projects at the district education exhibition",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "home-news-06",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "Students seated on the floor for a session in Kudopali, Chhattisgarh",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "home-news-07",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "Students listening at their desks in Dulampur, Chhattisgarh",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "home-news-08",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "A government higher secondary school in Purgaon, Chhattisgarh",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "home-news-09",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "A trainer at the board during an AI skills session in Sarangarh-Bilaigarh, Chhattisgarh",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "home-news-10",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "Officials, trainers and students at the district education exhibition in Sarangarh-Bilaigarh",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "home-news-11",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "A trainer speaking to a classroom in Dulampur, Chhattisgarh",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "home-news-12",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "A trainer taking a session for students in Budeli, Chhattisgarh",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "home-news-13",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "A trainer speaking to students in Kudopali, Chhattisgarh",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "home-news-14",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "A trainer greeting students in Dulampur, Chhattisgarh",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "home-news-15",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "Students watching a presentation in Dulampur, Chhattisgarh",
+    "focus": "50% 50%"
   },
   {
     "key": "prog-founders",
@@ -82,13 +191,6 @@
     "page": "https://www.pexels.com/photo/man-and-woman-standing-near-the-white-board-7413914/",
     "alt": "Two young founders mapping out a startup idea on a whiteboard",
     "focus": "45% 55%"
-  },
-  {
-    "key": "home-news-1",
-    "pexelsId": 12199101,
-    "page": "https://www.pexels.com/photo/girls-in-indian-school-12199101/",
-    "alt": "Girls and women learning together in a colourful rural classroom",
-    "focus": "55% 55%"
   },
   {
     "key": "home-hero-2",
@@ -102,10 +204,11 @@
   },
   {
     "key": "home-wwd-glow",
-    "pexelsId": 8636598,
-    "page": "https://www.pexels.com/photo/a-woman-giving-presentation-to-colleagues-8636598/",
-    "alt": "A young woman confidently presenting her ideas to a group",
-    "focus": "80% 45%"
+    "pexelsId": null,
+    "page": null,
+    "alt": "Schoolgirls in uniform at a workshop as their trainer presents to the class",
+    "focus": "50% 45%",
+    "source": "Provided by Skillzza Foundation"
   },
   {
     "key": "lab-ai",
@@ -113,13 +216,6 @@
     "page": "https://www.pexels.com/photo/interactive-classroom-session-with-engaged-students-35551059/",
     "alt": "Students learning in a modern lab classroom with an interactive display",
     "focus": "55% 60%"
-  },
-  {
-    "key": "home-news-4",
-    "pexelsId": 40211771,
-    "page": "https://www.pexels.com/photo/young-girl-with-smartphone-outdoors-40211771/",
-    "alt": "A young girl learning on a smartphone beside green fields",
-    "focus": "45% 42%"
   },
   {
     "key": "lab-innovation",
@@ -146,10 +242,10 @@
   },
   {
     "key": "home-wwd-bootcamps",
-    "pexelsId": 39342696,
-    "page": "https://www.pexels.com/photo/software-developer-working-in-modern-office-space-39342696/",
-    "alt": "A young developer writing code at his desk",
-    "focus": "65% 45%"
+    "pexelsId": 15598853,
+    "page": "https://www.pexels.com/photo/15598853/",
+    "alt": "A young college student working on his laptop",
+    "focus": "55% 40%"
   },
   {
     "key": "story-learn",
@@ -157,13 +253,6 @@
     "page": "https://www.pexels.com/photo/portrait-of-a-smiling-young-indian-student-reading-a-book-in-a-library-16461275/",
     "alt": "A young woman reading a book in a library",
     "focus": "72% 40%"
-  },
-  {
-    "key": "home-news-3",
-    "pexelsId": 37888103,
-    "page": "https://www.pexels.com/photo/young-woman-working-at-computer-in-office-setting-37888103/",
-    "alt": "A young woman focused on her work at a computer",
-    "focus": "35% 40%"
   },
   {
     "key": "story-lead",
@@ -905,33 +994,27 @@
   },
   {
     "key": "home-imagine",
-    "pexelsId": 31864392,
-    "page": "https://www.pexels.com/photo/31864392/",
-    "alt": "Three schoolchildren in red hoodies working on a class activity together",
-    "focus": "58% 45%",
     "wide": true,
-    "focusMobile": "35% 55%"
+    "pexelsId": 18012456,
+    "page": "https://www.pexels.com/photo/18012456/",
+    "alt": "Government school children in uniform listening in their classroom",
+    "focus": "55% 50%"
   },
   {
     "key": "home-wwd-creative",
-    "pexelsId": 30858451,
-    "page": "https://www.pexels.com/photo/cheerful-young-girl-learning-online-at-home-30858451/",
-    "alt": "A smiling girl with a headset learning on a laptop",
+    "pexelsId": null,
+    "page": null,
+    "source": "Provided by Skillzza Foundation",
+    "alt": "Schoolgirls in uniform learning together on a laptop outside their school",
     "focus": "55% 40%"
   },
   {
     "key": "home-wwd-playground",
-    "pexelsId": 32074907,
-    "page": "https://www.pexels.com/photo/diverse-group-of-students-collaborating-inside-32074907/",
-    "alt": "Three young people trying out ideas together on a laptop",
-    "focus": "50% 45%"
-  },
-  {
-    "key": "home-govt",
-    "pexelsId": 40582302,
-    "page": "https://www.pexels.com/photo/40582302/",
-    "alt": "Smiling schoolchildren in uniform with their arms around each other",
-    "focus": "55% 30%"
+    "pexelsId": null,
+    "page": null,
+    "alt": "A teacher guiding a schoolboy at a computer in the school lab as classmates work beside him",
+    "focus": "60% 45%",
+    "source": "Provided by Skillzza Foundation"
   },
   {
     "key": "home-cta",
@@ -940,5 +1023,26 @@
     "alt": "A group of smiling children standing together in their village",
     "focus": "50% 40%",
     "wide": true
+  },
+  {
+    "key": "nav-resources",
+    "pexelsId": 38962497,
+    "page": "https://www.pexels.com/photo/38962497/",
+    "alt": "Four schoolchildren in uniform jumping for joy on a bridge",
+    "focus": "50% 45%"
+  },
+  {
+    "key": "nav-labs",
+    "pexelsId": 40538008,
+    "page": "https://www.pexels.com/photo/40538008/",
+    "alt": "Two schoolboys building a robotics project in their school lab",
+    "focus": "50% 50%"
+  },
+  {
+    "key": "nav-programmes",
+    "pexelsId": 14075587,
+    "page": "https://www.pexels.com/photo/14075587/",
+    "alt": "A smiling schoolgirl in uniform with her school bag in her village",
+    "focus": "50% 30%"
   }
 ]

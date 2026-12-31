@@ -4,29 +4,39 @@ Photographs marked "Provided by Skillzza Foundation" were supplied by the founda
 
 | Used as | Source |
 |---|---|
-| `home-about` | [31447794](https://www.pexels.com/photo/group-of-school-children-in-uniforms-smiling-31447794/) |
-| `home-about-2` | [18012457](https://www.pexels.com/photo/two-children-sitting-at-desks-in-a-classroom-18012457/) |
-| `home-about-3` | [15119089](https://www.pexels.com/photo/15119089/) |
+| `home-about` | Provided by Skillzza Foundation |
+| `home-about-2` | Provided by Skillzza Foundation |
+| `home-about-3` | Provided by Skillzza Foundation |
 | `pathway-learn` | [18012459](https://www.pexels.com/photo/two-girls-in-school-uniforms-sitting-at-a-desk-18012459/) |
 | `pathway-earn` | [31321059](https://www.pexels.com/photo/smiling-textile-factory-workers-at-computers-31321059/) |
 | `pathway-lead` | [14507070](https://www.pexels.com/photo/brunette-young-woman-with-headscarf-sitting-at-market-14507070/) |
 | `prog-schools` | [18012458](https://www.pexels.com/photo/18012458/) |
 | `home-wwd-beti` | [3231358](https://www.pexels.com/photo/photograph-of-girls-in-a-classroom-3231358/) |
-| `home-higher-ed` | [4622108](https://www.pexels.com/photo/indian-students-doing-homework-in-campus-meadow-4622108/) |
-| `home-wwd-teachers` | [34947115](https://www.pexels.com/photo/engaged-students-in-a-seminar-setting-34947115/) |
-| `home-news-2` | [39951328](https://www.pexels.com/photo/business-workshop-with-attentive-participants-39951328/) |
+| `home-wwd-teachers` | [12714642](https://www.pexels.com/photo/12714642/) |
+| `home-news-01` | Provided by Skillzza Foundation |
+| `home-news-02` | Provided by Skillzza Foundation |
+| `home-news-03` | Provided by Skillzza Foundation |
+| `home-news-04` | Provided by Skillzza Foundation |
+| `home-news-05` | Provided by Skillzza Foundation |
+| `home-news-06` | Provided by Skillzza Foundation |
+| `home-news-07` | Provided by Skillzza Foundation |
+| `home-news-08` | Provided by Skillzza Foundation |
+| `home-news-09` | Provided by Skillzza Foundation |
+| `home-news-10` | Provided by Skillzza Foundation |
+| `home-news-11` | Provided by Skillzza Foundation |
+| `home-news-12` | Provided by Skillzza Foundation |
+| `home-news-13` | Provided by Skillzza Foundation |
+| `home-news-14` | Provided by Skillzza Foundation |
+| `home-news-15` | Provided by Skillzza Foundation |
 | `prog-founders` | [7413914](https://www.pexels.com/photo/man-and-woman-standing-near-the-white-board-7413914/) |
-| `home-news-1` | [12199101](https://www.pexels.com/photo/girls-in-indian-school-12199101/) |
 | `home-hero-2` | Provided by Skillzza Foundation |
-| `home-wwd-glow` | [8636598](https://www.pexels.com/photo/a-woman-giving-presentation-to-colleagues-8636598/) |
+| `home-wwd-glow` | Provided by Skillzza Foundation |
 | `lab-ai` | [35551059](https://www.pexels.com/photo/interactive-classroom-session-with-engaged-students-35551059/) |
-| `home-news-4` | [40211771](https://www.pexels.com/photo/young-girl-with-smartphone-outdoors-40211771/) |
 | `lab-innovation` | [33992840](https://www.pexels.com/photo/students-engaged-in-electronics-lab-activity-33992840/) |
 | `ai-sustainable` | [20445177](https://www.pexels.com/photo/farmer-in-india-20445177/) |
 | `home-hero-3` | [20556421](https://www.pexels.com/photo/smiling-girl-and-boys-sitting-under-walls-with-letters-at-school-20556421/) |
-| `home-wwd-bootcamps` | [39342696](https://www.pexels.com/photo/software-developer-working-in-modern-office-space-39342696/) |
+| `home-wwd-bootcamps` | [15598853](https://www.pexels.com/photo/15598853/) |
 | `story-learn` | [16461275](https://www.pexels.com/photo/portrait-of-a-smiling-young-indian-student-reading-a-book-in-a-library-16461275/) |
-| `home-news-3` | [37888103](https://www.pexels.com/photo/young-woman-working-at-computer-in-office-setting-37888103/) |
 | `story-lead` | [11359621](https://www.pexels.com/photo/women-working-in-a-workshop-11359621/) |
 | `community` | [39006532](https://www.pexels.com/photo/group-of-indian-students-on-campus-bench-in-santiniketan-39006532/) |
 | `impact-map` | [31864391](https://www.pexels.com/photo/young-girl-learning-geography-with-indian-map-31864391/) |
@@ -132,10 +142,12 @@ Photographs marked "Provided by Skillzza Foundation" were supplied by the founda
 | `cp-cleanup` | [40582300](https://www.pexels.com/photo/40582300/) |
 | `news-hero` | [40377997](https://www.pexels.com/photo/group-of-students-at-school-event-in-hyderabad-40377997/) |
 | `home-hero-1` | Provided by Skillzza Foundation |
-| `home-imagine` | [31864392](https://www.pexels.com/photo/31864392/) |
-| `home-wwd-creative` | [30858451](https://www.pexels.com/photo/cheerful-young-girl-learning-online-at-home-30858451/) |
-| `home-wwd-playground` | [32074907](https://www.pexels.com/photo/diverse-group-of-students-collaborating-inside-32074907/) |
-| `home-govt` | [40582302](https://www.pexels.com/photo/40582302/) |
+| `home-imagine` | [18012456](https://www.pexels.com/photo/18012456/) |
+| `home-wwd-creative` | Provided by Skillzza Foundation |
+| `home-wwd-playground` | Provided by Skillzza Foundation |
 | `home-cta` | [30124240](https://www.pexels.com/photo/group-of-kids-posing-outdoors-in-village-setting-30124240/) |
+| `nav-resources` | [38962497](https://www.pexels.com/photo/38962497/) |
+| `nav-labs` | [40538008](https://www.pexels.com/photo/40538008/) |
+| `nav-programmes` | [14075587](https://www.pexels.com/photo/14075587/) |
 
 These are stand-ins until Skillzza Foundation’s own programme photos are available - swap them by replacing entries in `scripts/photos.json` and running `npm run images`.

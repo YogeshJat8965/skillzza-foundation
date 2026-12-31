@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useImperativeHandle, useLayoutEffect, useRef, useState } from 'react';
-import { PiArrowRightBold } from 'react-icons/pi';
+import { PiArrowRightBold, PiCaretRightBold } from 'react-icons/pi';
 import Petals from '../brand/Petals';
 import Photo from '../ui/Photo';
+import { photoRatio } from '../../lib/photoRatio';
 import { ArrowText } from '../ui/primitives';
 
 const GUTTER = 16;
@@ -93,6 +94,74 @@ export default function MegaMenu({ ref, items, open, triggers, onNavigate }) {
   );
 }
 
+function MenuLink({ link, i, onNavigate }) {
+  const Icon = link.icon;
+  return (
+    <li style={{ '--i': i }}>
+      <a href={link.href} data-focus={link.focus} className="mega-link" onClick={onNavigate}>
+        <span className="mega-icon">
+          <Icon aria-hidden="true" />
+        </span>
+        <span className="mega-link-label">{link.label}</span>
+        <PiArrowRightBold className="mega-link-arrow" aria-hidden="true" />
+      </a>
+    </li>
+  );
+}
+
+// "tabs" menus: the groups are options down the left; hovering or focusing one shows its links.
+// Every list sits in the same grid cell, so the card keeps one height whichever is open.
+function MegaTabs({ item, onNavigate }) {
+  const [active, setActive] = useState(0);
+  return (
+    <div className="mega-tabs">
+      <ul className="mega-tablist">
+        {item.groups.map((group, g) => {
+          const Icon = group.icon;
+          return (
+            <li key={group.label} style={{ '--i': g }}>
+              <button
+                type="button"
+                className={`mega-tab accent-${group.accent ?? item.accent}`}
+                aria-expanded={active === g}
+                aria-controls={`mega-${item.id}-${g}`}
+                onPointerEnter={() => setActive(g)}
+                onFocus={() => setActive(g)}
+                onClick={() => setActive(g)}
+              >
+                {Icon && (
+                  <span className="mega-icon">
+                    <Icon aria-hidden="true" />
+                  </span>
+                )}
+                <span className="mega-tab-label">{group.label}</span>
+                <PiCaretRightBold className="mega-tab-caret" aria-hidden="true" />
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+      <div className="mega-tabpanels">
+        {item.groups.map((group, g) => (
+          <div
+            key={group.label}
+            id={`mega-${item.id}-${g}`}
+            className={`mega-tabpanel mega-group accent-${group.accent ?? item.accent}`}
+            data-active={active === g || undefined}
+            inert={active !== g}
+          >
+            <ul>
+              {group.links.map((link, k) => (
+                <MenuLink key={link.label} link={link} i={k} onNavigate={onNavigate} />
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 function MegaPanel({ item, onNavigate }) {
   return (
     <div className="mega-grid">
@@ -103,38 +172,31 @@ function MegaPanel({ item, onNavigate }) {
         <a href={item.cta.href} className="link-arrow mega-cta" onClick={onNavigate}>
           <ArrowText>{item.cta.label}</ArrowText>
         </a>
-        <div className="mega-photo">
+        <div className="mega-photo" style={{ aspectRatio: photoRatio(item.image) }}>
           <Photo id={item.image} sizes="300px" alt="" />
         </div>
       </div>
-      <div className="mega-groups" style={{ '--cols': item.groups.length }}>
-        {item.groups.map((group, g) => (
-          <div key={group.label ?? g} className={`mega-group accent-${group.accent ?? item.accent}`}>
-            {group.label && (
-              <p className="mega-group-label">
-                <span className="eyebrow-dot" aria-hidden="true" />
-                {group.label}
-              </p>
-            )}
-            <ul>
-              {group.links.map((link, k) => {
-                const Icon = link.icon;
-                return (
-                  <li key={link.label} style={{ '--i': g * 2 + k }}>
-                    <a href={link.href} data-focus={link.focus} className="mega-link" onClick={onNavigate}>
-                      <span className="mega-icon">
-                        <Icon aria-hidden="true" />
-                      </span>
-                      <span className="mega-link-label">{link.label}</span>
-                      <PiArrowRightBold className="mega-link-arrow" aria-hidden="true" />
-                    </a>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
-        ))}
-      </div>
+      {item.tabs ? (
+        <MegaTabs item={item} onNavigate={onNavigate} />
+      ) : (
+        <div className="mega-groups" style={{ '--cols': item.groups.length }}>
+          {item.groups.map((group, g) => (
+            <div key={group.label ?? g} className={`mega-group accent-${group.accent ?? item.accent}`}>
+              {group.label && (
+                <p className="mega-group-label">
+                  <span className="eyebrow-dot" aria-hidden="true" />
+                  {group.label}
+                </p>
+              )}
+              <ul>
+                {group.links.map((link, k) => (
+                  <MenuLink key={link.label} link={link} i={g * 2 + k} onNavigate={onNavigate} />
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      )}
     </div>
   );
 }
